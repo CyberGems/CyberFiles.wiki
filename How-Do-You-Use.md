@@ -1,0 +1,35 @@
+# How Do You Use CyberFiles
+
+## Start from This PC
+
+The desktop app opens to a This PC view instead of choosing a folder for you. It shows available drives and shortcuts to common Windows folders such as Desktop, Documents, Downloads, Pictures, Music, and Videos. Select a drive or folder to begin browsing. Niche locations such as 3D Objects are intentionally not included.
+
+The sidebar also provides locations and recent items. Opening a sidebar location in a new tab is enabled by default and can be changed in [Settings](Settings).
+
+## Navigate folders
+
+- Double-click a folder or press **Enter** to open it.
+- Press **Backspace** to go to the parent folder.
+- When enabled, double-clicking an empty area of the file pane also goes to the parent folder. This behavior can be turned off in Settings.
+- Use the tabs to keep multiple locations open. Each pane has its own tabs and navigation state.
+- Use the layout controls to switch between a single pane, vertical split, or horizontal split.
+
+## Choose a view
+
+The available views include Details, Compact, and icon-based views. In Details view, the columns show extension, name, size, and modified date. Drag a column divider to resize it, and use the headers to sort.
+
+The Lock control keeps the current view style, sort order, and Details column widths while navigating to another folder. Lock is on by default. With Lock off, folders use their default style instead. Media folders can choose an icon or thumbnail-oriented default.
+
+## Select and inspect items
+
+Click an item to select it. Use **Ctrl+A** to select all visible items. Selecting an item reveals contextual actions and can populate the right-side preview and properties pane. In the desktop app, the Windows properties button opens the original Windows properties dialog for a supported filesystem item.
+
+Clicking an unused area of the file pane clears the current selection. If the right-side pane is closed, use the preview or Properties action to open it.
+
+## Search
+
+Press **Ctrl+F** to search by name, path, and content that CyberFiles can read. Available content depends on the file type and the current search implementation. Search is not a promise that every format is indexed.
+
+## Important before changing files
+
+The visible Copy, Move, Rename, Batch Rename, and New Folder actions currently update the app's in-memory session model only. They do not change the files on disk. Delete is a real Windows operation but has strict drive and path restrictions. Read [File Operations and Safety](File-Operations-and-Safety) before relying on any file action.
