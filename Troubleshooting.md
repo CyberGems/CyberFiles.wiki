@@ -12,9 +12,9 @@ The browser preview is only for UI testing. It cannot enumerate the computer lik
 
 This is an intentional current restriction. Native Recycle Bin deletion accepts only supported local fixed or removable drives. UNC paths and mapped network drives are rejected. See [File Operations and Safety](File-Operations-and-Safety).
 
-## Copy, Move, Rename, or New Folder does not change the real files
+## A file operation fails or reports partial completion
 
-Those actions currently update only CyberFiles' in-memory session model. They do not alter the disk. Do not use them as real file operations. See [File Operations and Safety](File-Operations-and-Safety).
+CyberFiles reports per-item failures for copy, move, and batch rename. Check the reported paths and reason, then retry only the items that did not complete. Symbolic links and unsupported item types are not copied. A folder cannot be copied or moved inside itself. See [File Operations and Safety](File-Operations-and-Safety).
 
 ## The Recycle Bin status is unavailable or looks different from the emptying result
 
@@ -26,4 +26,4 @@ The shortcut is available only in the desktop app. Another application may alrea
 
 ## The build command did not create an installer
 
-`npm run build:desktop` intentionally requests a debug build without bundling. The current configuration does not create an installer. Use the desktop development command for local testing.
+`npm run build:desktop` creates only a debug executable. Use `npm run build:installer` for the distributable NSIS package, and confirm the Tauri Windows prerequisites and NSIS are installed. Public builds are available on the [GitHub Releases page](https://github.com/CyberGems/CyberFiles/releases).

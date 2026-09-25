@@ -1,6 +1,6 @@
 # Keyboard Shortcuts
 
-These are the shortcuts currently shown by CyberFiles. Some file actions listed here are still session-only and do not modify the disk. Check [File Operations and Safety](File-Operations-and-Safety) before using them with real files.
+These are the shortcuts currently shown by CyberFiles. File operations run against the real filesystem in the Windows desktop app. Check [File Operations and Safety](File-Operations-and-Safety) for limitations and Recycle Bin behavior.
 
 | Shortcut | Action |
 | --- | --- |
@@ -21,4 +21,4 @@ These are the shortcuts currently shown by CyberFiles. Some file actions listed 
 | **Esc** | Close dialogs |
 | **Alt+Shift+F** | Show or hide the desktop app. This global shortcut is configurable in Settings. |
 
-Keyboard behavior can depend on focus. For example, text entry fields may use keys for editing rather than file navigation.
+Keyboard behavior can depend on focus. For example, text entry fields may use keys for editing rather than file navigation. In Manual Quick Access sorting, use **Alt+Up** and **Alt+Down** when a shortcut's drag grip has focus.

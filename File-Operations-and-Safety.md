@@ -1,21 +1,21 @@
 # File Operations and Safety
 
-This page distinguishes real filesystem changes from interface actions that are not connected to the disk yet. The distinction is important: do not rely on a session-only action to copy, move, rename, or create real files.
+The Windows desktop app performs file operations on the real filesystem. The browser preview is for UI testing and does not use the native Windows file-operation handlers.
 
 ## Current behavior
 
-| Action | What it does now |
+| Action | What it does |
 | --- | --- |
-| Browse a folder | The Windows desktop app reads the selected filesystem location and displays its entries. Symbolic-link entries are skipped during directory listing. |
-| Copy to the opposite pane | Creates copies in CyberFiles' in-memory session model. It does not write files to disk. |
-| Move to the opposite pane | Changes paths in the in-memory session model. It does not move files on disk. |
-| Rename or batch rename | Updates names in the in-memory session model. It does not rename files on disk. |
-| New Folder | Adds a folder to the in-memory session model. It does not create a directory on disk. |
+| Browse a folder | Reads the selected filesystem location and displays its entries. Symbolic-link entries are skipped during directory listing. |
+| Copy to the opposite pane or paste | Copies selected files and folders to the target directory. Name conflicts receive a distinct name rather than overwriting an existing item. |
+| Move to the opposite pane or paste cut items | Moves selected files and folders to the target directory. When a direct move is unavailable, CyberFiles copies the item and removes the source after a successful copy. |
+| Rename or batch rename | Renames items on disk. Batch rename can report partial completion if an individual rename fails. |
+| New Folder | Creates a directory in the current location. |
 | Copy Path | Copies the displayed path text to the clipboard. It does not copy the file. |
-| Delete | In the Windows desktop app, asks for confirmation and then requests that Windows move supported items to the Recycle Bin. |
-| Empty Recycle Bin | After a separate confirmation, permanently empties the Windows Recycle Bin. This cannot be undone. |
+| Delete | After confirmation, asks Windows to move supported items to the Recycle Bin. |
+| Empty Recycle Bin | After separate confirmation, permanently empties the Windows Recycle Bin. This cannot be undone. |
 
-The in-memory operations are useful for exercising the interface, but their results are not durable filesystem changes. Refreshing or restarting can discard them.
+Copy and move reject a destination inside the source folder. Symbolic links and unsupported item types are not followed during copying. If an operation reports partial completion, check the per-item errors before retrying so successful items are not duplicated.
 
 ## Delete and network locations
 
@@ -33,7 +33,8 @@ The Empty Recycle Bin action passes a null drive path to the Windows Shell. Wind
 
 ## Safe-use guidance
 
-- Treat Copy, Move, Rename, Batch Rename, and New Folder as interface-only actions until their filesystem implementation is completed and verified.
+- Review source and destination paths before starting a copy or move.
+- Check per-item errors when an operation reports partial completion.
 - Review the selected paths in the delete confirmation before proceeding.
 - Do not use Empty Recycle Bin unless you intend to permanently remove its contents across drives.
 - For network paths or unsupported drives, use Windows Explorer.

@@ -6,6 +6,12 @@ The desktop app opens to a This PC view instead of choosing a folder for you. It
 
 The sidebar also provides locations and recent items. Opening a sidebar location in a new tab is enabled by default and can be changed in [Settings](Settings).
 
+## Quick Access
+
+Add a folder from the sidebar's **+** button or right-click a folder in the file list and choose **Add to Quick Access**. Custom shortcuts can be renamed or removed from the sidebar.
+
+Choose **Manual** to arrange shortcuts by dragging their grip. With a grip focused, **Alt+Up** and **Alt+Down** also move it. Choose **A–Z** to sort by name. CyberFiles remembers the selected sort mode and manual order on this device.
+
 ## Navigate folders
 
 - Double-click a folder or press **Enter** to open it.
@@ -32,4 +38,4 @@ Press **Ctrl+F** to search by name, path, and content that CyberFiles can read. 
 
 ## Important before changing files
 
-The visible Copy, Move, Rename, Batch Rename, and New Folder actions currently update the app's in-memory session model only. They do not change the files on disk. Delete is a real Windows operation but has strict drive and path restrictions. Read [File Operations and Safety](File-Operations-and-Safety) before relying on any file action.
+In the Windows desktop app, Copy, Move, Rename, Batch Rename, and New Folder change the real filesystem. Review the source and destination before confirming an operation. Name conflicts are given a distinct name instead of overwriting the existing item. Some operations can report partial completion when individual paths fail. See [File Operations and Safety](File-Operations-and-Safety) for current limits. The browser preview is for UI testing and does not perform these native disk operations.

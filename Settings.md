@@ -1,6 +1,6 @@
 # Settings
 
-Open Settings from the app toolbar. Theme, language, view and layout preferences, and navigation options are saved on the device.
+Open Settings from the app toolbar. Theme, language, view and layout preferences, display options, and navigation options are saved on the device.
 
 ## Appearance
 
@@ -21,6 +21,16 @@ Open Settings from the app toolbar. Theme, language, view and layout preferences
 | Keep folder style between folders (Lock) | On | Preserves view, sort order, and Details column widths during navigation |
 
 The Lock control is also available in the main file pane. The toolbar toggle and this Settings option control the same preference.
+
+## File display and startup
+
+| Option | Default | Description |
+| --- | --- | --- |
+| Highlight recent items | On | Adds bold text and a subtle amber accent to files and folders created or modified in the last 24 hours |
+| Image thumbnails in tooltips | On | Shows a thumbnail when hovering over an image file |
+| Allow multiple instances | Off | CyberFiles opens a single instance by default. The setting applies to future launches; already-open windows remain open |
+
+Quick Access sorting is controlled from the sidebar. Choose Manual or A–Z there.
 
 ## Global shortcut
 
