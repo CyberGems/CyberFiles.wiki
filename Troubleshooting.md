@@ -20,6 +20,10 @@ CyberFiles reports per-item failures for copy, move, and batch rename. Check the
 
 The status indicator queries supported local fixed and removable drives, and may show unavailable if those queries fail or no eligible drives are present. Empty Recycle Bin uses the Windows Shell's all-drives behavior. Its scope can therefore exceed the displayed status total.
 
+## A protected archive will not open or extract
+
+Check the password and try again. CyberFiles supports password prompts for ZIP and RAR preview and extraction. ZIP creation currently does not create encrypted archives.
+
 ## The global shortcut does not register
 
 The shortcut is available only in the desktop app. Another application may already own the chosen key combination. Choose a different combination in Settings, or disable the shortcut.

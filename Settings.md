@@ -30,7 +30,7 @@ The Lock control is also available in the main file pane. The toolbar toggle and
 | Image thumbnails in tooltips | On | Shows a thumbnail when hovering over an image file |
 | Allow multiple instances | Off | CyberFiles opens a single instance by default. The setting applies to future launches; already-open windows remain open |
 
-Quick Access sorting is controlled from the sidebar. Choose Manual or A–Z there.
+Quick Access sorting is controlled from the sidebar. Choose Manual, A–Z, or Z–A there.
 
 ## Global shortcut
 

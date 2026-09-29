@@ -12,6 +12,7 @@ These are the shortcuts currently shown by CyberFiles. File operations run again
 | **Space** or **F3** | Show or hide the preview |
 | **F7** | Create a folder in the current location |
 | **Ctrl+F** | Search by name, path, or available content |
+| **Ctrl+K** | Open the command palette for commands and locations |
 | **Ctrl+A** | Select all visible items |
 | **Ctrl+T** | Open a tab in the active pane |
 | **Ctrl+W** | Close the active tab |

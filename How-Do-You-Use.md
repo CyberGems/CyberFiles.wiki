@@ -10,7 +10,7 @@ The sidebar also provides locations and recent items. Opening a sidebar location
 
 Add a folder from the sidebar's **+** button or right-click a folder in the file list and choose **Add to Quick Access**. Custom shortcuts can be renamed or removed from the sidebar.
 
-Choose **Manual** to arrange shortcuts by dragging their grip. With a grip focused, **Alt+Up** and **Alt+Down** also move it. Choose **A–Z** to sort by name. CyberFiles remembers the selected sort mode and manual order on this device.
+Choose **Manual** to arrange shortcuts by dragging their grip. With a grip focused, **Alt+Up** and **Alt+Down** also move it. Choose **A–Z** or **Z–A** to sort by name. CyberFiles remembers the selected sort mode and manual order on this device.
 
 ## Navigate folders
 
@@ -19,6 +19,8 @@ Choose **Manual** to arrange shortcuts by dragging their grip. With a grip focus
 - When enabled, double-clicking an empty area of the file pane also goes to the parent folder. This behavior can be turned off in Settings.
 - Use the tabs to keep multiple locations open. Each pane has its own tabs and navigation state.
 - Use the layout controls to switch between a single pane, vertical split, or horizontal split.
+
+After entering a folder, the sidebar shows that folder's context instead of returning to the location launcher. Use its Home button to return to the launcher, copy the folder path, or create a ZIP of the current folder when available.
 
 ## Choose a view
 
@@ -30,7 +32,15 @@ The Lock control keeps the current view style, sort order, and Details column wi
 
 Click an item to select it. Use **Ctrl+A** to select all visible items. Selecting an item reveals contextual actions and can populate the right-side preview and properties pane. In the desktop app, the Windows properties button opens the original Windows properties dialog for a supported filesystem item.
 
-Clicking an unused area of the file pane clears the current selection. If the right-side pane is closed, use the preview or Properties action to open it.
+When the selection is cleared, the right-side pane can show the folder currently being browsed. Clicking an unused area of the file pane clears the current selection. If the right-side pane is closed, use the preview or Properties action to open it.
+
+## Archive files
+
+Select a ZIP or RAR file to preview its entries in the right-side pane. Password-protected archives prompt for a password when needed. Use the contextual actions to extract the archive here or into a folder named after the archive. CyberFiles can create ZIP files from selected items or the current folder; ZIP creation does not currently add a password.
+
+## Commands and navigation
+
+Press **Ctrl+K** to search commands and locations in the command palette.
 
 ## Search
 
@@ -38,4 +48,4 @@ Press **Ctrl+F** to search by name, path, and content that CyberFiles can read. 
 
 ## Important before changing files
 
-In the Windows desktop app, Copy, Move, Rename, Batch Rename, and New Folder change the real filesystem. Review the source and destination before confirming an operation. Name conflicts are given a distinct name instead of overwriting the existing item. Some operations can report partial completion when individual paths fail. See [File Operations and Safety](File-Operations-and-Safety) for current limits. The browser preview is for UI testing and does not perform these native disk operations.
+In the Windows desktop app, Copy, Move, Rename, Batch Rename, New Folder, and archive operations change the real filesystem. Review the source and destination before confirming an operation. Name conflicts are given a distinct name instead of overwriting the existing item. Some operations can report partial completion when individual paths fail. See [File Operations and Safety](File-Operations-and-Safety) for current limits. Recent supported operations can be undone from the toolbar history. The browser preview is for UI testing and does not perform these native disk operations.

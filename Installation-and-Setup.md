@@ -4,7 +4,7 @@ CyberFiles is a Windows desktop application built with Tauri, Rust, and a web UI
 
 ## Download and install a release
 
-The current Windows x64 prerelease is [CyberFiles v0.1.0](https://github.com/CyberGems/CyberFiles/releases/tag/v0.1.0). Download `CyberFiles_0.1.0_x64-setup.exe` from its Assets section. The release also includes `SHA256SUMS.txt` so you can verify the installer against the published checksum.
+The current Windows x64 prerelease is [CyberFiles v0.2.0](https://github.com/CyberGems/CyberFiles/releases/tag/v0.2.0). Download `CyberFiles_0.2.0_x64-setup.exe` from its Assets section. The release also includes `SHA256SUMS.txt` so you can verify the installer against the published checksum.
 
 The NSIS installer offers current-user or system-wide installation. Choosing system-wide installation may require administrator approval. If the WebView2 runtime is missing, setup downloads its bootstrapper, so an internet connection is needed during installation.
 

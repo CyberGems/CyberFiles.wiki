@@ -11,11 +11,20 @@ The Windows desktop app performs file operations on the real filesystem. The bro
 | Move to the opposite pane or paste cut items | Moves selected files and folders to the target directory. When a direct move is unavailable, CyberFiles copies the item and removes the source after a successful copy. |
 | Rename or batch rename | Renames items on disk. Batch rename can report partial completion if an individual rename fails. |
 | New Folder | Creates a directory in the current location. |
+| Preview archive | Lists entries in supported ZIP and RAR archives. Password-protected archives may require a password. |
+| Extract archive | Extracts a supported ZIP or RAR archive here or into a folder named after it. |
+| Create ZIP | Creates a ZIP archive from selected items or the current folder. Password-protected ZIP creation is not currently available. |
 | Copy Path | Copies the displayed path text to the clipboard. It does not copy the file. |
 | Delete | After confirmation, asks Windows to move supported items to the Recycle Bin. |
 | Empty Recycle Bin | After separate confirmation, permanently empties the Windows Recycle Bin. This cannot be undone. |
 
 Copy and move reject a destination inside the source folder. Symbolic links and unsupported item types are not followed during copying. If an operation reports partial completion, check the per-item errors before retrying so successful items are not duplicated.
+
+## Queue, activity, and undo
+
+Copy, move, extraction, and ZIP creation requests are added to the integrated File Operations activity center. Operations run through a queue; the active operation can be paused, resumed, or canceled, and queued work can be removed. The activity center shows progress and recent results. Use its floating activity button to reopen it when collapsed. Password-protected extractions remain visible there until a password is supplied or the operation is canceled.
+
+The toolbar undo history keeps up to ten recent actions. Only operations with a safe inverse can be undone; an unsupported or partially completed action may be unavailable. Permanent deletion and emptying the Recycle Bin cannot be undone.
 
 ## Delete and network locations
 
@@ -38,4 +47,5 @@ The Empty Recycle Bin action passes a null drive path to the Windows Shell. Wind
 - Review the selected paths in the delete confirmation before proceeding.
 - Do not use Empty Recycle Bin unless you intend to permanently remove its contents across drives.
 - For network paths or unsupported drives, use Windows Explorer.
+- Check the File Operations activity center for queued work, active progress, passwords, and per-item errors.
 - If a delete fails, read the reported per-item error. CyberFiles does not promise to bypass Windows permissions or drive restrictions.
