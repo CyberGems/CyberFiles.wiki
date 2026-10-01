@@ -4,7 +4,7 @@
 
 The desktop app opens to a This PC view instead of choosing a folder for you. It shows available drives and shortcuts to common Windows folders such as Desktop, Documents, Downloads, Pictures, Music, and Videos. Select a drive or folder to begin browsing. Niche locations such as 3D Objects are intentionally not included.
 
-The sidebar also provides locations and recent items. Opening a sidebar location in a new tab is enabled by default and can be changed in [Settings](Settings).
+The sidebar also provides locations and recent items. Opening a sidebar location in a new tab is enabled by default and can be changed in [Settings](Settings). Large directories load progressively: scrolling near the end adds more rows automatically while the status bar keeps the full file, folder, and item counts.
 
 ## Quick Access
 
@@ -32,7 +32,7 @@ The Lock control keeps the current view style, sort order, and Details column wi
 
 Click an item to select it. Use **Ctrl+A** to select all visible items. Selecting an item reveals contextual actions and can populate the right-side preview and properties pane. In the desktop app, the Windows properties button opens the original Windows properties dialog for a supported filesystem item.
 
-When the selection is cleared, the right-side pane can show the folder currently being browsed. Clicking an unused area of the file pane clears the current selection. If the right-side pane is closed, use the preview or Properties action to open it.
+When the selection is cleared, the right-side pane can show the folder currently being browsed. Clicking an unused area of the file pane clears the current selection. If the right-side pane is closed, use the preview or Properties action to open it. The status bar summarizes folder contents, selection size, and the active drive capacity. Hover over its storage or clock details to see larger breakdowns, including the full date and time.
 
 ## Archive files
 

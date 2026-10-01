@@ -1,8 +1,8 @@
 # Troubleshooting
 
-## The development server says port 3000 is already in use
+## The development server conflicts on port 3001
 
-The browser command uses port 3000 with strict port selection and will fail if that port is occupied. The desktop development helper reuses a server it finds at `127.0.0.1:3000`. If that server is an old or unrelated Vite process, stop it and restart CyberFiles so the desktop app connects to the intended frontend.
+The desktop development helper and Vite use `127.0.0.1:3001`. If this port is already occupied, the helper treats the existing listener as the CyberFiles frontend and reuses it. Close the stale or unrelated process on port 3001, then restart CyberFiles with `npm run dev:desktop`.
 
 ## A folder or drive cannot be opened in the browser preview
 
