@@ -17,7 +17,7 @@ Choose **Manual** to arrange shortcuts by dragging their grip. With a grip focus
 - Double-click a folder or press **Enter** to open it.
 - Press **Backspace** to go to the parent folder.
 - When enabled, double-clicking an empty area of the file pane also goes to the parent folder. This behavior can be turned off in Settings.
-- Use the tabs to keep multiple locations open. Each pane has its own tabs and navigation state.
+- Use the folder tabs to keep locations open. Each pane has its own tabs and navigation state. Right-click a tab for options to duplicate, rename, color, lock, reopen, or close tabs. Right-click the tab bar to move it above or below the list or to either side of the pane.
 - Use the layout controls to switch between a single pane, vertical split, or horizontal split.
 
 After entering a folder, the sidebar shows that folder's context instead of returning to the location launcher. Use its Home button to return to the launcher, copy the folder path, or create a ZIP of the current folder when available.
@@ -28,9 +28,11 @@ The available views include Details, Compact, and icon-based views. In Details v
 
 The Lock control keeps the current view style, sort order, and Details column widths while navigating to another folder. Lock is on by default. With Lock off, folders use their default style instead. Media folders can choose an icon or thumbnail-oriented default.
 
+Use Flat view in the desktop app to list items from all visible subfolders in one recursive list. The control is available when the open folder has visible subfolders. Turn it off to return to direct contents only.
+
 ## Select and inspect items
 
-Click an item to select it. Use **Ctrl+A** to select all visible items. Selecting an item reveals contextual actions and can populate the right-side preview and properties pane. In the desktop app, the Windows properties button opens the original Windows properties dialog for a supported filesystem item.
+Click an item to select it. Use **Ctrl+A** to select all visible items. Hold **Shift** while clicking or pressing an arrow key to select a range. With the file list focused, type a filename to jump to a matching item. Selecting an item reveals contextual actions and can populate the right-side preview and properties pane. In the desktop app, the Windows properties button opens the original Windows properties dialog for a supported filesystem item. Folder tooltips and the Properties pane show direct child counts and a content-type summary.
 
 When the selection is cleared, the right-side pane can show the folder currently being browsed. Clicking an unused area of the file pane clears the current selection. If the right-side pane is closed, use the preview or Properties action to open it. The status bar summarizes folder contents, selection size, and the active drive capacity. Hover over its storage or clock details to see larger breakdowns, including the full date and time.
 
@@ -44,7 +46,7 @@ Press **Ctrl+K** to search commands and locations in the command palette.
 
 ## Search
 
-Press **Ctrl+F** to search by name, path, and content that CyberFiles can read. Available content depends on the file type and the current search implementation. Search is not a promise that every format is indexed.
+Press **Ctrl+F** to search by name, path, and content that CyberFiles can read. Available content depends on the file type and the current search implementation. Search is not a promise that every format is indexed. Use the search-history control to reuse or remove recent queries, or clear the history.
 
 ## Important before changing files
 

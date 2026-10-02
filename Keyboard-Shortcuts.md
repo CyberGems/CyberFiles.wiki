@@ -14,6 +14,7 @@ These are the shortcuts currently shown by CyberFiles. File operations run again
 | **Ctrl+F** | Search by name, path, or available content |
 | **Ctrl+K** | Open the command palette for commands and locations |
 | **Ctrl+A** | Select all visible items |
+| **Shift+Arrow keys** | Extend selection through a range in the file list |
 | **Ctrl+T** | Open a tab in the active pane |
 | **Ctrl+W** | Close the active tab |
 | **Backspace** | Go to the parent folder |
@@ -22,4 +23,4 @@ These are the shortcuts currently shown by CyberFiles. File operations run again
 | **Esc** | Close dialogs |
 | **Alt+Shift+F** | Show or hide the desktop app. This global shortcut is configurable in Settings. |
 
-Keyboard behavior can depend on focus. For example, text entry fields may use keys for editing rather than file navigation. In Manual Quick Access sorting, use **Alt+Up** and **Alt+Down** when a shortcut's drag grip has focus.
+Keyboard behavior can depend on focus. For example, text entry fields may use keys for editing rather than file navigation. Hold **Shift** and click to select a range, or type a filename with the file list focused to jump to a match. In Manual Quick Access sorting, use **Alt+Up** and **Alt+Down** when a shortcut's drag grip has focus.

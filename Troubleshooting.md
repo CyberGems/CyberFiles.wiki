@@ -8,6 +8,10 @@ The desktop development helper and Vite use `127.0.0.1:3001`. If this port is al
 
 The browser preview is only for UI testing. It cannot enumerate the computer like This PC in the desktop app. Folder selection depends on browser support for the File System Access API, a secure context, a user gesture, and browser permission. Use the Windows desktop app to test native drive and Shell behavior.
 
+## Flat view is disabled or incomplete
+
+Flat view is available in the desktop app when the current folder has visible subfolders. It respects hidden-item visibility. If some nested locations cannot be read, CyberFiles displays a warning and marks the list as incomplete.
+
 ## Delete is unavailable on a network share or mapped drive
 
 This is an intentional current restriction. Native Recycle Bin deletion accepts only supported local fixed or removable drives. UNC paths and mapped network drives are rejected. See [File Operations and Safety](File-Operations-and-Safety).
