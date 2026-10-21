@@ -15,10 +15,13 @@ Choose **Manual** to arrange shortcuts by dragging their grip. With a grip focus
 ## Navigate folders
 
 - Double-click a folder or press **Enter** to open it.
+- Use the address bar to move around: each segment is clickable, a parent segment navigates back, and clicking the current segment refreshes the listing. The chevron at the right edge opens recent folders.
 - Press **Backspace** to go to the parent folder.
 - When enabled, double-clicking an empty area of the file pane also goes to the parent folder. This behavior can be turned off in Settings.
 - Use the folder tabs to keep locations open. Each pane has its own tabs and navigation state. Right-click a tab for options to duplicate, rename, color, lock, reopen, or close tabs. Right-click the tab bar to move it above or below the list or to either side of the pane.
 - Use the layout controls to switch between a single pane, vertical split, or horizontal split.
+
+With mouse gestures enabled, hold the right mouse button in the file list and drag left to go back, right to go forward, up to reach the start of the list, or down to reach the end. Changing direction sharply or holding for two seconds cancels the gesture, and a plain right-click still opens the context menu.
 
 After entering a folder, the sidebar shows that folder's context instead of returning to the location launcher. Use its Home button to return to the launcher, copy the folder path, or create a ZIP of the current folder when available.
 

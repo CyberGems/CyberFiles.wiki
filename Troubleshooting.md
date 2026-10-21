@@ -1,8 +1,8 @@
 # Troubleshooting
 
-## The development server conflicts on port 3001
+## The development server conflicts on port 1421
 
-The desktop development helper and Vite use `127.0.0.1:3001`. If this port is already occupied, the helper treats the existing listener as the CyberFiles frontend and reuses it. Close the stale or unrelated process on port 3001, then restart CyberFiles with `npm run dev:desktop`.
+The desktop development helper and Vite use `127.0.0.1:1421`. Before starting Tauri, the helper checks whether that port already serves a CyberFiles Vite instance: if it does, the helper reuses it, and if another application owns the port, the helper stops with an error instead of reusing an unrelated server. Close the stale or unrelated process on port 1421, then restart CyberFiles with `npm run dev:desktop`.
 
 ## A folder or drive cannot be opened in the browser preview
 

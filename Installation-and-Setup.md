@@ -4,7 +4,7 @@ CyberFiles is a Windows desktop application built with Tauri, Rust, and a web UI
 
 ## Download and install a release
 
-The current Windows x64 prerelease is [CyberFiles v0.4.0](https://github.com/CyberGems/CyberFiles/releases/tag/v0.4.0). For the recommended installer, download `CyberFiles_0.4.0_x64-setup.exe`. For the portable edition, download `CyberFiles_0.4.0_x64-portable.zip`. The `SHA256SUMS.txt` asset contains checksums for both packages.
+The current Windows x64 prerelease is [CyberFiles v0.5.0](https://github.com/CyberGems/CyberFiles/releases/tag/v0.5.0). For the recommended installer, download `CyberFiles_0.5.0_x64-setup.exe`. For the portable edition, download `CyberFiles_0.5.0_x64-portable.zip`. The `SHA256SUMS.txt` asset contains checksums for both packages.
 
 The NSIS installer offers current-user or system-wide installation. Choosing system-wide installation may require administrator approval. If the WebView2 runtime is missing, setup downloads its bootstrapper, so an internet connection is needed during installation.
 
@@ -57,7 +57,7 @@ npm run test:native
 
 ## Browser preview for testing only
 
-`npm run dev:vite-internal` starts Vite on `http://127.0.0.1:3001` for UI-only troubleshooting. The normal desktop command, `npm run dev:desktop`, starts Tauri and manages this server automatically. The browser preview is for development and testing only; it cannot enumerate Windows drives or use native Windows Shell, Recycle Bin, or global-shortcut features.
+`npm run dev:vite-internal` starts Vite on `http://127.0.0.1:1421` for UI-only troubleshooting. The normal desktop command, `npm run dev:desktop`, starts Tauri and manages this server automatically. The browser preview is for development and testing only; it cannot enumerate Windows drives or use native Windows Shell, Recycle Bin, or global-shortcut features.
 
 In a supporting browser, the preview can ask the user to select a folder using the File System Access API. Browser support is limited, the API requires a secure context and a user gesture, and access is governed by browser permissions. See MDN's [`showDirectoryPicker()` documentation](https://developer.mozilla.org/en-US/docs/Web/API/Window/showDirectoryPicker). These browser constraints do not define the capabilities of the Windows desktop app.
 

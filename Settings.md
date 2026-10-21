@@ -2,6 +2,8 @@
 
 Open Settings from the app toolbar. Theme, language, view and layout preferences, display options, and navigation options are saved on the device.
 
+The search field at the top filters every section at once. Matching settings stay visible with their category label, and the panel reports how many settings match the current text.
+
 ## Appearance
 
 | Option | Default | Description |
@@ -19,6 +21,8 @@ Open Settings from the app toolbar. Theme, language, view and layout preferences
 | Insert new tabs next to the current tab | On | Places a new tab immediately to the right of the active tab |
 | Folder tab position | Top | Places the tab bar above or below the list or on either side of both panes. Change it here or from the tab-bar menu. |
 | Double-click empty space to go up | On | Double-clicking an unused area of a file pane navigates to its parent folder |
+| Right-click mouse gestures | On | Holding the right mouse button in the file list and dragging left or right navigates back or forward; dragging up or down jumps to the start or end of the list |
+| New tab content | Default folder | What a new tab opens: the default folder, the current folder, a duplicate of the tab, your home folder, an empty tab, or a specific location |
 | Keep folder style between folders (Lock) | On | Preserves view, sort order, and Details column widths during navigation |
 
 The Lock control is also available in the main file pane. The toolbar toggle and this Settings option control the same preference.
