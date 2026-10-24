@@ -4,9 +4,9 @@ CyberFiles is a Windows desktop application built with Tauri, Rust, and a web UI
 
 ## Download and install a release
 
-The current Windows x64 prerelease is [CyberFiles v0.5.0](https://github.com/CyberGems/CyberFiles/releases/tag/v0.5.0). For the recommended installer, download `CyberFiles_0.5.0_x64-setup.exe`. For the portable edition, download `CyberFiles_0.5.0_x64-portable.zip`. The `SHA256SUMS.txt` asset contains checksums for both packages.
+The current Windows x64 prerelease is [CyberFiles v0.6.0](https://github.com/CyberGems/CyberFiles/releases/tag/v0.6.0). For the recommended installer, download `CyberFiles_0.6.0_x64-setup.exe`. For the portable edition, download `CyberFiles_0.6.0_x64-portable.zip`. The `SHA256SUMS.txt` asset contains checksums for both packages.
 
-The NSIS installer offers current-user or system-wide installation. Choosing system-wide installation may require administrator approval. If the WebView2 runtime is missing, setup downloads its bootstrapper, so an internet connection is needed during installation.
+The NSIS installer offers current-user or system-wide installation. Choosing system-wide installation may require administrator approval. Setup uses the CyberFiles artwork and follows the system language, English or Spanish, without a language selector. If the WebView2 runtime is missing, setup downloads its bootstrapper, so an internet connection is needed during installation.
 
 For a portable copy, extract the ZIP and run `CyberFiles.exe`. It stores settings and user data in the `CyberFiles_Data` folder beside the executable; keep that folder when moving or backing up the app. The portable profile is separate from the installed app and requires the WebView2 Evergreen Runtime.
 

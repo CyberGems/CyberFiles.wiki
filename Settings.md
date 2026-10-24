@@ -12,6 +12,7 @@ The search field at the top filters every section at once. Matching settings sta
 | Gray theme | Off | A grayscale theme |
 | Light theme | Off | A light appearance |
 | Language | Spanish | The interface supports Spanish and English |
+| Toolbar labels | Bottom | Shows the name of each action next to its icon, on the right, left, top or bottom, or keeps icons only. Keyboard shortcuts stay in the button tooltips. |
 
 ## Navigation and views
 
@@ -23,6 +24,7 @@ The search field at the top filters every section at once. Matching settings sta
 | Double-click empty space to go up | On | Double-clicking an unused area of a file pane navigates to its parent folder |
 | Right-click mouse gestures | On | Holding the right mouse button in the file list and dragging left or right navigates back or forward; dragging up or down jumps to the start or end of the list |
 | New tab content | Default folder | What a new tab opens: the default folder, the current folder, a duplicate of the tab, your home folder, an empty tab, or a specific location |
+| Typing activates the filter | On | The first letter typed in a pane fills the filter bar instead of jumping to the first file starting with it. It works with a selection too: the filter is edited inside the action row. Turn it off to use the classic type-ahead jump. |
 | Keep folder style between folders (Lock) | On | Preserves view, sort order, and Details column widths during navigation |
 
 The Lock control is also available in the main file pane. The toolbar toggle and this Settings option control the same preference.
@@ -39,10 +41,21 @@ The file-list toolbar toggles whether hidden files and folders are included. Set
 
 Quick Access sorting is controlled from the sidebar. Choose Manual, A–Z, or Z–A there.
 
+## Deletion
+
+| Option | Default | Description |
+| --- | --- | --- |
+| Ask for confirmation before deleting | On | Turn it off to delete without a dialog. If it was unchecked from the delete dialog itself, turn it back on here. |
+| Permanent deletion by default | Off | Deletions skip the Recycle Bin and cannot be undone |
+
+The delete dialog has a **Don't ask again** check that remembers the mode ticked in that same dialog. The confirmation and that remembered answer are independent: turning the confirmation back on restores the dialog without losing the remembered mode.
+
 ## Global shortcut
 
 The desktop app enables **Alt+Shift+F** by default to show or hide CyberFiles. You can record a different shortcut, disable it, or restore the default. The shortcut is desktop-only. Registration can fail if another application already uses the same combination.
 
-## Persistence
+## Reset
 
-Preferences are stored locally for the current user. They are not account-synced. Some features, including the global shortcut and Windows Shell integration, are available only in the Windows desktop app.
+**Reset to factory settings** in the General section returns every preference to its initial value: settings, folder styles, Quick Access entries, the Recents history and saved layouts and sessions. It also rewrites the global shortcut and the instance behaviour stored outside the interface. Your files are not touched, and the app restarts to apply the defaults.
+
+Some features, including the global shortcut and Windows Shell integration, are available only in the Windows desktop app.

@@ -14,8 +14,8 @@ The Windows desktop app performs file operations on the real filesystem. The bro
 | Preview archive | Lists entries in supported ZIP and RAR archives. Password-protected archives may require a password. |
 | Extract archive | Extracts a supported ZIP or RAR archive here or into a folder named after it. |
 | Create ZIP | Creates a ZIP archive from selected items or the current folder. Password-protected ZIP creation is not currently available. |
-| Copy Path | Copies the displayed path text to the clipboard. It does not copy the file. |
-| Delete | After confirmation, asks Windows to move supported items to the Recycle Bin. |
+| Copy Path | Copies the path of the selection, or of the current folder when nothing is selected, to the clipboard. It does not copy the file. |
+| Delete | Moves supported items to the Recycle Bin, or deletes them permanently when the permanent option is ticked in the dialog. |
 | Empty Recycle Bin | After separate confirmation, permanently empties the Windows Recycle Bin. This cannot be undone. |
 
 Copy and move reject a destination inside the source folder. Symbolic links and unsupported item types are not followed during copying. If an operation reports partial completion, check the per-item errors before retrying so successful items are not duplicated.
@@ -24,7 +24,13 @@ Copy and move reject a destination inside the source folder. Symbolic links and 
 
 Copy, move, extraction, and ZIP creation requests are added to the integrated File Operations activity center. Operations run through a queue; the active operation can be paused, resumed, or canceled, and queued work can be removed. The activity center shows progress and recent results. Use its floating activity button to reopen it when collapsed. Password-protected extractions remain visible there until a password is supplied or the operation is canceled.
 
-The toolbar undo history keeps up to ten recent actions. Only operations with a safe inverse can be undone; an unsupported or partially completed action may be unavailable. Permanent deletion and emptying the Recycle Bin cannot be undone.
+The toolbar undo history keeps up to ten recent actions, and the same list is reachable from the pane context menu. Only operations with a safe inverse can be undone; an unsupported or partially completed action may be unavailable. Permanent deletion and emptying the Recycle Bin cannot be undone.
+
+A recycle delete is recorded as undoable as soon as Windows reports where each item landed, so the entry does not wait for the Recycle Bin to be read. Restoring resolves the recorded item directly instead of scanning the bin, which keeps undo immediate even when the bin holds tens of thousands of entries.
+
+## Delete confirmation
+
+The delete dialog can be turned off in two ways: tick **Don't ask again** inside the dialog, which also remembers whether the permanent option was selected, or switch off **Ask for confirmation before deleting** in Settings › General › Deletion. Both paths meet in the same Settings section, which restores the dialog without losing the remembered mode. **Shift+Delete** opens the dialog with permanent deletion already ticked, but a remembered answer still wins, because choosing not to be asked promised that exact mode.
 
 ## Delete and network locations
 

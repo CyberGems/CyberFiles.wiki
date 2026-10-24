@@ -16,6 +16,18 @@ Flat view is available in the desktop app when the current folder has visible su
 
 This is an intentional current restriction. Native Recycle Bin deletion accepts only supported local fixed or removable drives. UNC paths and mapped network drives are rejected. See [File Operations and Safety](File-Operations-and-Safety).
 
+## Delete did not ask for confirmation, or asked again after I turned it off
+
+The dialog has a **Don't ask again** check that remembers both the answer and the mode ticked at the time, so a later **Shift+Delete** will not bring the dialog back. Open Settings › General › Deletion and switch **Ask for confirmation before deleting** back on to restore it; the remembered mode stays as it was. Check the same section if deletions are skipping the Recycle Bin when you expected them to go there.
+
+## Typing a letter opens the filter instead of jumping to a file
+
+This is the default. Turn off **Typing activates the filter** in Settings › Navigation to bring back the type-ahead jump, where the first letter selects the first matching name and repeating it cycles through the matches.
+
+## A file I opened is not listed in Recents
+
+Recents records files opened or previewed inside CyberFiles, not files opened from Windows, and it keeps the most recent 500 entries. Removing an entry from the list removes it from that log, and clearing the history empties it. The location lists the current contents of the log; it does not read Windows recent-item data.
+
 ## A file operation fails or reports partial completion
 
 CyberFiles reports per-item failures for copy, move, and batch rename. Check the reported paths and reason, then retry only the items that did not complete. Symbolic links and unsupported item types are not copied. A folder cannot be copied or moved inside itself. See [File Operations and Safety](File-Operations-and-Safety).

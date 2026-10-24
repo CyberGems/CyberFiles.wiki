@@ -4,13 +4,17 @@
 
 The desktop app opens to a This PC view instead of choosing a folder for you. It shows available drives and shortcuts to common Windows folders such as Desktop, Documents, Downloads, Pictures, Music, and Videos. Select a drive or folder to begin browsing. Niche locations such as 3D Objects are intentionally not included.
 
-The sidebar also provides locations and recent items. Opening a sidebar location in a new tab is enabled by default and can be changed in [Settings](Settings). Large directories load progressively: scrolling near the end adds more rows automatically while the status bar keeps the full file, folder, and item counts.
+The sidebar holds locations only: Quick Access, drives, advanced Windows folders, the Recycle Bin and Recents. Opening a sidebar location in a new tab is enabled by default and can be changed in [Settings](Settings). Hide the panel with **Ctrl+L**, the button next to the properties toggle or the command palette, and both panes take the full width; the choice is saved with layouts. Large directories load progressively: scrolling near the end adds more rows automatically while the status bar keeps the full file, folder, and item counts.
 
 ## Quick Access
 
 Add a folder from the sidebar's **+** button or right-click a folder in the file list and choose **Add to Quick Access**. Custom shortcuts can be renamed or removed from the sidebar.
 
 Choose **Manual** to arrange shortcuts by dragging their grip. With a grip focused, **Alt+Up** and **Alt+Down** also move it. Choose **A–Z** or **Z–A** to sort by name. CyberFiles remembers the selected sort mode and manual order on this device.
+
+## Recents
+
+**Recents** is a virtual location in the sidebar that lists the files you opened or previewed in CyberFiles, newest first. It is fed by the app's own access log, not by Windows. In Details view the modified column becomes **Last opened**, so you can sort by it. Right-click an entry to remove it from the list, or clear the whole history from the pane menu. Paste, drop, create and compress actions are unavailable there, as in the Recycle Bin, because the location has no folder of its own.
 
 ## Navigate folders
 
@@ -23,7 +27,7 @@ Choose **Manual** to arrange shortcuts by dragging their grip. With a grip focus
 
 With mouse gestures enabled, hold the right mouse button in the file list and drag left to go back, right to go forward, up to reach the start of the list, or down to reach the end. Changing direction sharply or holding for two seconds cancels the gesture, and a plain right-click still opens the context menu.
 
-After entering a folder, the sidebar shows that folder's context instead of returning to the location launcher. Use its Home button to return to the launcher, copy the folder path, or create a ZIP of the current folder when available.
+The sidebar never switches away from the locations tree when you navigate or select something, so the tree stays available while you work. Copy the current folder path, create a ZIP of it, or open the Windows properties dialog from the pane's action bar and context menu.
 
 ## Choose a view
 
@@ -35,9 +39,9 @@ Use Flat view in the desktop app to list items from all visible subfolders in on
 
 ## Select and inspect items
 
-Click an item to select it. Use **Ctrl+A** to select all visible items. Hold **Shift** while clicking or pressing an arrow key to select a range. With the file list focused, type a filename to jump to a matching item. Selecting an item reveals contextual actions and can populate the right-side preview and properties pane. In the desktop app, the Windows properties button opens the original Windows properties dialog for a supported filesystem item. Folder tooltips and the Properties pane show direct child counts and a content-type summary.
+Click an item to select it. Use **Ctrl+A** to select all visible items. Hold **Shift** while clicking or pressing an arrow key to select a range. With the file list focused, typing fills the pane's filter; turn off **Typing activates the filter** in [Settings](Settings) to jump to a matching filename instead. Each pane has a single action row: with nothing selected it holds the filter, the item count and the menu, and with a selection it swaps to the count chip, the pane actions (copy, move, rename, copy path, delete) and the same menu. Clicking the name of an already selected item starts an inline rename. Selecting an item also populates the right-side preview and properties pane. In the desktop app, the Windows properties button opens the original Windows properties dialog for a supported filesystem item. Folder tooltips and the Properties pane show direct child counts and a content-type summary.
 
-When the selection is cleared, the right-side pane can show the folder currently being browsed. Clicking an unused area of the file pane clears the current selection. If the right-side pane is closed, use the preview or Properties action to open it. The status bar summarizes folder contents, selection size, and the active drive capacity. Hover over its storage or clock details to see larger breakdowns, including the full date and time.
+When the selection is cleared, the right-side pane can show the folder currently being browsed. Clicking an unused area of the file pane clears the current selection. If the right-side pane is closed, use the preview or Properties action to open it. The status bar summarizes folder contents, selection size, and the active drive capacity. Its counters are buttons: the item count opens the selection shortcuts (all, files only, folders only), the selected count clears the selection, and the folder size explains what it adds up. Hover over its storage or clock details to see larger breakdowns, including the full date and time.
 
 ## Archive files
 
@@ -53,4 +57,4 @@ Press **Ctrl+F** to search by name, path, and content that CyberFiles can read. 
 
 ## Important before changing files
 
-In the Windows desktop app, Copy, Move, Rename, Batch Rename, New Folder, and archive operations change the real filesystem. Review the source and destination before confirming an operation. Name conflicts are given a distinct name instead of overwriting the existing item. Some operations can report partial completion when individual paths fail. See [File Operations and Safety](File-Operations-and-Safety) for current limits. Recent supported operations can be undone from the toolbar history. The browser preview is for UI testing and does not perform these native disk operations.
+In the Windows desktop app, Copy, Move, Rename, Batch Rename, New Folder, and archive operations change the real filesystem. Review the source and destination before confirming an operation. Name conflicts are given a distinct name instead of overwriting the existing item. Some operations can report partial completion when individual paths fail. See [File Operations and Safety](File-Operations-and-Safety) for current limits. Recent supported operations can be undone from the toolbar history or from the pane context menu. The browser preview is for UI testing and does not perform these native disk operations.
