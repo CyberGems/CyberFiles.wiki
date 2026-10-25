@@ -10,6 +10,16 @@ The NSIS installer offers current-user or system-wide installation. Choosing sys
 
 For a portable copy, extract the ZIP and run `CyberFiles.exe`. It stores settings and user data in the `CyberFiles_Data` folder beside the executable; keep that folder when moving or backing up the app. The portable profile is separate from the installed app and requires the WebView2 Evergreen Runtime.
 
+## Updates
+
+Installed copies update themselves. CyberFiles reads the signed release manifest on start and every six hours; when a newer version exists it shows the release notes with the choice to install now, postpone, or skip that version. The installer keeps the installation type chosen during setup (current user or system-wide) and CyberFiles restarts when it finishes. The download is only installed when its signature matches the release, so a modified file is rejected.
+
+About CyberFiles, opened from the tray menu, runs a check on demand and reports the reason when the manifest cannot be reached. The same window turns the automatic check off.
+
+The portable edition does not update itself, because the installer does not own that folder. About CyberFiles links to the releases page instead: download the new ZIP and replace the old files, keeping the `CyberFiles_Data` folder beside the executable.
+
+The manifest is published on the `updater` branch rather than as a `latest` release asset, because every 0.x release is marked as a pre-release and GitHub's `releases/latest` endpoint skips those.
+
 ## Run from source
 
 From the repository root:
