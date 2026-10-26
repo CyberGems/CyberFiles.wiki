@@ -6,7 +6,7 @@ CyberFiles is a Windows desktop application built with Tauri, Rust, and a web UI
 
 The current Windows x64 prerelease is [CyberFiles v0.6.0](https://github.com/CyberGems/CyberFiles/releases/tag/v0.6.0). For the recommended installer, download `CyberFiles_0.6.0_x64-setup.exe`. For the portable edition, download `CyberFiles_0.6.0_x64-portable.zip`. The `SHA256SUMS.txt` asset contains checksums for both packages.
 
-The NSIS installer offers current-user or system-wide installation. Choosing system-wide installation may require administrator approval. Setup uses the CyberFiles artwork and follows the system language, English or Spanish, without a language selector. If the WebView2 runtime is missing, setup downloads its bootstrapper, so an internet connection is needed during installation.
+The NSIS installer offers current-user or system-wide installation. Choosing system-wide installation may require administrator approval. Setup uses the CyberFiles artwork and follows the system language, English or Spanish, without a language selector, and the final setup page offers to run CyberFiles as soon as setup finishes. If the WebView2 runtime is missing, setup downloads its bootstrapper, so an internet connection is needed during installation.
 
 For a portable copy, extract the ZIP and run `CyberFiles.exe`. It stores settings and user data in the `CyberFiles_Data` folder beside the executable; keep that folder when moving or backing up the app. The portable profile is separate from the installed app and requires the WebView2 Evergreen Runtime.
 
@@ -19,6 +19,14 @@ About CyberFiles, opened from the tray menu, runs a check on demand and reports 
 The portable edition does not update itself, because the installer does not own that folder. About CyberFiles links to the releases page instead: download the new ZIP and replace the old files, keeping the `CyberFiles_Data` folder beside the executable.
 
 The manifest is published on the `updater` branch rather than as a `latest` release asset, because every 0.x release is marked as a pre-release and GitHub's `releases/latest` endpoint skips those.
+
+## Windows integration
+
+Settings › General has a **Windows integration** section with two optional integrations. Both write per-user registry data only, so neither needs administrator approval, and both are available in the Windows desktop app only.
+
+**Open in CyberFiles context menu.** Adds an **Open in CyberFiles** entry to the right-click menu of every folder, including the folder background inside an Explorer window. Choosing it opens that folder in a new CyberFiles tab. Turning the option off removes the entry, and uninstalling CyberFiles removes it as well. If CyberFiles is already running, using the entry brings the open window to the front; opening the folder inside the running window is planned for a future version.
+
+**Start with Windows.** Launches CyberFiles automatically when you sign in, registered through the per-user Windows Run entry. When this is on, a **Start minimized** option appears, on by default: sign-in launches stay in the system tray instead of showing the window, while any launch you make yourself always shows the window. Turning the option off removes the Run entry, and uninstalling CyberFiles removes it as well.
 
 ## Run from source
 
@@ -85,6 +93,8 @@ The portable edition has no uninstaller. Delete the extracted folder, including 
 - Program files
 - Start Menu and desktop shortcuts, if they were created
 - The remembered install folder (kept in the registry so a reinstall can land in the same place)
+- The Explorer **Open in CyberFiles** menu entry, if it was enabled
+- The start-with-Windows Run entry, if it was enabled
 - Settings and the WebView2 profile, only when **Delete app data** is ticked
 
 ### What Is Kept
