@@ -71,6 +71,28 @@ npm run test:native
 
 In a supporting browser, the preview can ask the user to select a folder using the File System Access API. Browser support is limited, the API requires a secure context and a user gesture, and access is governed by browser permissions. See MDN's [`showDirectoryPicker()` documentation](https://developer.mozilla.org/en-US/docs/Web/API/Window/showDirectoryPicker). These browser constraints do not define the capabilities of the Windows desktop app.
 
+## Uninstallation
+
+### Standard Uninstall
+1. Windows Settings → Apps → Installed Apps
+2. Find CyberFiles → Click **Uninstall**
+
+The confirm page offers a **Delete app data** checkbox, off by default. Tick it to also remove your settings and the WebView2 profile; leave it off to keep them for a future reinstall.
+
+The portable edition has no uninstaller. Delete the extracted folder, including `CyberFiles_Data`, when you no longer need it.
+
+### What Gets Removed
+- Program files
+- Start Menu and desktop shortcuts, if they were created
+- The remembered install folder (kept in the registry so a reinstall can land in the same place)
+- Settings and the WebView2 profile, only when **Delete app data** is ticked
+
+### What Is Kept
+- Settings (`%APPDATA%\com.cybergems.cyberfiles`) and the WebView2 profile (`%LOCALAPPDATA%\com.cybergems.cyberfiles`), kept by default
+- Your files: uninstalling removes only what the installer added, never your documents or folders
+
+> ⚠️ To remove all data, tick **Delete app data** while uninstalling, or delete both folders afterwards.
+
 ## Future releases
 
 Pushing an annotated `v*` tag that matches the versions in `package.json` and `src-tauri/tauri.conf.json` automatically builds and publishes a release. Include a concise user-facing summary in the tag message; it becomes the release summary.
