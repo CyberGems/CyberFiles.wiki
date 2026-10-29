@@ -14,6 +14,7 @@ These are the shortcuts currently shown by CyberFiles. File operations run again
 | **Ctrl+L** | Show or hide the locations panel |
 | **F7** | Create a folder in the current location |
 | **Ctrl+F** | Search by name, path, or available content |
+| **Ctrl+J** | Open the Operations Center to view recent file activity and queues |
 | **Ctrl+K** | Open the command palette for commands and locations |
 | **Ctrl+A** | Select all visible items |
 | **Shift+Arrow keys** | Extend selection through a range in the file list |
