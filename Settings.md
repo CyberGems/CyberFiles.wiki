@@ -36,6 +36,10 @@ The Lock control is also available in the main file pane. The toolbar toggle and
 | Highlight recent items | On | Adds bold text and a subtle amber accent to files and folders created or modified in the last 24 hours |
 | Image thumbnails in tooltips | On | Shows a thumbnail when hovering over an image file |
 | Allow multiple instances | Off | CyberFiles opens a single instance by default. The setting applies to future launches; already-open windows remain open |
+| Startup behavior | Continue where I left off | What CyberFiles opens on launch: the last workspace or the last session and layout used, a fresh This PC view, or a saved folder session chosen below. Changing it here does not switch the session that is open right now. |
+| Startup session | Starting session | Shown only when the startup behavior is a saved folder session. Choose the starting session or one of the saved session profiles to open on launch; sessions are managed in Layouts and sessions. |
+
+Layout, column, and view preferences are always saved on the device and restored on the next launch independently of the startup behavior. See [How Do You Use CyberFiles](How-Do-You-Use#layouts-sessions-and-workspaces) for how layout and session profiles fit into this.
 
 The file-list toolbar toggles whether hidden files and folders are included. Settings lets you customize their text color, optional highlight background, bold, and italic appearance.
 

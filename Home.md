@@ -10,7 +10,7 @@ This wiki explains how to use the desktop app and documents its current behavior
 
 | Page | What it covers |
 | --- | --- |
-| [How Do You Use CyberFiles](How-Do-You-Use) | Browse This PC, use panes and tabs, change views, and inspect items |
+| [How Do You Use CyberFiles](How-Do-You-Use) | Browse This PC, use panes and tabs, change views, and manage layouts, sessions, and workspaces |
 | [Settings](Settings) | Themes, language, navigation behavior, recent-item display, startup, and global shortcut |
 | [Keyboard Shortcuts](Keyboard-Shortcuts) | Current keyboard commands |
 

@@ -4,7 +4,7 @@
 
 The desktop app opens to a This PC view instead of choosing a folder for you. It shows available drives and shortcuts to common Windows folders such as Desktop, Documents, Downloads, Pictures, Music, and Videos. Select a drive or folder to begin browsing. Niche locations such as 3D Objects are intentionally not included.
 
-The sidebar holds locations only: Quick Access, drives, advanced Windows folders, the Recycle Bin and Recents. Opening a sidebar location in a new tab is enabled by default and can be changed in [Settings](Settings). Hide the panel with **Ctrl+L**, the button next to the properties toggle or the command palette, and both panes take the full width; the choice is saved with layouts. Large directories load progressively: scrolling near the end adds more rows automatically while the status bar keeps the full file, folder, and item counts.
+The sidebar holds locations only: Quick Access, drives, advanced Windows folders, the Recycle Bin and Recents. Opening a sidebar location in a new tab is enabled by default and can be changed in [Settings](Settings). Hide the panel with **Ctrl+L**, the button next to the properties toggle or the command palette, and both panes take the full width; the choice is saved on this device automatically. Large directories load progressively: scrolling near the end adds more rows automatically while the status bar keeps the full file, folder, and item counts.
 
 ## Quick Access
 
@@ -36,6 +36,20 @@ The available views include Details, Compact, and icon-based views. In Details v
 The Lock control keeps the current view style, sort order, and Details column widths while navigating to another folder. Lock is on by default. With Lock off, folders use their default style instead. Media folders can choose an icon or thumbnail-oriented default.
 
 Use Flat view in the desktop app to list items from all visible subfolders in one recursive list. The control is available when the open folder has visible subfolders. Turn it off to return to direct contents only.
+
+## Layouts, sessions, and workspaces
+
+Daily panel preferences persist by themselves. The pane arrangement (single pane, vertical or horizontal split), the sidebar and preview visibility, the split sizes, the folder tab position, and the Details column order and widths are saved on this device after every change, and CyberFiles reopens with the same arrangement.
+
+The **Layouts and sessions** manager (toolbar button in the header, also reachable from the command palette) stores named snapshots on top of that:
+
+- A **layout profile** keeps the arrangement, split sizes, columns, and tab position at the time it is saved. Loading a profile applies its snapshot immediately; this is expected, because restoring a profile must reproduce exactly what it stored. The manager marks the profile in use as **Active** and shows **Saved** or **Unsaved** depending on whether the current arrangement matches its snapshot.
+- A **session profile** keeps the tabs, folders, and navigation history of both panes.
+- A **workspace** pairs one layout profile and one session profile into a single switch that you can load at any time.
+
+Closing CyberFiles with unsaved layout or session changes asks what to do before quitting: **Save and continue** writes the current state into the active profiles, and **Discard changes** leaves the profiles as they were. Loading a different profile, workspace, or session prompts the same question first.
+
+The first time a version of CyberFiles with this profile system runs, the appearance in use at that moment is kept in profiles named **Previous layout** and **Previous session** (in the Spanish interface, **Diseño anterior** and **Sesión anterior**), as long as it differs from the built-in default. You can load, rename, or delete them like any other profile.
 
 ## Select and inspect items
 
