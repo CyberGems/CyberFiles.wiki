@@ -13,6 +13,9 @@ The search field at the top filters every section at once. Matching settings sta
 | Light theme | Off | A light appearance |
 | Language | Spanish | The interface supports Spanish and English |
 | Toolbar labels | Bottom | Shows the name of each action next to its icon, on the right, left, top or bottom, or keeps icons only. Keyboard shortcuts stay in the button tooltips. |
+| Lister text size | Normal | Scales the text of the file list, its rows and column headers together: Small, Normal, Large or Extra large |
+| Toast duration | 3.2 s | How long notification toasts stay on screen, from 1.5 to 15 seconds. Hovering a toast pauses the countdown and a close button dismisses it. |
+| Completed operations count | On | Shows on the status bar operations button how many operations finished since your last review; the count resets when you open the operations center |
 
 ## Navigation and views
 

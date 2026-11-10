@@ -10,7 +10,8 @@ These are the shortcuts currently shown by CyberFiles. File operations run again
 | **F2** | Rename the selected item |
 | **Ctrl+Shift+C** | Copy the path of the selection, or of the current folder when nothing is selected |
 | **Ctrl+R** | Open batch rename |
-| **Space** or **F3** | Show or hide the preview |
+| **F3** | Show or hide the preview |
+| **Space** | Select or deselect the focused item |
 | **Ctrl+L** | Show or hide the locations panel |
 | **F7** | Create a folder in the current location |
 | **Ctrl+F** | Search by name, path, or available content |
@@ -26,4 +27,4 @@ These are the shortcuts currently shown by CyberFiles. File operations run again
 | **Esc** | Close dialogs and leave the filter |
 | **Alt+Shift+F** | Show or hide the desktop app. This global shortcut is configurable in Settings. |
 
-Keyboard behavior can depend on focus. For example, text entry fields may use keys for editing rather than file navigation. Hold **Shift** and click to select a range. With the file list focused, typing fills the filter; turn off **Typing activates the filter** in [Settings](Settings) to jump to a matching filename instead, where repeating the letter cycles through the matches. In Manual Quick Access sorting, use **Alt+Up** and **Alt+Down** when a shortcut's drag grip has focus.
+Keyboard behavior can depend on focus. For example, text entry fields may use keys for editing rather than file navigation. Hold **Shift** and click to select a range. With the file list focused, typing fills the filter; turn off **Typing activates the filter** in [Settings](Settings) to jump to a matching filename instead, where repeating the letter cycles through the matches. In Manual Quick Access sorting, use **Alt+Up** and **Alt+Down** when a shortcut's drag grip has focus. Context menus and tab menus are fully keyboard navigable: arrow keys move between items and bands, **Enter** or **Space** activates the focused item, and submenus open as anchored flyouts next to their trigger.
