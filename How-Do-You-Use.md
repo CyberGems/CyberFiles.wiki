@@ -52,6 +52,8 @@ The **Layouts and sessions** manager (toolbar button in the header, also reachab
 
 Closing CyberFiles with unsaved layout or session changes asks what to do before quitting: **Save and continue** writes the current state into the active profiles, and **Discard changes** leaves the profiles as they were. Loading a different profile, workspace, or session prompts the same question first.
 
+If CyberFiles is force-closed, crashes, or the power cuts, the tabs in use (including their history and active filters) are continuously snapshotted to disk through atomic writes. The next launch then opens a **Session recovery** dialog comparing what was in flight against the session that would boot normally (tab counts, per-tab status, the active tab of each pane), with options to recover or discard. A clean quit clears the snapshot, so the dialog only appears after a real failure. With multiple instances allowed, the snapshot is shared between instances and the last writer wins.
+
 The first time a version of CyberFiles with this profile system runs, the appearance in use at that moment is kept in profiles named **Previous layout** and **Previous session** (in the Spanish interface, **Diseño anterior** and **Sesión anterior**), as long as it differs from the built-in default. You can load, rename, or delete them like any other profile.
 
 ## Select and inspect items
