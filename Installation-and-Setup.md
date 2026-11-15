@@ -1,3 +1,5 @@
+**English** · [Español](Installation-and-Setup-es)
+
 # Installation and Setup
 
 CyberFiles is a Windows desktop application built with Tauri, Rust, and a web UI. Follow the official [Tauri Windows prerequisites](https://v2.tauri.app/start/prerequisites/) for the required Rust toolchain, Microsoft C++ build tools, and WebView2 environment.

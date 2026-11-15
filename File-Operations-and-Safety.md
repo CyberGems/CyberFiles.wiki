@@ -1,3 +1,5 @@
+**English** · [Español](File-Operations-and-Safety-es)
+
 # File Operations and Safety
 
 The Windows desktop app performs file operations on the real filesystem. The browser preview is for UI testing and does not use the native Windows file-operation handlers.

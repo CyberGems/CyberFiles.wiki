@@ -1,3 +1,5 @@
+**English** · [Español](Settings-es)
+
 # Settings
 
 Open Settings from the app toolbar. Theme, language, view and layout preferences, display options, and navigation options are saved on the device.

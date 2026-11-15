@@ -1,3 +1,5 @@
+**English** · [Español](Home-es)
+
 # CyberFiles Wiki
 
 CyberFiles is a Windows desktop file manager by CyberGems. It brings drive and folder browsing with progressive loading for large directories, network drive browsing and mapping, recursive flat views, flexible folder tabs and panes, configurable views, ZIP and RAR archive tools, queued file operations with progress controls, undo for supported actions, and selected Windows Shell features into one interface.

@@ -1,3 +1,5 @@
+**English** · [Español](Troubleshooting-es)
+
 # Troubleshooting
 
 ## The development server conflicts on port 1421

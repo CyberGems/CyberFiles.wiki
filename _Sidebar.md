@@ -1,15 +1,27 @@
-**CyberFiles**
+## CyberFiles Wiki
 
-* [Home](Home)
+<details>
+<summary>Español — índice</summary>
 
-**Using CyberFiles**
+### [Inicio](Home-es)
 
-* [How Do You Use CyberFiles](How-Do-You-Use)
-* [Settings](Settings)
-* [Keyboard Shortcuts](Keyboard-Shortcuts)
+- [¿Cómo se usa CyberFiles?](How-Do-You-Use-es)
+- [Configuración](Settings-es)
+- [Atajos de teclado](Keyboard-Shortcuts-es)
+- [Operaciones de archivos y seguridad](File-Operations-and-Safety-es)
+- [Instalación y configuración](Installation-and-Setup-es)
+- [Solución de problemas](Troubleshooting-es)
+</details>
 
-**Reference**
+### [Home](Home)
 
-* [File Operations and Safety](File-Operations-and-Safety)
-* [Installation and Setup](Installation-and-Setup)
-* [Troubleshooting](Troubleshooting)
+- [How Do You Use CyberFiles](How-Do-You-Use)
+- [Settings](Settings)
+- [Keyboard Shortcuts](Keyboard-Shortcuts)
+- [File Operations and Safety](File-Operations-and-Safety)
+- [Installation and Setup](Installation-and-Setup)
+- [Troubleshooting](Troubleshooting)
+
+---
+
+[Changelog](https://github.com/CyberGems/CyberFiles/releases) · [GitHub](https://github.com/CyberGems/CyberFiles)

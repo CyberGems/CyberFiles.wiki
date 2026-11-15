@@ -1,3 +1,1 @@
----
-
-CyberFiles is developed by [CyberGems](https://github.com/CyberGems). See the [source repository](https://github.com/CyberGems/CyberFiles).
+CyberFiles is developed by [CyberGems](https://github.com/CyberGems). See the [source repository](https://github.com/CyberGems/CyberFiles). · CyberFiles es desarrollado por [CyberGems](https://github.com/CyberGems). Consulta el [repositorio de código fuente](https://github.com/CyberGems/CyberFiles).

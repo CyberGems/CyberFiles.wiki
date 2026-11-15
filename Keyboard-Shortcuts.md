@@ -1,3 +1,5 @@
+**English** · [Español](Keyboard-Shortcuts-es)
+
 # Keyboard Shortcuts
 
 These are the shortcuts currently shown by CyberFiles. File operations run against the real filesystem in the Windows desktop app. Check [File Operations and Safety](File-Operations-and-Safety) for limitations and Recycle Bin behavior.
