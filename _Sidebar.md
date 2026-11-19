@@ -5,23 +5,37 @@
 
 ### [Inicio](Home-es)
 
+**Primeros pasos**
 - [¿Cómo se usa CyberFiles?](How-Do-You-Use-es)
+
+**Uso**
+- [Operaciones de archivos y seguridad](File-Operations-and-Safety-es)
+
+**Configuración**
 - [Configuración](Settings-es)
 - [Bandeja del sistema](System-Tray-es)
 - [Atajos de teclado](Keyboard-Shortcuts-es)
-- [Operaciones de archivos y seguridad](File-Operations-and-Safety-es)
 - [Instalación y configuración](Installation-and-Setup-es)
+
+**Referencia**
 - [Solución de problemas](Troubleshooting-es)
 </details>
 
 ### [Home](Home)
 
+**Getting Started**
 - [How Do You Use CyberFiles](How-Do-You-Use)
+
+**Usage**
+- [File Operations and Safety](File-Operations-and-Safety)
+
+**Configuration**
 - [Settings](Settings)
 - [System Tray](System-Tray)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
-- [File Operations and Safety](File-Operations-and-Safety)
 - [Installation and Setup](Installation-and-Setup)
+
+**Reference**
 - [Troubleshooting](Troubleshooting)
 
 ---
