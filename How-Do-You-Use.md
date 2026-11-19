@@ -4,9 +4,17 @@
 
 ## Start from This PC
 
-The desktop app opens to a This PC view instead of choosing a folder for you. It shows available drives and shortcuts to common Windows folders such as Desktop, Documents, Downloads, Pictures, Music, and Videos. Select a drive or folder to begin browsing. Niche locations such as 3D Objects are intentionally not included.
+The desktop app opens to a This PC view instead of choosing a folder for you. It shows available drives, connected portable devices (phones, tablets, and cameras over MTP/PTP), and shortcuts to common Windows folders such as Desktop, Documents, Downloads, Pictures, Music, and Videos. Select a drive, device, or folder to begin browsing. Niche locations such as 3D Objects are intentionally not included.
 
-The sidebar holds locations only: Quick Access, drives, advanced Windows folders, the Recycle Bin and Recents. Opening a sidebar location in a new tab is enabled by default and can be changed in [Settings](Settings). Hide the panel with **Ctrl+L**, the button next to the properties toggle or the command palette, and both panes take the full width; the choice is saved on this device automatically. Large directories load progressively: scrolling near the end adds more rows automatically while the status bar keeps the full file, folder, and item counts.
+The sidebar holds locations only: Quick Access, drives, connected portable devices, advanced Windows folders, the Recycle Bin and Recents. Opening a sidebar location in a new tab is enabled by default and can be changed in [Settings](Settings). Hide the panel with **Ctrl+L**, the button next to the properties toggle or the command palette, and both panes take the full width; the choice is saved on this device automatically. Large directories load progressively: scrolling near the end adds more rows automatically while the status bar keeps the full file, folder, and item counts.
+
+## Portable devices (MTP/PTP)
+
+Connected phones, tablets, and cameras appear automatically in **This PC**, the sidebar, and the command palette (**Ctrl+K**) with device icons and storage capacity bars. USB storage devices that already have a standard drive letter appear only as drives so nothing is duplicated.
+
+Opening a device navigates through virtual `mtp:\` paths (for example, `mtp:\Device Name\Internal storage\DCIM`). Inside a storage folder you can browse subfolders, view thumbnails and file previews (text, images, PDFs, audio, and video), create folders or text files, paste images from the clipboard, rename items, run queued copy or move transfers with progress, open the folder in Windows File Explorer, or inspect Windows properties.
+
+CyberFiles notifies you when a portable device connects or disconnects. If a phone is locked or set to Charge Only, it still appears so you can open it and see guidance to unlock the screen and choose **File Transfer (MTP)**, with a **Refresh** button; CyberFiles also refreshes an open device view automatically once Windows detects the USB mode change. See [File Operations and Safety](File-Operations-and-Safety#portable-devices-mtpptp) for permanent deletion and current MTP limits.
 
 ## Quick Access
 
@@ -63,6 +71,13 @@ The first time a version of CyberFiles with this profile system runs, the appear
 Click an item to select it. Use **Ctrl+A** to select all visible items. Hold **Shift** while clicking or pressing an arrow key to select a range. With the file list focused, typing fills the pane's filter; turn off **Typing activates the filter** in [Settings](Settings) to jump to a matching filename instead. Each pane has a single action row: with nothing selected it holds the filter, the item count and the menu, and with a selection it swaps to the count chip, the pane actions (copy, move, rename, copy path, delete) and the same menu. Clicking the name of an already selected item starts an inline rename. Selecting an item also populates the right-side preview and properties pane, where audio and video files play in place with player controls, streaming from disk; formats the player cannot handle offer to open the file with its application. In the desktop app, the Windows properties button opens the original Windows properties dialog for a supported filesystem item. Folder tooltips and the Properties pane show direct child counts and a content-type summary.
 
 When the selection is cleared, the right-side pane can show the folder currently being browsed. Clicking an unused area of the file pane clears the current selection. If the right-side pane is closed, use the preview or Properties action to open it. The status bar summarizes folder contents, selection size, and the active drive capacity. Its counters are buttons: the item count opens the selection shortcuts (all, files only, folders only), the selected count clears the selection, and the folder size explains what it adds up. Hover over its storage or clock details to see larger breakdowns, including the full date and time.
+
+## Drag and drop
+
+Inside CyberFiles, drag items between panes or onto folders, breadcrumbs, tabs, and sidebar locations to copy or move them, with a floating badge showing the target and action before you drop.
+
+- **From Windows into CyberFiles**: drag files or folders from the Desktop or Windows File Explorer onto any file pane, folder row or tile, breadcrumb segment, inactive tab (hovering activates the tab according to your tab-hover setting), This PC folder or drive card, or sidebar location (Quick Access, folder tree, or drives). Moving near the edges of a scrollable file list scrolls it automatically. Hold **Ctrl** to copy or **Shift** to move; the floating badge updates live while you drag.
+- **From CyberFiles to Windows**: drag selected items past the outer edge of the CyberFiles window to hand off seamlessly to native Windows drag-and-drop onto the Desktop, File Explorer, or other desktop apps. Local and network paths allow copy, move, and link, refreshing the source pane when done. Portable device (MTP) items allow copy only. See [File Operations and Safety](File-Operations-and-Safety#system-drag-and-drop-rules) for full rules and limits.
 
 ## Archive files
 

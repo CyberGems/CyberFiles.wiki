@@ -2,7 +2,7 @@
 
 # CyberFiles Wiki
 
-CyberFiles is a Windows desktop file manager by CyberGems. It brings drive and folder browsing with progressive loading for large directories, network drive browsing and mapping, recursive flat views, flexible folder tabs and panes, configurable views, ZIP and RAR archive tools, queued file operations with progress controls, undo for supported actions, and selected Windows Shell features into one interface.
+CyberFiles is a Windows desktop file manager by CyberGems. It brings drive and folder browsing with progressive loading for large directories, network drive browsing and mapping, Windows portable device (MTP/PTP) browsing, bidirectional drag-and-drop with Windows, recursive flat views, flexible folder tabs and panes, configurable views, ZIP and RAR archive tools, queued file operations with progress controls, undo for supported actions, and selected Windows Shell features into one interface.
 
 The current Windows x64 prerelease, CyberFiles v0.8.0, is available on the [GitHub Releases page](https://github.com/CyberGems/CyberFiles/releases/tag/v0.8.0). Release assets include an NSIS installer, a portable ZIP, and a SHA-256 checksum file for both packages.
 
@@ -20,7 +20,7 @@ This wiki explains how to use the desktop app and documents its current behavior
 
 | Page | What it covers |
 | --- | --- |
-| [File Operations and Safety](File-Operations-and-Safety) | Queued file operations, archive tools, undo history, Recycle Bin behavior, and network-drive restrictions |
+| [File Operations and Safety](File-Operations-and-Safety) | Queued file operations, drag-and-drop rules, archive tools, undo history, Recycle Bin behavior, and network-drive and portable-device restrictions |
 | [Installation and Setup](Installation-and-Setup) | Windows prerequisites, releases, development commands, and installer builds |
 | [Troubleshooting](Troubleshooting) | Port conflicts, browser-preview limits, and common operation questions |
 

@@ -34,6 +34,16 @@ Recents records files opened or previewed inside CyberFiles, not files opened fr
 
 CyberFiles reports per-item failures for copy, move, and batch rename. Check the reported paths and reason, then retry only the items that did not complete. Symbolic links and unsupported item types are not copied. A folder cannot be copied or moved inside itself. See [File Operations and Safety](File-Operations-and-Safety).
 
+## My phone or camera appears in This PC, but shows no folders
+
+Windows lists locked phones or USB devices set to Charge Only without exposing their storage partitions. Unlock the device and switch its USB connection mode to **File Transfer (MTP)** (or **PTP** for cameras). CyberFiles automatically refreshes an open device view when Windows detects the mode change, or you can click **Refresh** in the empty-state prompt. USB drives with standard drive letters appear only under drives so they are not duplicated, and portable device detection requires the Windows desktop app.
+
+## Dragging files from or to Windows does not drop where expected
+
+For inbound drops from the Desktop or Windows File Explorer, check the floating preview badge before releasing: drops are blocked on virtual views (This PC, Recycle Bin, Recents, Network), UNC server roots, portable device roots (`mtp:\<Device>`), open modal dialogs, or inside the same source folder. Hold **Ctrl** to force copy or **Shift** to force move.
+
+For outbound drags from CyberFiles to the Desktop, File Explorer, or external apps, drag past the outer edge of the CyberFiles window to trigger native Windows drag-and-drop. Portable device (MTP) items support copy only: MTP folders and selections larger than 25 MiB total can be dropped into File Explorer or the Desktop, while smaller MTP file selections can also be dropped into browsers, editors, and chat apps. System drag-and-drop is available only in the Windows desktop app.
+
 ## The Recycle Bin status is unavailable or looks different from the emptying result
 
 The status indicator queries supported local fixed and removable drives, and may show unavailable if those queries fail or no eligible drives are present. Empty Recycle Bin uses the Windows Shell's all-drives behavior. Its scope can therefore exceed the displayed status total.

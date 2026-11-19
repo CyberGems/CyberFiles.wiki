@@ -34,6 +34,16 @@ Recientes registra los archivos abiertos o previsualizados dentro de CyberFiles,
 
 CyberFiles informa de fallos por elemento para copiar, mover y renombrar en lote. Comprueba las rutas y los motivos informados y luego reintenta solo los elementos que no se completaron. Los enlaces simbólicos y los tipos de elemento no compatibles no se copian. Una carpeta no se puede copiar ni mover dentro de sí misma. Consulta [Operaciones de archivos y seguridad](File-Operations-and-Safety-es).
 
+## Mi teléfono o cámara aparece en Este equipo, pero no muestra carpetas
+
+Windows enumera los teléfonos bloqueados o dispositivos USB en modo Solo carga sin exponer sus particiones de almacenamiento. Desbloquea el dispositivo y cambia su modo de conexión USB a **Transferencia de archivos (MTP)** (o **PTP** en cámaras). CyberFiles actualiza automáticamente una vista de dispositivo abierta cuando Windows detecta el cambio de modo, o puedes pulsar **Actualizar** en el aviso de dispositivo vacío. Las unidades USB con letra de unidad estándar aparecen solo en unidades para no duplicarse, y la detección de dispositivos portátiles requiere la aplicación de escritorio de Windows.
+
+## Arrastrar archivos desde o hacia Windows no los suelta donde esperaba
+
+Para soltar desde el Escritorio o el Explorador de archivos de Windows en CyberFiles, revisa la insignia flotante antes de soltar: se bloquean las sueltas en vistas virtuales (Este equipo, Papelera de reciclaje, Recientes, Red), raíces de servidor UNC, raíces de dispositivos portátiles (`mtp:\<Dispositivo>`), diálogos modales abiertos o dentro de la misma carpeta de origen. Mantén **Ctrl** para forzar copiar o **Mayús** para forzar mover.
+
+Para arrastrar desde CyberFiles hacia el Escritorio, el Explorador de archivos o aplicaciones externas, arrastra más allá del borde exterior de la ventana de CyberFiles para activar el arrastrar y soltar nativo de Windows. Los elementos de dispositivos portátiles (MTP) admiten solo copiar: las carpetas MTP y selecciones mayores de 25 MiB en total pueden soltarse en el Explorador o el Escritorio, mientras que selecciones de archivos MTP menores también pueden soltarse en navegadores, editores y aplicaciones de chat. El arrastrar y soltar con el sistema solo está disponible en la aplicación de escritorio de Windows.
+
 ## El estado de la Papelera de reciclaje no está disponible o parece distinto del resultado del vaciado
 
 El indicador de estado consulta las unidades fijas y extraíbles locales compatibles, y puede mostrarse no disponible si esas consultas fallan o no hay unidades elegibles. Vaciar la Papelera de reciclaje usa el comportamiento de todas las unidades del Windows Shell. Su alcance puede por tanto superar el total de estado mostrado.
