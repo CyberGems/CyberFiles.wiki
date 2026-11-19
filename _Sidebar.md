@@ -7,6 +7,7 @@
 
 - [¿Cómo se usa CyberFiles?](How-Do-You-Use-es)
 - [Configuración](Settings-es)
+- [Bandeja del sistema](System-Tray-es)
 - [Atajos de teclado](Keyboard-Shortcuts-es)
 - [Operaciones de archivos y seguridad](File-Operations-and-Safety-es)
 - [Instalación y configuración](Installation-and-Setup-es)
@@ -17,6 +18,7 @@
 
 - [How Do You Use CyberFiles](How-Do-You-Use)
 - [Settings](Settings)
+- [System Tray](System-Tray)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [File Operations and Safety](File-Operations-and-Safety)
 - [Installation and Setup](Installation-and-Setup)

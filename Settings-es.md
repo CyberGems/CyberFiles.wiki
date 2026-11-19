@@ -69,7 +69,7 @@ La aplicación de escritorio activa **Alt+Shift+F** de forma predeterminada para
 | Opción | Predeterminado | Descripción |
 | --- | --- | --- |
 | Iniciar con Windows | Desactivado | Lanza CyberFiles automáticamente al iniciar sesión, mediante una entrada de ejecución de Windows por usuario. Desactivarlo elimina la entrada. |
-| Iniciar minimizado | Activado | Se muestra solo mientras Iniciar con Windows está activado. Los arranques por inicio de sesión permanecen en el área de notificación en lugar de mostrar la ventana; los arranques que haces tú siempre muestran la ventana. |
+| Iniciar minimizado | Activado | Se muestra solo mientras Iniciar con Windows está activado. Los arranques por inicio de sesión permanecen en la bandeja del sistema en lugar de mostrar la ventana; los arranques que haces tú siempre muestran la ventana. Consulta [Bandeja del sistema](System-Tray-es). |
 | Añadir Abrir en CyberFiles al menú contextual del Explorador | Desactivado | Añade una entrada Abrir en CyberFiles a los menús contextuales de carpeta que abre la carpeta en una pestaña nueva. Desactivarlo elimina la entrada, al igual que desinstalar la aplicación. |
 
 Ambas integraciones escriben solo datos de registro por usuario y nunca necesitan aprobación de administrador. Están disponibles solo en la aplicación de escritorio de Windows, y Configuración informa de un error cuando no se puede leer o actualizar el estado del registro.
