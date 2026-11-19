@@ -13,7 +13,7 @@ Este wiki explica cómo usar la aplicación de escritorio y documenta su comport
 | Página | Qué cubre |
 | --- | --- |
 | [¿Cómo se usa CyberFiles?](How-Do-You-Use-es) | Explora Este equipo, usa paneles y pestañas, cambia de vista y gestiona disposiciones, sesiones y áreas de trabajo |
-| [Configuración](Settings-es) | Temas, idioma, comportamiento de navegación, visualización de elementos recientes, inicio y atajo global |
+| [Configuración](Settings-es) | Preferencias generales, integración con Windows, temas, comportamiento de pestañas y navegación, estilos de carpeta guardados y atajos |
 | [Atajos de teclado](Keyboard-Shortcuts-es) | Comandos de teclado actuales |
 
 ## Referencia
