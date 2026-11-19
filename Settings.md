@@ -16,8 +16,8 @@ The search field at the top filters every section at once. Matching settings sta
 | Language | Spanish | The interface supports Spanish and English |
 | Toolbar labels | Bottom | Shows the name of each action next to its icon, on the right, left, top or bottom, or keeps icons only. Keyboard shortcuts stay in the button tooltips. |
 | Lister text size | Normal | Scales the text of the file list, its rows and column headers together: Small, Normal, Large or Extra large |
-| Toast duration | 3.2 s | How long notification toasts stay on screen, from 1.5 to 15 seconds. Hovering a toast pauses the countdown and a close button dismisses it. |
-| Completed operations count | On | Shows on the status bar operations button how many operations finished since your last review; the count resets when you open the operations center |
+| Notification duration | 3.2 s | How long notification banners stay on screen, from 1.5 to 15 seconds. Hovering a toast pauses the countdown and a close button dismisses it. |
+| Completed operations count | On | Shows on the operations center button how many operations finished since your last review; the count resets when you open the panel |
 
 ## Navigation and views
 
@@ -42,8 +42,8 @@ The Lock control is also available in the main file pane. The toolbar toggle and
 | Image thumbnails in tooltips | On | Shows a thumbnail when hovering over an image file |
 | Thumbnails in the file views | On | Shows Explorer-style previews in the Grid and Tiles views: video frames, documents, audio album art and folder photo stacks, through the Windows Shell thumbnail pipeline |
 | Allow multiple instances | Off | CyberFiles opens a single instance by default. The setting applies to future launches; already-open windows remain open |
-| Startup behavior | Continue where I left off | What CyberFiles opens on launch: the last workspace or the last session and layout used, a fresh This PC view, or a saved folder session chosen below. Changing it here does not switch the session that is open right now. |
-| Startup session | Starting session | Shown only when the startup behavior is a saved folder session. Choose the starting session or one of the saved session profiles to open on launch; sessions are managed in Layouts and sessions. |
+| Startup behavior | Continue where I left off | What CyberFiles opens on launch: the last workspace or the last session and layout used, Open This PC, or a saved folder session chosen below. Changing it here does not switch the session that is open right now. |
+| Tab session | Tab session | Shown only when the startup behavior is a saved folder session. Choose the starting session or one of the saved session profiles to open on launch; sessions are managed in Layouts and sessions. |
 
 Layout, column, and view preferences are always saved on the device and restored on the next launch independently of the startup behavior. See [How Do You Use CyberFiles](How-Do-You-Use#layouts-sessions-and-workspaces) for how layout and session profiles fit into this.
 
