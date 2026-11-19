@@ -69,7 +69,7 @@ The desktop app enables **Alt+Shift+F** by default to show or hide CyberFiles. Y
 | Option | Default | Description |
 | --- | --- | --- |
 | Start with Windows | Off | Launches CyberFiles automatically when you sign in, through a per-user Windows Run entry. Turning it off removes the entry. |
-| Start minimized | On | Shown only while Start with Windows is on. Sign-in launches stay in the system tray instead of showing the window; launches you make yourself always show the window. |
+| Start minimized | On | Shown only while Start with Windows is on. Sign-in launches stay in the system tray instead of showing the window; launches you make yourself always show the window. See [System Tray](System-Tray). |
 | Add Open in CyberFiles to the Explorer context menu | Off | Adds an Open in CyberFiles entry to folder right-click menus that opens the folder in a new tab. Turning it off removes the entry, as does uninstalling the app. |
 
 Both integrations write per-user registry data only and never need administrator approval. They are available in the Windows desktop app only, and Settings reports an error when the registry state cannot be read or updated.
