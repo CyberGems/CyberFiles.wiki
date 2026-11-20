@@ -37,7 +37,10 @@ A recycle delete is recorded as undoable as soon as Windows reports where each i
 
 ## System drag-and-drop rules
 
-- **Inbound defaults and modifiers**: dropping files from Windows into CyberFiles follows Explorer rules. Dropping onto the same drive or the same UNC network share moves by default; dropping across different drives, across different UNC shares, or into portable device (MTP) storage copies by default. Hold **Ctrl** while dragging to force copy or **Shift** to force move.
+- **Inbound defaults and modifiers**: dropping files from Windows into CyberFiles follows Explorer rules.
+
+  - Dropping onto the same drive or the same UNC network share moves by default; dropping across different drives, across different UNC shares, or into portable device (MTP) storage copies by default.
+  - Hold **Ctrl** while dragging to force copy or **Shift** to force move.
 - **Inbound safety guards**: drops are blocked over modal dialogs, virtual locations (This PC, Recycle Bin, Recents, Network), UNC server roots, offline drives, portable device roots (`mtp:\<Device>`), inside a dragged folder itself, or when moving items into the folder they already live in.
 - **Outbound handoff to Windows**: dragging items past the outer window edge invokes native Windows OLE (`DoDragDrop`) with Shell drag previews.
 

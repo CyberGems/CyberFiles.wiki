@@ -57,7 +57,10 @@ Las acciones de pegar, soltar, crear y comprimir no están disponibles allí, co
 - Pulsa **Retroceso** para ir a la carpeta padre.
 - Cuando está activado, hacer doble clic en un área vacía del panel de archivos también va a la carpeta padre. Este comportamiento se puede desactivar en Configuración.
 - Usa las pestañas de carpeta para mantener ubicaciones abiertas. Cada panel tiene sus propias pestañas y su propio estado de navegación. Haz clic derecho en una pestaña para ver opciones para duplicar, renombrar, colorear, bloquear, reabrir o cerrar pestañas. Haz clic derecho en la barra de pestañas para moverla encima o debajo de la lista o a cualquiera de los lados del panel.
-- El botón de **lista de pestañas** de la barra de pestañas abre todas las pestañas abiertas con una búsqueda por nombre o ruta: haz clic en una entrada para saltar a esa pestaña, usa su X para cerrarla o cierra todo excepto la pestaña activa desde el pie. Cuando la barra de pestañas se llena, las flechas de desplazamiento (pulsa y mantén para deslizar) mantienen cada pestaña al alcance, y el botón de añadir está junto a la última pestaña mientras haya espacio.
+- El botón de **lista de pestañas** de la barra de pestañas abre todas las pestañas abiertas con una búsqueda por nombre o ruta.
+
+  - Haz clic en una entrada para saltar a esa pestaña, usa su X para cerrarla o cierra todo excepto la pestaña activa desde el pie.
+  - Cuando la barra de pestañas se llena, las flechas de desplazamiento (pulsa y mantén para deslizar) mantienen cada pestaña al alcance, y el botón de añadir está junto a la última pestaña mientras haya espacio.
 - Usa los controles de disposición para alternar entre un panel único, división vertical o división horizontal.
 
 Con los gestos del ratón activados, mantén pulsado el botón derecho del ratón en la lista de archivos y arrastra a la izquierda para retroceder, a la derecha para avanzar, arriba para llegar al principio de la lista o abajo para llegar al final. Cambiar de dirección bruscamente o mantener dos segundos cancela el gesto, y un clic derecho simple sigue abriendo el menú contextual.

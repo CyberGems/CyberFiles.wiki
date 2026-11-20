@@ -57,7 +57,10 @@ Paste, drop, create and compress actions are unavailable there, as in the Recycl
 - Press **Backspace** to go to the parent folder.
 - When enabled, double-clicking an empty area of the file pane also goes to the parent folder. This behavior can be turned off in Settings.
 - Use the folder tabs to keep locations open. Each pane has its own tabs and navigation state. Right-click a tab for options to duplicate, rename, color, lock, reopen, or close tabs. Right-click the tab bar to move it above or below the list or to either side of the pane.
-- The **tabs list** button on the tab bar opens every open tab with a search by name or path: click an entry to jump to that tab, use its X to close it, or close everything except the active tab from the footer. When the tab bar fills up, scroll arrows (press and hold to glide) keep every tab reachable, and the add button sits next to the last tab while there is room.
+- The **tabs list** button on the tab bar opens every open tab with a search by name or path.
+
+  - Click an entry to jump to that tab, use its X to close it, or close everything except the active tab from the footer.
+  - When the tab bar fills up, scroll arrows (press and hold to glide) keep every tab reachable, and the add button sits next to the last tab while there is room.
 - Use the layout controls to switch between a single pane, vertical split, or horizontal split.
 
 With mouse gestures enabled, hold the right mouse button in the file list and drag left to go back, right to go forward, up to reach the start of the list, or down to reach the end. Changing direction sharply or holding for two seconds cancels the gesture, and a plain right-click still opens the context menu.

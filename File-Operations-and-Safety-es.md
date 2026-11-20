@@ -37,7 +37,10 @@ Una eliminación a la papelera se registra como deshacible en cuanto Windows inf
 
 ## Reglas de arrastrar y soltar con Windows
 
-- **Valores predeterminados y modificadores de entrada**: soltar archivos desde Windows hacia CyberFiles sigue las reglas del Explorador. Soltar dentro de la misma unidad o del mismo recurso compartido UNC mueve de forma predeterminada; soltar entre unidades distintas, entre recursos UNC distintos o dentro del almacenamiento de un dispositivo portátil (MTP) copia de forma predeterminada. Mantén **Ctrl** mientras arrastras para forzar copiar o **Mayús** para forzar mover.
+- **Valores predeterminados y modificadores de entrada**: soltar archivos desde Windows hacia CyberFiles sigue las reglas del Explorador.
+
+  - Soltar dentro de la misma unidad o del mismo recurso compartido UNC mueve de forma predeterminada; soltar entre unidades distintas, entre recursos UNC distintos o dentro del almacenamiento de un dispositivo portátil (MTP) copia de forma predeterminada.
+  - Mantén **Ctrl** mientras arrastras para forzar copiar o **Mayús** para forzar mover.
 - **Protecciones de seguridad de entrada**: los elementos soltados se bloquean sobre diálogos modales, ubicaciones virtuales (Este equipo, Papelera de reciclaje, Recientes, Red), raíces de servidor UNC, unidades sin conexión, raíces de dispositivos portátiles (`mtp:\<Dispositivo>`), dentro de una carpeta arrastrada o al mover elementos a la misma carpeta en la que ya están.
 - **Entrega saliente hacia Windows**: arrastrar elementos más allá del borde exterior de la ventana invoca la interfaz nativa Windows OLE (`DoDragDrop`) con previsualizaciones de arrastre del Shell.
 
