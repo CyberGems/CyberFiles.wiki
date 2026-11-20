@@ -4,7 +4,9 @@
 
 Abre Configuración desde la barra de herramientas de la aplicación, pulsando **Ctrl+,** o desde la paleta de comandos (**Ctrl+K**). Las preferencias se guardan localmente en el dispositivo.
 
-El campo de búsqueda de la parte superior (**Ctrl+F** para enfocar, **Esc** para limpiar) filtra las cinco pestañas a la vez: **General**, **Apariencia**, **Navegación**, **Carpetas** y **Atajos**. Las opciones coincidentes permanecen visibles con su etiqueta de categoría y el conteo de resultados en vivo. El pie del panel también ofrece acceso rápido a **Acerca de** y **Mostrar bienvenida**.
+El campo de búsqueda de la parte superior (**Ctrl+F** para enfocar, **Esc** para limpiar) filtra las cinco pestañas a la vez: **General**, **Apariencia**, **Navegación**, **Carpetas** y **Atajos**.
+
+Las opciones coincidentes permanecen visibles con su etiqueta de categoría y el conteo de resultados en vivo. El pie del panel también ofrece acceso rápido a **Acerca de** y **Mostrar bienvenida**.
 
 ## General
 
@@ -40,11 +42,19 @@ Todas las opciones de integración con Windows escriben solo datos de registro p
 | Pedir confirmación antes de eliminar | Activado | Desactívalo para eliminar sin diálogo. Si lo desmarcaste desde el propio diálogo de eliminación, vuelve a activarlo aquí. |
 | Borrado permanente por defecto | Desactivado | Se muestra cuando la confirmación está desactivada. Las eliminaciones omiten la Papelera de reciclaje y no se pueden deshacer. |
 
-El diálogo de eliminación tiene una casilla **No preguntar de nuevo** que recuerda el modo marcado en ese mismo diálogo. La confirmación y esa respuesta recordada son independientes: volver a activar la confirmación restaura el diálogo sin perder el modo recordado. Al eliminar elementos en dispositivos portátiles (MTP/PTP) siempre se pide confirmación para el borrado permanente, sin importar este ajuste; consulta [Operaciones de archivos y seguridad](File-Operations-and-Safety-es#dispositivos-portátiles-mtpptp).
+El diálogo de eliminación tiene una casilla **No preguntar de nuevo** que recuerda el modo marcado en ese mismo diálogo.
+
+- La confirmación y esa respuesta recordada son independientes: volver a activar la confirmación restaura el diálogo sin perder el modo recordado.
+- Al eliminar elementos en dispositivos portátiles (MTP/PTP) siempre se pide confirmación para el borrado permanente, sin importar este ajuste; consulta [Operaciones de archivos y seguridad](File-Operations-and-Safety-es#dispositivos-portátiles-mtpptp).
 
 ### Restablecer
 
-**Restablecer ajustes de fábrica** devuelve las preferencias locales a su valor inicial (ajustes, estilos de carpeta guardados, entradas del Acceso rápido, historial de Recientes y disposiciones y sesiones guardadas) y restablece las preferencias nativas almacenadas fuera de la interfaz (atajo global, preferencia de instancias, manejador predeterminado de carpetas de Windows, asociación de `Win+E` y excepciones de carpetas guardadas). Tus archivos no se tocan, y la aplicación se recarga para aplicar los valores predeterminados.
+**Restablecer ajustes de fábrica** devuelve las preferencias locales a su valor inicial:
+
+- Ajustes, estilos de carpeta guardados, entradas del Acceso rápido, historial de Recientes y disposiciones y sesiones guardadas.
+- Preferencias nativas almacenadas fuera de la interfaz: atajo global, preferencia de instancias, manejador predeterminado de carpetas de Windows, asociación de `Win+E` y excepciones de carpetas guardadas.
+
+Tus archivos no se tocan, y la aplicación se recarga para aplicar los valores predeterminados.
 
 ## Apariencia
 

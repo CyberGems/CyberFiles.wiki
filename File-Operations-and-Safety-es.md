@@ -25,7 +25,11 @@ Copiar y mover rechazan un destino dentro de la carpeta de origen. Los enlaces s
 
 ## Cola, actividad y deshacer
 
-Las solicitudes de copia, movimiento, extracción y creación de ZIP se añaden al centro de actividad de Operaciones de archivos integrado. Las operaciones se ejecutan mediante una cola; la operación activa se puede pausar, reanudar o cancelar, y el trabajo en cola se puede eliminar. El centro de actividad muestra el progreso y los resultados recientes. Usa su botón de actividad flotante para volver a abrirlo cuando esté contraído. Las extracciones protegidas por contraseña permanecen visibles allí hasta que se proporciona una contraseña o se cancela la operación.
+Las solicitudes de copia, movimiento, extracción y creación de ZIP se añaden al centro de actividad de Operaciones de archivos integrado.
+
+- Las operaciones se ejecutan mediante una cola; la operación activa se puede pausar, reanudar o cancelar, y el trabajo en cola se puede eliminar.
+- El centro de actividad muestra el progreso y los resultados recientes. Usa su botón de actividad flotante para volver a abrirlo cuando esté contraído.
+- Las extracciones protegidas por contraseña permanecen visibles allí hasta que se proporciona una contraseña o se cancela la operación.
 
 El historial de deshacer de la barra de herramientas conserva hasta diez acciones recientes, y la misma lista es accesible desde el menú contextual del panel. Solo se pueden deshacer las operaciones con una inversa segura; una acción no compatible o completada parcialmente puede no estar disponible. La eliminación permanente y el vaciado de la Papelera de reciclaje no se pueden deshacer.
 
@@ -35,11 +39,20 @@ Una eliminación a la papelera se registra como deshacible en cuanto Windows inf
 
 - **Valores predeterminados y modificadores de entrada**: soltar archivos desde Windows hacia CyberFiles sigue las reglas del Explorador. Soltar dentro de la misma unidad o del mismo recurso compartido UNC mueve de forma predeterminada; soltar entre unidades distintas, entre recursos UNC distintos o dentro del almacenamiento de un dispositivo portátil (MTP) copia de forma predeterminada. Mantén **Ctrl** mientras arrastras para forzar copiar o **Mayús** para forzar mover.
 - **Protecciones de seguridad de entrada**: los elementos soltados se bloquean sobre diálogos modales, ubicaciones virtuales (Este equipo, Papelera de reciclaje, Recientes, Red), raíces de servidor UNC, unidades sin conexión, raíces de dispositivos portátiles (`mtp:\<Dispositivo>`), dentro de una carpeta arrastrada o al mover elementos a la misma carpeta en la que ya están.
-- **Entrega saliente hacia Windows**: arrastrar elementos más allá del borde exterior de la ventana invoca la interfaz nativa Windows OLE (`DoDragDrop`) con previsualizaciones de arrastre del Shell. Las rutas locales y UNC permiten Copiar, Mover y Enlazar, y CyberFiles actualiza el panel de origen después. Los elementos MTP portátiles permiten solo Copiar: los archivos de hasta 25 MiB en total se preparan en una caché temporal local para que cualquier aplicación de Windows (navegadores, apps de chat, editores) pueda recibirlos directamente, mientras que los archivos mayores o las carpetas MTP usan la ruta WPD del Shell de Windows para copiarse directamente en el Explorador de archivos o en el Escritorio. Volver a soltar archivos preparados desde esa caché en CyberFiles siempre copia en lugar de mover.
+- **Entrega saliente hacia Windows**: arrastrar elementos más allá del borde exterior de la ventana invoca la interfaz nativa Windows OLE (`DoDragDrop`) con previsualizaciones de arrastre del Shell.
+
+  - Las rutas locales y UNC permiten Copiar, Mover y Enlazar, y CyberFiles actualiza el panel de origen después.
+  - Los elementos MTP portátiles permiten solo Copiar: los archivos de hasta 25 MiB en total se preparan en una caché temporal local para que cualquier aplicación de Windows (navegadores, apps de chat, editores) pueda recibirlos directamente, mientras que los archivos mayores o las carpetas MTP usan la ruta WPD del Shell de Windows para copiarse directamente en el Explorador de archivos o en el Escritorio.
+  - Volver a soltar archivos preparados desde esa caché en CyberFiles siempre copia en lugar de mover.
 
 ## Confirmación de eliminación
 
-El diálogo de eliminación se puede desactivar de dos formas: marcar **No preguntar de nuevo** dentro del diálogo, lo que también recuerda si se seleccionó la opción permanente, o desactivar **Pedir confirmación antes de eliminar** en Configuración › General › Eliminación. Ambas vías confluyen en la misma sección de Configuración, que restaura el diálogo sin perder el modo recordado. **Mayús+Supr** abre el diálogo con la eliminación permanente ya marcada, pero una respuesta recordada sigue ganando, porque elegir no que se pregunte prometió exactamente ese modo.
+El diálogo de eliminación se puede desactivar de dos formas:
+
+- Marcar **No preguntar de nuevo** dentro del diálogo, lo que también recuerda si se seleccionó la opción permanente.
+- Desactivar **Pedir confirmación antes de eliminar** en Configuración › General › Eliminación.
+
+Ambas vías confluyen en la misma sección de Configuración, que restaura el diálogo sin perder el modo recordado. **Mayús+Supr** abre el diálogo con la eliminación permanente ya marcada, pero una respuesta recordada sigue ganando, porque elegir no que se pregunte prometió exactamente ese modo.
 
 ## Eliminación y ubicaciones de red
 
@@ -55,13 +68,30 @@ Los dispositivos portátiles a los que se accede mediante `mtp:\` no tienen Pape
 
 Debes abrir una raíz de almacenamiento dentro del dispositivo (como Almacenamiento interno o una tarjeta SD) antes de crear elementos o transferir archivos. Escribir directamente en la raíz del dispositivo (`mtp:\<Dispositivo>`) y renombrar o eliminar raíces de dispositivo o almacenamiento está bloqueado intencionadamente.
 
-Las acciones que requieren una ruta estándar del sistema de archivos de Windows están desactivadas en dispositivos portátiles: vista Plana, crear o extraer archivos ZIP o RAR directamente en el dispositivo, crear accesos directos `.lnk`, abrir un terminal de Windows en la carpeta y excepciones del gestor de carpetas del Explorador. Las operaciones que crean o copian elementos en un dispositivo portátil no se añaden al historial de deshacer de la Papelera de reciclaje.
+Las acciones que requieren una ruta estándar del sistema de archivos de Windows están desactivadas en dispositivos portátiles:
+
+- Vista Plana.
+- Crear o extraer archivos ZIP o RAR directamente en el dispositivo.
+- Crear accesos directos `.lnk`.
+- Abrir un terminal de Windows en la carpeta.
+- Excepciones del gestor de carpetas del Explorador.
+
+Las operaciones que crean o copian elementos en un dispositivo portátil no se añaden al historial de deshacer de la Papelera de reciclaje.
 
 ## Estado y vaciado de la Papelera de reciclaje
 
-El indicador de estado consulta la información de la Papelera de reciclaje de Windows para unidades fijas y extraíbles locales. Un error de consulta, o no tener unidades elegibles que consultar, puede hacer que el estado no esté disponible. Las carpetas compartidas en red y las unidades ópticas no se incluyen en ese total mostrado. Consulta la [documentación de SHQueryRecycleBinW de Microsoft](https://learn.microsoft.com/en-us/windows/win32/api/shellapi/nf-shellapi-shqueryrecyclebinw).
+El indicador de estado consulta la información de la Papelera de reciclaje de Windows para unidades fijas y extraíbles locales.
 
-La acción Vaciar la Papelera de reciclaje pasa una ruta de unidad nula al Windows Shell. Windows define una ruta nula o vacía como vaciar las Papeleras de reciclaje de todas las unidades. Como resultado, el alcance del vaciado puede ser más amplio que el total de estado solo de unidades locales. CyberFiles muestra una confirmación primero, pero la acción es permanente y Windows no proporciona deshacer para ella. Consulta la [documentación de SHEmptyRecycleBinW de Microsoft](https://learn.microsoft.com/en-us/windows/win32/api/shellapi/nf-shellapi-shemptyrecyclebinw).
+- Un error de consulta, o no tener unidades elegibles que consultar, puede hacer que el estado no esté disponible.
+- Las carpetas compartidas en red y las unidades ópticas no se incluyen en ese total mostrado.
+
+Consulta la [documentación de SHQueryRecycleBinW de Microsoft](https://learn.microsoft.com/en-us/windows/win32/api/shellapi/nf-shellapi-shqueryrecyclebinw).
+
+La acción Vaciar la Papelera de reciclaje pasa una ruta de unidad nula al Windows Shell. Windows define una ruta nula o vacía como vaciar las Papeleras de reciclaje de todas las unidades.
+
+Como resultado, el alcance del vaciado puede ser más amplio que el total de estado solo de unidades locales. CyberFiles muestra una confirmación primero, pero la acción es permanente y Windows no proporciona deshacer para ella.
+
+Consulta la [documentación de SHEmptyRecycleBinW de Microsoft](https://learn.microsoft.com/en-us/windows/win32/api/shellapi/nf-shellapi-shemptyrecyclebinw).
 
 ## Guía de uso seguro
 

@@ -4,7 +4,9 @@
 
 Open Settings from the app toolbar, by pressing **Ctrl+,**, or from the command palette (**Ctrl+K**). Preferences are stored locally on the device.
 
-The search field at the top (**Ctrl+F** to focus, **Esc** to clear) filters all five tabs at once: **General**, **Appearance**, **Navigation**, **Folders**, and **Shortcuts**. Matching entries stay visible with their category label and a live result count. The footer also gives quick access to **About** and **Show welcome screen**.
+The search field at the top (**Ctrl+F** to focus, **Esc** to clear) filters all five tabs at once: **General**, **Appearance**, **Navigation**, **Folders**, and **Shortcuts**.
+
+Matching entries stay visible with their category label and a live result count. The footer also gives quick access to **About** and **Show welcome screen**.
 
 ## General
 
@@ -40,11 +42,19 @@ All Windows integration options write per-user registry data only (never requiri
 | Ask for confirmation before deleting | On | Turn off to delete without a dialog. If it was unchecked from the delete dialog itself, turn it back on here. |
 | Permanent deletion by default | Off | Shown while confirmation is turned off. Deletions skip the Recycle Bin and cannot be undone. |
 
-The delete dialog has a **Don't ask again** check that remembers the mode ticked in that same dialog. Confirmation and that remembered answer are independent: turning confirmation back on restores the dialog without losing the remembered mode. Deleting items on portable devices (MTP/PTP) always prompts for permanent deletion regardless of this setting; see [File Operations and Safety](File-Operations-and-Safety#portable-devices-mtpptp).
+The delete dialog has a **Don't ask again** check that remembers the mode ticked in that same dialog.
+
+- Confirmation and that remembered answer are independent: turning confirmation back on restores the dialog without losing the remembered mode.
+- Deleting items on portable devices (MTP/PTP) always prompts for permanent deletion regardless of this setting; see [File Operations and Safety](File-Operations-and-Safety#portable-devices-mtpptp).
 
 ### Reset
 
-**Reset to factory settings** returns local preferences to their initial value (settings, saved folder styles, Quick Access entries, Recents history, and saved layouts and sessions) and resets native desktop preferences stored outside the UI (global shortcut, multiple-instance preference, Windows default folder handler, `Win+E` association, and saved folder exceptions). Your files are not touched, and the app reloads to apply the defaults.
+**Reset to factory settings** returns local preferences to their initial value:
+
+- Settings, saved folder styles, Quick Access entries, Recents history, and saved layouts and sessions.
+- Native desktop preferences stored outside the UI: global shortcut, multiple-instance preference, Windows default folder handler, `Win+E` association, and saved folder exceptions.
+
+Your files are not touched, and the app reloads to apply the defaults.
 
 ## Appearance
 

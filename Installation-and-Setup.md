@@ -8,13 +8,21 @@ CyberFiles is a Windows desktop application built with Tauri, Rust, and a web UI
 
 The current Windows x64 prerelease is [CyberFiles v0.8.0](https://github.com/CyberGems/CyberFiles/releases/tag/v0.8.0). For the recommended installer, download `CyberFiles_0.8.0_x64-setup.exe`. For the portable edition, download `CyberFiles_0.8.0_x64-portable.zip`. The `SHA256SUMS.txt` asset contains checksums for both packages.
 
-The NSIS installer offers current-user or system-wide installation. Choosing system-wide installation may require administrator approval. Setup uses the CyberFiles artwork and follows the system language, English or Spanish, without a language selector, and the final setup page offers to run CyberFiles as soon as setup finishes. If the WebView2 runtime is missing, setup downloads its bootstrapper, so an internet connection is needed during installation.
+The NSIS installer offers current-user or system-wide installation. Choosing system-wide installation may require administrator approval.
+
+- Setup uses the CyberFiles artwork and follows the system language, English or Spanish, without a language selector.
+- The final setup page offers to run CyberFiles as soon as setup finishes.
+- If the WebView2 runtime is missing, setup downloads its bootstrapper, so an internet connection is needed during installation.
 
 For a portable copy, extract the ZIP and run `CyberFiles.exe`. It stores settings and user data in the `CyberFiles_Data` folder beside the executable; keep that folder when moving or backing up the app. The portable profile is separate from the installed app and requires the WebView2 Evergreen Runtime.
 
 ## Updates
 
-Installed copies update themselves. CyberFiles reads the signed release manifest on start and every six hours; when a newer version exists it shows the release notes with the choice to install now, postpone, or skip that version. The installer keeps the installation type chosen during setup (current user or system-wide) and CyberFiles restarts when it finishes. The download is only installed when its signature matches the release, so a modified file is rejected.
+Installed copies update themselves. CyberFiles reads the signed release manifest on start and every six hours.
+
+- When a newer version exists it shows the release notes with the choice to install now, postpone, or skip that version.
+- The installer keeps the installation type chosen during setup (current user or system-wide) and CyberFiles restarts when it finishes.
+- The download is only installed when its signature matches the release, so a modified file is rejected.
 
 About CyberFiles, opened from the tray menu, runs a check on demand and reports the reason when the manifest cannot be reached. The same window turns the automatic check off.
 
@@ -26,9 +34,16 @@ The manifest is published on the `updater` branch rather than as a `latest` rele
 
 Settings › General has a **Windows integration** section with two optional integrations. Both write per-user registry data only, so neither needs administrator approval, and both are available in the Windows desktop app only.
 
-**Open in CyberFiles context menu.** Adds an **Open in CyberFiles** entry to the right-click menu of every folder, including the folder background inside an Explorer window. Choosing it opens that folder in a new CyberFiles tab. Turning the option off removes the entry, and uninstalling CyberFiles removes it as well. If CyberFiles is already running, using the entry brings the open window to the front; opening the folder inside the running window is planned for a future version.
+**Open in CyberFiles context menu.** Adds an **Open in CyberFiles** entry to the right-click menu of every folder, including the folder background inside an Explorer window.
 
-**Start with Windows.** Launches CyberFiles automatically when you sign in, registered through the per-user Windows Run entry. When this is on, a **Start minimized** option appears, on by default: sign-in launches stay in the system tray instead of showing the window, while any launch you make yourself always shows the window. Turning the option off removes the Run entry, and uninstalling CyberFiles removes it as well.
+- Choosing it opens that folder in a new CyberFiles tab.
+- Turning the option off removes the entry, and uninstalling CyberFiles removes it as well.
+- If CyberFiles is already running, using the entry brings the open window to the front. Opening the folder inside the running window is planned for a future version.
+
+**Start with Windows.** Launches CyberFiles automatically when you sign in, registered through the per-user Windows Run entry.
+
+- When this is on, a **Start minimized** option appears, on by default: sign-in launches stay in the system tray instead of showing the window, while any launch you make yourself always shows the window.
+- Turning the option off removes the Run entry, and uninstalling CyberFiles removes it as well.
 
 ## Run from source
 
@@ -79,7 +94,12 @@ npm run test:native
 
 `npm run dev:vite-internal` starts Vite on `http://127.0.0.1:1421` for UI-only troubleshooting. The normal desktop command, `npm run dev:desktop`, starts Tauri and manages this server automatically. The browser preview is for development and testing only; it cannot enumerate Windows drives or use native Windows Shell, Recycle Bin, or global-shortcut features.
 
-In a supporting browser, the preview can ask the user to select a folder using the File System Access API. Browser support is limited, the API requires a secure context and a user gesture, and access is governed by browser permissions. See MDN's [`showDirectoryPicker()` documentation](https://developer.mozilla.org/en-US/docs/Web/API/Window/showDirectoryPicker). These browser constraints do not define the capabilities of the Windows desktop app.
+In a supporting browser, the preview can ask the user to select a folder using the File System Access API.
+
+- Browser support is limited, the API requires a secure context and a user gesture, and access is governed by browser permissions.
+- See MDN's [`showDirectoryPicker()` documentation](https://developer.mozilla.org/en-US/docs/Web/API/Window/showDirectoryPicker).
+
+These browser constraints do not define the capabilities of the Windows desktop app.
 
 ## Uninstallation
 
