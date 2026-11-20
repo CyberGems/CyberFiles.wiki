@@ -41,4 +41,21 @@ Estos son los atajos que muestra actualmente CyberFiles. Las operaciones de arch
 | **Esc** | Cerrar diálogos y salir del filtro |
 | **Alt+Shift+F** | Mostrar u ocultar la aplicación de escritorio. Este atajo global se configura en Configuración. |
 
-Los atajos que alternan una vista o un panel (F3, Ctrl+J, Ctrl+H, Ctrl+E, Ctrl+G) actúan sobre el panel activo. El comportamiento del teclado puede depender del foco. Por ejemplo, los campos de texto pueden usar las teclas para editar en lugar de para navegar por archivos. Mantén **Mayús** y haz clic para seleccionar un rango. Con la lista de archivos enfocada, al escribir se rellena el filtro; desactiva **Al escribir se activa el filtro** en [Configuración](Settings-es) para saltar a un nombre de archivo coincidente, donde repetir la letra recorre las coincidencias. En la ordenación Manual del Acceso rápido, usa **Alt+Arriba** y **Alt+Abajo** cuando un agarrador de acceso directo tiene el foco. Los menús contextuales y los menús de pestañas son totalmente navegables con el teclado: las teclas de flecha se mueven entre elementos y bandas, **Entrar** o **Espacio** activa el elemento enfocado, y los submenús se abren como ventanas emergentes ancladas junto a su desencadenante. En las vistas Cuadrícula y Mosaicos, mantener **Ctrl** mientras se gira la rueda del ratón recorre las celdas de previsualización por los mismos cuatro tamaños que los atajos de zoom, incluidos los gestos de pellizco en los touchpads de precisión.
+## Paneles y foco
+
+- Los atajos que alternan una vista o un panel (**F3**, **Ctrl+J**, **Ctrl+H**, **Ctrl+E**, **Ctrl+G**) actúan sobre el panel activo.
+- El comportamiento del teclado puede depender del foco. Por ejemplo, los campos de texto pueden usar las teclas para editar en lugar de navegar por archivos.
+
+## Selección y filtro
+
+- Mantén **Mayús** y haz clic para seleccionar un rango.
+- Con la lista de archivos enfocada, al escribir se rellena el filtro. Desactiva **Al escribir se activa el filtro** en [Configuración](Settings-es) para saltar a un nombre de archivo coincidente; repetir la letra recorre las coincidencias.
+
+## Ordenación y menús
+
+- En la ordenación Manual del Acceso rápido, usa **Alt+Arriba** y **Alt+Abajo** cuando un agarrador de acceso directo tiene el foco.
+- Los menús contextuales y los menús de pestañas son totalmente navegables con el teclado: las teclas de flecha se mueven entre elementos y bandas, **Entrar** o **Espacio** activa el elemento enfocado, y los submenús se abren como ventanas emergentes ancladas junto a su desencadenante.
+
+## Zoom de la previsualización
+
+- En las vistas Cuadrícula y Mosaicos, mantén **Ctrl** mientras giras la rueda del ratón para recorrer las celdas de previsualización por los mismos cuatro tamaños que los atajos de zoom, incluidos los gestos de pellizco en los touchpads de precisión.

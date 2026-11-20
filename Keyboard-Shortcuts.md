@@ -41,4 +41,21 @@ These are the shortcuts currently shown by CyberFiles. File operations run again
 | **Esc** | Close dialogs and leave the filter |
 | **Alt+Shift+F** | Show or hide the desktop app. This global shortcut is configurable in Settings. |
 
-Shortcuts that toggle a view or panel (F3, Ctrl+J, Ctrl+H, Ctrl+E, Ctrl+G) work on the active pane. Keyboard behavior can depend on focus. For example, text entry fields may use keys for editing rather than file navigation. Hold **Shift** and click to select a range. With the file list focused, typing fills the filter; turn off **Typing activates the filter** in [Settings](Settings) to jump to a matching filename instead, where repeating the letter cycles through the matches. In Manual Quick Access sorting, use **Alt+Up** and **Alt+Down** when a shortcut's drag grip has focus. Context menus and tab menus are fully keyboard navigable: arrow keys move between items and bands, **Enter** or **Space** activates the focused item, and submenus open as anchored flyouts next to their trigger. In the Grid and Tiles views, holding **Ctrl** while spinning the mouse wheel steps the preview cells through the same four sizes as the zoom shortcuts, including pinch gestures on precision touchpads.
+## Pane and focus
+
+- Shortcuts that toggle a view or panel (**F3**, **Ctrl+J**, **Ctrl+H**, **Ctrl+E**, **Ctrl+G**) work on the active pane.
+- Keyboard behavior can depend on focus. For example, text entry fields may use keys for editing rather than file navigation.
+
+## Selection and filtering
+
+- Hold **Shift** and click to select a range.
+- With the file list focused, typing fills the filter. Turn off **Typing activates the filter** in [Settings](Settings) to jump to a matching filename instead; repeating the letter cycles through the matches.
+
+## Sorting and menus
+
+- In Manual Quick Access sorting, use **Alt+Up** and **Alt+Down** when a shortcut's drag grip has focus.
+- Context menus and tab menus are fully keyboard navigable: arrow keys move between items and bands, **Enter** or **Space** activates the focused item, and submenus open as anchored flyouts next to their trigger.
+
+## Preview zoom
+
+- In the Grid and Tiles views, hold **Ctrl** while spinning the mouse wheel to step the preview cells through the same four sizes as the zoom shortcuts, including pinch gestures on precision touchpads.
