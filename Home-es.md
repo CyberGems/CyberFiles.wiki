@@ -13,7 +13,7 @@ CyberFiles es un gestor de archivos de escritorio para Windows creado por CyberG
 - Las operaciones de archivos en cola con controles de progreso y el deshacer de acciones compatibles.
 - Funciones seleccionadas de Windows Shell, todo en una sola interfaz.
 
-La versión preliminar actual para Windows x64, CyberFiles v0.8.0, está disponible en la [página de versiones de GitHub](https://github.com/CyberGems/CyberFiles/releases/tag/v0.8.0). Los archivos de la versión incluyen un instalador NSIS, un ZIP portátil y un archivo de sumas de comprobación SHA-256 para ambos paquetes.
+La versión preliminar para Windows x64 está disponible en la [página de versiones de GitHub](https://github.com/CyberGems/CyberFiles/releases/latest). Los archivos de la versión incluyen un instalador NSIS, un ZIP portátil y un archivo de sumas de comprobación SHA-256 para ambos paquetes.
 
 Este wiki explica cómo usar la aplicación de escritorio y documenta su comportamiento, limitaciones y estado actual. La vista previa en el navegador existe solo para desarrollo y pruebas, y no ofrece detección de unidades de Windows, integración con Shell, operaciones de archivos nativas ni la Papelera de reciclaje de Windows.
 

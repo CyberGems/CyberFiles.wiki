@@ -6,7 +6,7 @@ CyberFiles es una aplicación de escritorio para Windows construida con Tauri, R
 
 ## Descargar e instalar una versión
 
-La versión preliminar actual para Windows x64 es [CyberFiles v0.8.0](https://github.com/CyberGems/CyberFiles/releases/tag/v0.8.0). Para el instalador recomendado, descarga `CyberFiles_0.8.0_x64-setup.exe`. Para la edición portátil, descarga `CyberFiles_0.8.0_x64-portable.zip`. El archivo `SHA256SUMS.txt` contiene las sumas de comprobación de ambos paquetes.
+La versión preliminar para Windows x64 figura en [GitHub Releases](https://github.com/CyberGems/CyberFiles/releases/latest). Descarga el instalador recomendado o el ZIP portátil de la última versión; el archivo `SHA256SUMS.txt` contiene las sumas de comprobación de ambos paquetes.
 
 El instalador NSIS ofrece instalación para el usuario actual o para todo el sistema. Elegir la instalación para todo el sistema puede requerir aprobación de administrador.
 

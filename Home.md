@@ -13,7 +13,7 @@ CyberFiles is a Windows desktop file manager by CyberGems. It brings together:
 - Queued file operations with progress controls and undo for supported actions.
 - Selected Windows Shell features, all in one interface.
 
-The current Windows x64 prerelease, CyberFiles v0.8.0, is available on the [GitHub Releases page](https://github.com/CyberGems/CyberFiles/releases/tag/v0.8.0). Release assets include an NSIS installer, a portable ZIP, and a SHA-256 checksum file for both packages.
+The Windows x64 prerelease is available on the [GitHub Releases page](https://github.com/CyberGems/CyberFiles/releases/latest). Release assets include an NSIS installer, a portable ZIP, and a SHA-256 checksum file for both packages.
 
 This wiki explains how to use the desktop app and documents its current behavior and limitations. The browser preview exists only for development and testing, and does not provide Windows drive discovery, Shell integration, native file operations, or the Windows Recycle Bin.
 
