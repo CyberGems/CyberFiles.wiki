@@ -2,7 +2,16 @@
 
 # Wiki de CyberFiles
 
-CyberFiles es un gestor de archivos de escritorio para Windows creado por CyberGems. Reúne la exploración de unidades y carpetas con carga progresiva para directorios grandes, la exploración y el mapeo de unidades de red, la exploración de dispositivos portátiles de Windows (MTP/PTP), el arrastrar y soltar bidireccional con Windows, vistas planas recursivas, pestañas y paneles de carpetas flexibles, vistas configurables, herramientas de archivo ZIP y RAR, operaciones de archivos en cola con controles de progreso, deshacer para acciones compatibles y funciones seleccionadas de Windows Shell en una sola interfaz.
+CyberFiles es un gestor de archivos de escritorio para Windows creado por CyberGems. Reúne:
+
+- La exploración de unidades y carpetas con carga progresiva para directorios grandes.
+- La exploración y el mapeo de unidades de red.
+- La exploración de dispositivos portátiles de Windows (MTP/PTP).
+- El arrastrar y soltar bidireccional con Windows.
+- Las vistas planas recursivas y unas pestañas y paneles de carpetas flexibles.
+- Las vistas configurables y las herramientas de archivo ZIP y RAR.
+- Las operaciones de archivos en cola con controles de progreso y el deshacer de acciones compatibles.
+- Funciones seleccionadas de Windows Shell, todo en una sola interfaz.
 
 La versión preliminar actual para Windows x64, CyberFiles v0.8.0, está disponible en la [página de versiones de GitHub](https://github.com/CyberGems/CyberFiles/releases/tag/v0.8.0). Los archivos de la versión incluyen un instalador NSIS, un ZIP portátil y un archivo de sumas de comprobación SHA-256 para ambos paquetes.
 

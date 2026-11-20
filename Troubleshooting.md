@@ -4,7 +4,12 @@
 
 ## The development server conflicts on port 1421
 
-The desktop development helper and Vite use `127.0.0.1:1421`. Before starting Tauri, the helper checks whether that port already serves a CyberFiles Vite instance: if it does, the helper reuses it, and if another application owns the port, the helper stops with an error instead of reusing an unrelated server. Close the stale or unrelated process on port 1421, then restart CyberFiles with `npm run dev:desktop`.
+The desktop development helper and Vite use `127.0.0.1:1421`. Before starting Tauri, the helper checks whether that port already serves a CyberFiles Vite instance:
+
+- If it does, the helper reuses it.
+- If another application owns the port, the helper stops with an error instead of reusing an unrelated server.
+
+Close the stale or unrelated process on port 1421, then restart CyberFiles with `npm run dev:desktop`.
 
 ## A folder or drive cannot be opened in the browser preview
 
@@ -20,7 +25,9 @@ This is an intentional current restriction. Native Recycle Bin deletion accepts 
 
 ## Delete did not ask for confirmation, or asked again after I turned it off
 
-The dialog has a **Don't ask again** check that remembers both the answer and the mode ticked at the time, so a later **Shift+Delete** will not bring the dialog back. Open Settings › General › Deletion and switch **Ask for confirmation before deleting** back on to restore it; the remembered mode stays as it was. Check the same section if deletions are skipping the Recycle Bin when you expected them to go there.
+The dialog has a **Don't ask again** check that remembers both the answer and the mode ticked at the time, so a later **Shift+Delete** will not bring the dialog back.
+
+Open Settings › General › Deletion and switch **Ask for confirmation before deleting** back on to restore it; the remembered mode stays as it was. Check the same section if deletions are skipping the Recycle Bin when you expected them to go there.
 
 ## Typing a letter opens the filter instead of jumping to a file
 
@@ -36,13 +43,22 @@ CyberFiles reports per-item failures for copy, move, and batch rename. Check the
 
 ## My phone or camera appears in This PC, but shows no folders
 
-Windows lists locked phones or USB devices set to Charge Only without exposing their storage partitions. Unlock the device and switch its USB connection mode to **File Transfer (MTP)** (or **PTP** for cameras). CyberFiles automatically refreshes an open device view when Windows detects the mode change, or you can click **Refresh** in the empty-state prompt. USB drives with standard drive letters appear only under drives so they are not duplicated, and portable device detection requires the Windows desktop app.
+Windows lists locked phones or USB devices set to Charge Only without exposing their storage partitions. Unlock the device and switch its USB connection mode to **File Transfer (MTP)** (or **PTP** for cameras).
+
+- CyberFiles automatically refreshes an open device view when Windows detects the mode change, or you can click **Refresh** in the empty-state prompt.
+- USB drives with standard drive letters appear only under drives so they are not duplicated.
+- Portable device detection requires the Windows desktop app.
 
 ## Dragging files from or to Windows does not drop where expected
 
 For inbound drops from the Desktop or Windows File Explorer, check the floating preview badge before releasing: drops are blocked on virtual views (This PC, Recycle Bin, Recents, Network), UNC server roots, portable device roots (`mtp:\<Device>`), open modal dialogs, or inside the same source folder. Hold **Ctrl** to force copy or **Shift** to force move.
 
-For outbound drags from CyberFiles to the Desktop, File Explorer, or external apps, drag past the outer edge of the CyberFiles window to trigger native Windows drag-and-drop. Portable device (MTP) items support copy only: MTP folders and selections larger than 25 MiB total can be dropped into File Explorer or the Desktop, while smaller MTP file selections can also be dropped into browsers, editors, and chat apps. System drag-and-drop is available only in the Windows desktop app.
+For outbound drags from CyberFiles to the Desktop, File Explorer, or external apps, drag past the outer edge of the CyberFiles window to trigger native Windows drag-and-drop.
+
+- Portable device (MTP) items support copy only.
+- MTP folders and selections larger than 25 MiB total can be dropped into File Explorer or the Desktop.
+- Smaller MTP file selections can also be dropped into browsers, editors, and chat apps.
+- System drag-and-drop is available only in the Windows desktop app.
 
 ## The Recycle Bin status is unavailable or looks different from the emptying result
 

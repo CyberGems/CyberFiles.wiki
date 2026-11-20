@@ -4,17 +4,37 @@
 
 ## Start from This PC
 
-The desktop app opens to a This PC view instead of choosing a folder for you. It shows available drives, connected portable devices (phones, tablets, and cameras over MTP/PTP), and shortcuts to common Windows folders such as Desktop, Documents, Downloads, Pictures, Music, and Videos. Select a drive, device, or folder to begin browsing. Niche locations such as 3D Objects are intentionally not included.
+The desktop app opens to a This PC view instead of choosing a folder for you. It shows:
 
-The sidebar holds locations only: Quick Access, drives, connected portable devices, advanced Windows folders, the Recycle Bin and Recents. Opening a sidebar location in a new tab is enabled by default and can be changed in [Settings](Settings). Hide the panel with **Ctrl+L**, the button next to the properties toggle or the command palette, and both panes take the full width; the choice is saved on this device automatically. Large directories load progressively: scrolling near the end adds more rows automatically while the status bar keeps the full file, folder, and item counts.
+- Available drives.
+- Connected portable devices (phones, tablets, and cameras over MTP/PTP).
+- Shortcuts to common Windows folders: Desktop, Documents, Downloads, Pictures, Music, and Videos.
+
+Select a drive, device, or folder to begin browsing. Niche locations such as 3D Objects are intentionally not included.
+
+The sidebar holds locations only: Quick Access, drives, connected portable devices, advanced Windows folders, the Recycle Bin and Recents.
+
+- Opening a sidebar location in a new tab is enabled by default and can be changed in [Settings](Settings).
+- Hide the panel with **Ctrl+L**, the button next to the properties toggle, or the command palette. Both panes then take the full width, and the choice is saved on this device automatically.
+- Large directories load progressively: scrolling near the end adds more rows automatically while the status bar keeps the full file, folder, and item counts.
 
 ## Portable devices (MTP/PTP)
 
 Connected phones, tablets, and cameras appear automatically in **This PC**, the sidebar, and the command palette (**Ctrl+K**) with device icons and storage capacity bars. USB storage devices that already have a standard drive letter appear only as drives so nothing is duplicated.
 
-Opening a device navigates through virtual `mtp:\` paths (for example, `mtp:\Device Name\Internal storage\DCIM`). Inside a storage folder you can browse subfolders, view thumbnails and file previews (text, images, PDFs, audio, and video), create folders or text files, paste images from the clipboard, rename items, run queued copy or move transfers with progress, open the folder in Windows File Explorer, or inspect Windows properties.
+Opening a device navigates through virtual `mtp:\` paths (for example, `mtp:\Device Name\Internal storage\DCIM`). Inside a storage folder you can:
 
-CyberFiles notifies you when a portable device connects or disconnects. If a phone is locked or set to Charge Only, it still appears so you can open it and see guidance to unlock the screen and choose **File Transfer (MTP)**, with a **Refresh** button; CyberFiles also refreshes an open device view automatically once Windows detects the USB mode change. See [File Operations and Safety](File-Operations-and-Safety#portable-devices-mtpptp) for permanent deletion and current MTP limits.
+- Browse subfolders and view thumbnails and file previews (text, images, PDFs, audio, and video).
+- Create folders or text files and paste images from the clipboard.
+- Rename items.
+- Run queued copy or move transfers with progress.
+- Open the folder in Windows File Explorer or inspect Windows properties.
+
+CyberFiles notifies you when a portable device connects or disconnects.
+
+If a phone is locked or set to Charge Only, it still appears so you can open it and see guidance to unlock the screen and choose **File Transfer (MTP)**, with a **Refresh** button. CyberFiles also refreshes an open device view automatically once Windows detects the USB mode change.
+
+See [File Operations and Safety](File-Operations-and-Safety#portable-devices-mtpptp) for permanent deletion and current MTP limits.
 
 ## Quick Access
 
@@ -24,7 +44,11 @@ Choose **Manual** to arrange shortcuts by dragging their grip. With a grip focus
 
 ## Recents
 
-**Recents** is a virtual location in the sidebar that lists the files you opened or previewed in CyberFiles, newest first. It is fed by the app's own access log, not by Windows. In Details view the modified column becomes **Last opened**, so you can sort by it. Right-click an entry to remove it from the list, or clear the whole history from the pane menu. Paste, drop, create and compress actions are unavailable there, as in the Recycle Bin, because the location has no folder of its own.
+**Recents** is a virtual location in the sidebar that lists the files you opened or previewed in CyberFiles, newest first. It is fed by the app's own access log, not by Windows. In Details view the modified column becomes **Last opened**, so you can sort by it.
+
+Right-click an entry to remove it from the list, or clear the whole history from the pane menu.
+
+Paste, drop, create and compress actions are unavailable there, as in the Recycle Bin, because the location has no folder of its own.
 
 ## Navigate folders
 
@@ -44,7 +68,16 @@ The sidebar never switches away from the locations tree when you navigate or sel
 
 Four views are available: Details, List, Grid, and Tiles. **Ctrl+1** through **Ctrl+4** switch between them, and the view menus in the pane, the context menu, and the header offer the same choices. In Details view, the columns show extension, name, size, and modified date. Drag a column divider to resize it, and use the headers to sort.
 
-Grid and Tiles draw the same previews as Windows File Explorer, through the Shell's own thumbnail pipeline: video frames, PDF and Office first pages, audio album art, photo stacks for folders that contain images, and HEIC or AVIF when Windows has a codec for them. Formats without a preview provider fall back to the file icon, and the **Thumbnails in the file views** toggle in [Settings](Settings) turns item thumbnails off. **Ctrl+mouse wheel** or **Ctrl+=** / **Ctrl+-** steps the Grid and Tiles preview cells through four sizes, remembered per folder; the view menus offer the same sizes.
+Grid and Tiles draw the same previews as Windows File Explorer, through the Shell's own thumbnail pipeline:
+
+- Video frames and audio album art.
+- PDF and Office first pages.
+- Photo stacks for folders that contain images.
+- HEIC or AVIF when Windows has a codec for them.
+
+Formats without a preview provider fall back to the file icon, and the **Thumbnails in the file views** toggle in [Settings](Settings) turns item thumbnails off.
+
+**Ctrl+mouse wheel** or **Ctrl+=** / **Ctrl+-** steps the Grid and Tiles preview cells through four sizes, remembered per folder; the view menus offer the same sizes.
 
 The Lock control keeps the current view style, sort order, and Details column widths while navigating to another folder. Lock is on by default. With Lock off, folders use their default style instead. Media folders can choose an icon or thumbnail-oriented default.
 
@@ -62,15 +95,45 @@ The **Layouts and sessions** manager (toolbar button in the header, also reachab
 
 Closing CyberFiles with unsaved layout or session changes asks what to do before quitting: **Save and continue** writes the current state into the active profiles, and **Discard changes** leaves the profiles as they were. Loading a different profile, workspace, or session prompts the same question first.
 
-If CyberFiles is force-closed, crashes, or the power cuts, the tabs in use (including their history and active filters) are continuously snapshotted to disk through atomic writes. The next launch then opens a **Session recovery** dialog comparing what was in flight against the session that would boot normally (tab counts, per-tab status, the active tab of each pane), with options to recover or discard. A clean quit clears the snapshot, so the dialog only appears after a real failure. With multiple instances allowed, the snapshot is shared between instances and the last writer wins.
+If CyberFiles is force-closed, crashes, or the power cuts, the tabs in use (including their history and active filters) are continuously snapshotted to disk through atomic writes.
+
+The next launch opens a **Session recovery** dialog comparing what was in flight against the session that would boot normally:
+
+- Tab counts.
+- Per-tab status.
+- The active tab of each pane.
+
+Choose to recover or discard. A clean quit clears the snapshot, so the dialog only appears after a real failure. With multiple instances allowed, the snapshot is shared between instances and the last writer wins.
 
 The first time a version of CyberFiles with this profile system runs, the appearance in use at that moment is kept in profiles named **Previous layout** and **Previous session** (in the Spanish interface, **Diseño anterior** and **Sesión anterior**), as long as it differs from the built-in default. You can load, rename, or delete them like any other profile.
 
 ## Select and inspect items
 
-Click an item to select it. Use **Ctrl+A** to select all visible items. Hold **Shift** while clicking or pressing an arrow key to select a range. With the file list focused, typing fills the pane's filter; turn off **Typing activates the filter** in [Settings](Settings) to jump to a matching filename instead. Each pane has a single action row: with nothing selected it holds the filter, the item count and the menu, and with a selection it swaps to the count chip, the pane actions (copy, move, rename, copy path, delete) and the same menu. Clicking the name of an already selected item starts an inline rename. Selecting an item also populates the right-side preview and properties pane, where audio and video files play in place with player controls, streaming from disk; formats the player cannot handle offer to open the file with its application. In the desktop app, the Windows properties button opens the original Windows properties dialog for a supported filesystem item. Folder tooltips and the Properties pane show direct child counts and a content-type summary.
+Click an item to select it. Use **Ctrl+A** to select all visible items. Hold **Shift** while clicking or pressing an arrow key to select a range. With the file list focused, typing fills the pane's filter; turn off **Typing activates the filter** in [Settings](Settings) to jump to a matching filename instead.
 
-When the selection is cleared, the right-side pane can show the folder currently being browsed. Clicking an unused area of the file pane clears the current selection. If the right-side pane is closed, use the preview or Properties action to open it. The status bar summarizes folder contents, selection size, and the active drive capacity. Its counters are buttons: the item count opens the selection shortcuts (all, files only, folders only), the selected count clears the selection, and the folder size explains what it adds up. Hover over its storage or clock details to see larger breakdowns, including the full date and time.
+Each pane has a single action row:
+
+- With nothing selected it holds the filter, the item count and the menu.
+- With a selection it swaps to the count chip, the pane actions (copy, move, rename, copy path, delete) and the same menu.
+
+Clicking the name of an already selected item starts an inline rename.
+
+Selecting an item also populates the right-side preview and properties pane:
+
+- Audio and video files play in place with player controls, streaming from disk.
+- Formats the player cannot handle offer to open the file with its application.
+- In the desktop app, the Windows properties button opens the original Windows properties dialog for a supported filesystem item.
+- Folder tooltips and the Properties pane show direct child counts and a content-type summary.
+
+When the selection is cleared, the right-side pane can show the folder currently being browsed. Clicking an unused area of the file pane clears the current selection. If the right-side pane is closed, use the preview or Properties action to open it.
+
+The status bar summarizes folder contents, selection size, and the active drive capacity. Its counters are buttons:
+
+- The item count opens the selection shortcuts (all, files only, folders only).
+- The selected count clears the selection.
+- The folder size explains what it adds up.
+
+Hover over its storage or clock details to see larger breakdowns, including the full date and time.
 
 ## Drag and drop
 
@@ -93,4 +156,11 @@ Press **Ctrl+F** to search by name, path, and content that CyberFiles can read. 
 
 ## Important before changing files
 
-In the Windows desktop app, Copy, Move, Rename, Batch Rename, New Folder, and archive operations change the real filesystem. Review the source and destination before confirming an operation. Name conflicts are given a distinct name instead of overwriting the existing item. Some operations can report partial completion when individual paths fail. See [File Operations and Safety](File-Operations-and-Safety) for current limits. Recent supported operations can be undone from the toolbar history or from the pane context menu. The browser preview is for UI testing and does not perform these native disk operations.
+In the Windows desktop app, Copy, Move, Rename, Batch Rename, New Folder, and archive operations change the real filesystem.
+
+- Review the source and destination before confirming an operation.
+- Name conflicts are given a distinct name instead of overwriting the existing item.
+- Some operations can report partial completion when individual paths fail.
+- Recent supported operations can be undone from the toolbar history or from the pane context menu.
+
+See [File Operations and Safety](File-Operations-and-Safety) for current limits. The browser preview is for UI testing and does not perform these native disk operations.

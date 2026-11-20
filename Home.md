@@ -2,7 +2,16 @@
 
 # CyberFiles Wiki
 
-CyberFiles is a Windows desktop file manager by CyberGems. It brings drive and folder browsing with progressive loading for large directories, network drive browsing and mapping, Windows portable device (MTP/PTP) browsing, bidirectional drag-and-drop with Windows, recursive flat views, flexible folder tabs and panes, configurable views, ZIP and RAR archive tools, queued file operations with progress controls, undo for supported actions, and selected Windows Shell features into one interface.
+CyberFiles is a Windows desktop file manager by CyberGems. It brings together:
+
+- Drive and folder browsing with progressive loading for large directories.
+- Network drive browsing and mapping.
+- Windows portable device (MTP/PTP) browsing.
+- Bidirectional drag-and-drop with Windows.
+- Recursive flat views and flexible folder tabs and panes.
+- Configurable views and ZIP and RAR archive tools.
+- Queued file operations with progress controls and undo for supported actions.
+- Selected Windows Shell features, all in one interface.
 
 The current Windows x64 prerelease, CyberFiles v0.8.0, is available on the [GitHub Releases page](https://github.com/CyberGems/CyberFiles/releases/tag/v0.8.0). Release assets include an NSIS installer, a portable ZIP, and a SHA-256 checksum file for both packages.
 
