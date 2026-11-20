@@ -139,8 +139,15 @@ Pasa el puntero sobre sus detalles de almacenamiento o reloj para ver desgloses 
 
 Dentro de CyberFiles, arrastra elementos entre paneles o sobre carpetas, migas de pan, pestañas y ubicaciones de la barra lateral para copiarlos o moverlos, con una insignia flotante que muestra el destino y la acción antes de soltar.
 
-- **Desde Windows hacia CyberFiles**: arrastra archivos o carpetas desde el Escritorio o el Explorador de archivos de Windows hacia cualquier panel de archivos, fila o tarjeta de carpeta, segmento de la barra de direcciones, pestaña inactiva (mantener el puntero la activa según tu ajuste de pestañas al pasar el cursor), tarjeta de carpeta o unidad de Este equipo o ubicación de la barra lateral (Acceso rápido, árbol de carpetas o unidades). Acercarse a los bordes de una lista desplazable la desplaza automáticamente. Mantén **Ctrl** para copiar o **Mayús** para mover; la insignia flotante se actualiza en vivo mientras arrastras.
-- **Desde CyberFiles hacia Windows**: arrastra elementos seleccionados más allá del borde exterior de la ventana de CyberFiles para ceder el arrastre de forma fluida al sistema nativo de Windows sobre el Escritorio, el Explorador de archivos u otras aplicaciones de escritorio. Las rutas locales y de red permiten copiar, mover y enlazar, actualizando el panel de origen al terminar. Los elementos de dispositivos portátiles (MTP) permiten solo copiar. Consulta [Operaciones de archivos y seguridad](File-Operations-and-Safety-es#reglas-de-arrastrar-y-soltar-con-windows) para ver las reglas y límites completos.
+- **Desde Windows hacia CyberFiles**: arrastra archivos o carpetas desde el Escritorio o el Explorador de archivos de Windows hacia cualquier panel de archivos, fila o tarjeta de carpeta, segmento de la barra de direcciones, pestaña inactiva (mantener el puntero la activa según tu ajuste de pestañas al pasar el cursor), tarjeta de carpeta o unidad de Este equipo o ubicación de la barra lateral (Acceso rápido, árbol de carpetas o unidades).
+
+  - Acercarse a los bordes de una lista desplazable la desplaza automáticamente.
+  - Mantén **Ctrl** para copiar o **Mayús** para mover; la insignia flotante se actualiza en vivo mientras arrastras.
+- **Desde CyberFiles hacia Windows**: arrastra elementos seleccionados más allá del borde exterior de la ventana de CyberFiles para ceder el arrastre de forma fluida al sistema nativo de Windows sobre el Escritorio, el Explorador de archivos u otras aplicaciones de escritorio.
+
+  - Las rutas locales y de red permiten copiar, mover y enlazar, actualizando el panel de origen al terminar.
+  - Los elementos de dispositivos portátiles (MTP) permiten solo copiar.
+  - Consulta [Operaciones de archivos y seguridad](File-Operations-and-Safety-es#reglas-de-arrastrar-y-soltar-con-windows) para ver las reglas y límites completos.
 
 ## Archivos de archivo
 

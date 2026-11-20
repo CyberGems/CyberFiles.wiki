@@ -139,8 +139,15 @@ Hover over its storage or clock details to see larger breakdowns, including the 
 
 Inside CyberFiles, drag items between panes or onto folders, breadcrumbs, tabs, and sidebar locations to copy or move them, with a floating badge showing the target and action before you drop.
 
-- **From Windows into CyberFiles**: drag files or folders from the Desktop or Windows File Explorer onto any file pane, folder row or tile, breadcrumb segment, inactive tab (hovering activates the tab according to your tab-hover setting), This PC folder or drive card, or sidebar location (Quick Access, folder tree, or drives). Moving near the edges of a scrollable file list scrolls it automatically. Hold **Ctrl** to copy or **Shift** to move; the floating badge updates live while you drag.
-- **From CyberFiles to Windows**: drag selected items past the outer edge of the CyberFiles window to hand off seamlessly to native Windows drag-and-drop onto the Desktop, File Explorer, or other desktop apps. Local and network paths allow copy, move, and link, refreshing the source pane when done. Portable device (MTP) items allow copy only. See [File Operations and Safety](File-Operations-and-Safety#system-drag-and-drop-rules) for full rules and limits.
+- **From Windows into CyberFiles**: drag files or folders from the Desktop or Windows File Explorer onto any file pane, folder row or tile, breadcrumb segment, inactive tab (hovering activates the tab according to your tab-hover setting), This PC folder or drive card, or sidebar location (Quick Access, folder tree, or drives).
+
+  - Moving near the edges of a scrollable file list scrolls it automatically.
+  - Hold **Ctrl** to copy or **Shift** to move; the floating badge updates live while you drag.
+- **From CyberFiles to Windows**: drag selected items past the outer edge of the CyberFiles window to hand off seamlessly to native Windows drag-and-drop onto the Desktop, File Explorer, or other desktop apps.
+
+  - Local and network paths allow copy, move, and link, refreshing the source pane when done.
+  - Portable device (MTP) items allow copy only.
+  - See [File Operations and Safety](File-Operations-and-Safety#system-drag-and-drop-rules) for full rules and limits.
 
 ## Archive files
 
