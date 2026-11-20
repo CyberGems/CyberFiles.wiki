@@ -25,6 +25,10 @@ Este wiki explica cómo usar la aplicación de escritorio y documenta su comport
 | [Configuración](Settings-es) | Preferencias generales, integración con Windows, temas, comportamiento de pestañas y navegación, estilos de carpeta guardados y atajos |
 | [Atajos de teclado](Keyboard-Shortcuts-es) | Comandos de teclado actuales |
 
+### Política de privacidad
+
+La declaración completa de la app, con la lista de conexiones automáticas y cómo desactivarlas, está en [PRIVACY.es.md](https://github.com/CyberGems/CyberFiles/blob/main/PRIVACY.es.md). La declaración general de la suite está en [cybergems.org/es/privacy](https://cybergems.org/es/privacy).
+
 ## Referencia
 
 | Página | Qué cubre |
@@ -34,3 +38,4 @@ Este wiki explica cómo usar la aplicación de escritorio y documenta su comport
 | [Solución de problemas](Troubleshooting-es) | Conflictos de puertos, límites de la vista previa en el navegador y preguntas frecuentes sobre operaciones |
 
 CyberFiles es desarrollado por [CyberGems](https://github.com/CyberGems).
+

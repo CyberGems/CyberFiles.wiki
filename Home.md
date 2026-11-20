@@ -25,6 +25,10 @@ This wiki explains how to use the desktop app and documents its current behavior
 | [Settings](Settings) | General preferences, Windows integration, themes, tab and navigation behavior, saved folder styles, and shortcuts |
 | [Keyboard Shortcuts](Keyboard-Shortcuts) | Current keyboard commands |
 
+### Privacy policy
+
+The full per-app statement, including the list of automatic connections and how to disable them, is in [PRIVACY.md](https://github.com/CyberGems/CyberFiles/blob/main/PRIVACY.md). The suite-wide statement is at [cybergems.org/privacy](https://cybergems.org/privacy).
+
 ## Reference
 
 | Page | What it covers |
@@ -34,3 +38,4 @@ This wiki explains how to use the desktop app and documents its current behavior
 | [Troubleshooting](Troubleshooting) | Port conflicts, browser-preview limits, and common operation questions |
 
 CyberFiles is developed by [CyberGems](https://github.com/CyberGems).
+
