@@ -35,10 +35,13 @@ Estos son los atajos que muestra actualmente CyberFiles. Las operaciones de arch
 | **Ctrl+B** | Alternar la vista plana de la carpeta actual |
 | **Ctrl+G** | Alternar los gráficos de tamaño relativo |
 | **Alt+1** / **Alt+2** / **Alt+3** | Cambiar a la disposición vertical doble, horizontal doble o de un solo panel |
-| **Ctrl+Shift+W** | Abrir el gestor de espacios de trabajo y sesiones de pestañas |
+| **Alt+W** | Abrir el gestor de espacios de trabajo y sesiones de pestañas |
 | **Ctrl+,** | Abrir Configuración |
-| **F1** | Abrir esta lista de atajos |
+| **F1** | Abrir Acerca de |
+| **?** | Abrir esta lista de atajos |
 | **Esc** | Cerrar diálogos y salir del filtro |
+| **Win+↑** / **Win+↓** | Maximizar o restaurar, y minimizar, con el gesto de Windows |
+| **Alt+F4** | Salir de CyberFiles, incluso cuando la X está configurada para ocultarla en la bandeja |
 | **Alt+Shift+F** | Mostrar u ocultar la aplicación de escritorio. Este atajo global se configura en Configuración. |
 
 ## Paneles y foco

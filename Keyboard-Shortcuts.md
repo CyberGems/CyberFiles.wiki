@@ -35,10 +35,13 @@ These are the shortcuts currently shown by CyberFiles. File operations run again
 | **Ctrl+B** | Toggle flat view in the current folder |
 | **Ctrl+G** | Toggle relative size graphs |
 | **Alt+1** / **Alt+2** / **Alt+3** | Switch to the dual vertical, dual horizontal or single-pane layout |
-| **Ctrl+Shift+W** | Open the workspace and tab session manager |
+| **Alt+W** | Open the workspace and tab session manager |
 | **Ctrl+,** | Open Settings |
-| **F1** | Open this shortcut list |
+| **F1** | Open About |
+| **?** | Open this shortcut list |
 | **Esc** | Close dialogs and leave the filter |
+| **Win+↑** / **Win+↓** | Maximize or restore, and minimize, with the Windows gesture |
+| **Alt+F4** | Quit CyberFiles, even when the X is set to hide it in the tray |
 | **Alt+Shift+F** | Show or hide the desktop app. This global shortcut is configurable in Settings. |
 
 ## Pane and focus
