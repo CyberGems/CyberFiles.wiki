@@ -18,15 +18,13 @@ For a portable copy, extract the ZIP and run `CyberFiles.exe`. It stores setting
 
 ## Updates
 
-Installed copies update themselves. CyberFiles reads the signed release manifest on start and every six hours.
+CyberFiles checks the release manifest at startup and every six hours when **Update notifications** is on in Settings. **About** also checks on demand and reports the result. Reopen a pending update from the title bar.
 
-- When a newer version exists it shows the release notes with the choice to install now, postpone, or skip that version.
-- The installer keeps the installation type chosen during setup (current user or system-wide) and CyberFiles restarts when it finishes.
-- The download is only installed when its signature matches the release, so a modified file is rejected.
+1. The floating notice previews the release notes. Choose **View on GitHub**, **Skip version**, **Later**, or **Update now**.
+2. After you choose **Update now**, the notice shows progress. You can continue in the background or cancel the download.
+3. Once CyberFiles verifies the installer signature, choose **Later** or **Restart to update**. The installer preserves the existing installation type.
 
-About CyberFiles, opened from the tray menu, runs a check on demand and reports the reason when the manifest cannot be reached. The same window turns the automatic check off.
-
-The portable edition does not update itself, because the installer does not own that folder. About CyberFiles links to the releases page instead: download the new ZIP and replace the old files, keeping the `CyberFiles_Data` folder beside the executable.
+The portable edition downloads the ZIP to `Downloads\CyberFiles` and verifies its published SHA-256 checksum. Use **Open download folder** to find the archive and replace the application files manually. Keep the `CyberFiles_Data` folder beside the executable.
 
 The manifest is published on the `updater` branch rather than as a `latest` release asset, because every 0.x release is marked as a pre-release and GitHub's `releases/latest` endpoint skips those.
 

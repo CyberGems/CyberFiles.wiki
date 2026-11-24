@@ -18,15 +18,13 @@ Para una copia portátil, extrae el ZIP y ejecuta `CyberFiles.exe`. Almacena la 
 
 ## Actualizaciones
 
-Las copias instaladas se actualizan por sí mismas. CyberFiles lee el manifiesto de versión firmado al iniciar y cada seis horas.
+CyberFiles consulta el manifiesto de versiones al iniciar y cada seis horas cuando **Avisos de actualización** está activado en Configuración. **Acerca de** también permite buscar actualizaciones y muestra el resultado. Puedes volver al aviso desde la barra de título.
 
-- Cuando existe una versión más reciente muestra las notas de la versión con la opción de instalar ahora, posponer o omitir esa versión.
-- El instalador conserva el tipo de instalación elegido durante la instalación (usuario actual o todo el sistema) y CyberFiles se reinicia al terminar.
-- La descarga solo se instala cuando su firma coincide con la versión, así que un archivo modificado se rechaza.
+1. El aviso flotante muestra un adelanto de las notas de la versión. Elige **Ver en GitHub**, **Omitir versión**, **Más tarde** o **Actualizar ahora**.
+2. Al elegir **Actualizar ahora**, el aviso muestra el progreso. Puedes continuar en segundo plano o cancelar la descarga.
+3. Una vez que CyberFiles verifique la firma del instalador, elige **Más tarde** o **Reiniciar para actualizar**. El instalador conserva el tipo de instalación existente.
 
-Acerca de CyberFiles, abierto desde el menú de la bandeja, ejecuta una comprobación a petición e informa del motivo cuando no se puede alcanzar el manifiesto. La misma ventana desactiva la comprobación automática.
-
-La edición portátil no se actualiza por sí misma, porque el instalador no es dueño de esa carpeta. Acerca de CyberFiles enlaza a la página de versiones en su lugar: descarga el nuevo ZIP y reemplaza los archivos antiguos, conservando la carpeta `CyberFiles_Data` junto al ejecutable.
+La edición portátil descarga el ZIP en `Descargas\CyberFiles` y verifica la suma SHA-256 publicada. Usa **Abrir carpeta de descarga** para localizar el archivo y reemplazar manualmente los archivos de la aplicación. Conserva la carpeta `CyberFiles_Data` junto al ejecutable.
 
 El manifiesto se publica en la rama `updater` en lugar de como un archivo de la versión `latest`, porque cada versión 0.x se marca como prelanzamiento y el endpoint `releases/latest` de GitHub las omite.
 
