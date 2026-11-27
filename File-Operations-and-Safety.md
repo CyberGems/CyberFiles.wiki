@@ -13,6 +13,7 @@ The Windows desktop app performs file operations on the real filesystem. The bro
 | Move to the opposite pane or paste cut items | Moves selected files and folders to the target directory. When a direct move is unavailable, CyberFiles copies the item and removes the source after a successful copy. |
 | Drag and drop (internal and Windows) | Copies or moves items within CyberFiles, accepts drops from the Desktop or Windows File Explorer into valid targets, and hands off drags past the window edge to native Windows OLE drag-and-drop for Desktop, Explorer, or external apps. |
 | Rename or batch rename | Renames items on disk. Batch rename can report partial completion if an individual rename fails. |
+| Timestamps and attributes | Updates Created, Modified, and Accessed dates, copies dates, applies relative offsets, and edits Read-Only, Hidden, and System flags on disk. |
 | New Folder | Creates a directory in the current location. |
 | Preview archive | Lists entries in supported ZIP and RAR archives. Password-protected archives may require a password. |
 | Extract archive | Extracts a supported ZIP or RAR archive here or into a folder named after it. |
@@ -80,6 +81,16 @@ Actions that require a standard Windows filesystem path are disabled on portable
 - Explorer folder-handler exceptions.
 
 Operations that create or copy items onto a portable device are not added to the Recycle Bin undo history.
+
+## Timestamps and attributes
+
+The **Timestamps & attributes** dialog (`Ctrl+Enter`, context menu, action bar, or Command Palette) edits file metadata in bulk on local and network filesystem paths.
+
+- Supports setting Created, Modified, and Last Accessed dates, filling the current time, copying one timestamp to others, and applying relative `+/−` offsets in seconds, minutes, hours, or days.
+- Toggles Windows **Read-Only**, **Hidden**, and **System** attributes (`No change`, `Turn on`, `Turn off`, or `Toggle`), temporarily clearing Read-Only while writing timestamps when needed.
+- Optional subfolder scope (`1`–`9` or `Infinite`) includes files and/or folders, skips symbolic links and reparse points, and caps each batch at 50,000 targets.
+- Disabled on virtual locations (This PC, Recents, Network), Recycle Bin items, UNC server roots, and portable MTP devices.
+- Changes are logged in the File Operations activity center and reversed with `Ctrl+Z` (undo restores prior timestamps and raw Windows attributes).
 
 ## Recycle Bin status and emptying
 

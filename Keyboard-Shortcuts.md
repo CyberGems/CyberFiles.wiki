@@ -13,6 +13,8 @@ These are the shortcuts currently shown by CyberFiles. File operations run again
 | **F2** | Rename the selected item |
 | **Ctrl+Shift+C** | Copy the path of the selection, or of the current folder when nothing is selected |
 | **Ctrl+R** | Open batch rename |
+| **Ctrl+Enter** | Edit timestamps and attributes for the selection |
+| **Alt+Enter** | Open Windows Properties for the selected item |
 | **F3** | Show or hide the preview |
 | **Space** | Select or deselect the focused item |
 | **Ctrl+L** | Show or hide the locations panel |
@@ -29,7 +31,7 @@ These are the shortcuts currently shown by CyberFiles. File operations run again
 | **Backspace** | Go to the parent folder |
 | **Enter** | Open a folder or file |
 | **Delete** | Delete the selection, asking for confirmation unless that was disabled; **Shift+Delete** opens the dialog with permanent deletion preselected |
-| **Ctrl+Z** | Undo the last rename, move or delete |
+| **Ctrl+Z** | Undo the last rename, move, delete, or timestamps and attributes edit |
 | **Ctrl+H** | Show or hide hidden files and folders |
 | **Ctrl+E** | Show or hide file extensions |
 | **Ctrl+B** | Toggle flat view in the current folder |
@@ -53,6 +55,7 @@ These are the shortcuts currently shown by CyberFiles. File operations run again
 
 - Hold **Shift** and click to select a range.
 - With the file list focused, typing fills the filter. Turn off **Typing activates the filter** in [Settings](Settings) to jump to a matching filename instead; repeating the letter cycles through the matches.
+- Focusing the filter bar opens a dropdown with persistent filter history, pinned queries, and a quick-clear action.
 
 ## Sorting and menus
 

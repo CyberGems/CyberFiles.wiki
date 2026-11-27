@@ -69,7 +69,9 @@ The sidebar never switches away from the locations tree when you navigate or sel
 
 ## Choose a view
 
-Four views are available: Details, List, Grid, and Tiles. **Ctrl+1** through **Ctrl+4** switch between them, and the view menus in the pane, the context menu, and the header offer the same choices. In Details view, the columns show extension, name, size, and modified date. Drag a column divider to resize it, and use the headers to sort.
+Four views are available: Details, List, Grid, and Tiles. **Ctrl+1** through **Ctrl+4** switch between them, and the view menus in the pane, the context menu, and the header offer the same choices.
+
+In Details view, columns show name, type, size, created date, and modified date. Right-click any column header to show extension or Windows attributes (`R`, `H`, `S`) columns, drag a divider to resize, and click headers to sort.
 
 Grid and Tiles draw the same previews as Windows File Explorer, through the Shell's own thumbnail pipeline:
 
@@ -82,7 +84,7 @@ Formats without a preview provider fall back to the file icon, and the **Thumbna
 
 **Ctrl+mouse wheel** or **Ctrl+=** / **Ctrl+-** steps the Grid and Tiles preview cells through four sizes, remembered per folder; the view menus offer the same sizes.
 
-The Lock control keeps the current view style, sort order, and Details column widths while navigating to another folder. Lock is on by default. With Lock off, folders use their default style instead. Media folders can choose an icon or thumbnail-oriented default.
+The Lock control keeps the current view style, sort order, and Details column widths while navigating to another folder. Lock is off by default, so folders use their saved style or open with an automatic default view (pictures, music, video, or Explorer icon-mode folders use Grid automatically).
 
 Use Flat view in the desktop app to list items from all visible subfolders in one recursive list. The control is available when the open folder has visible subfolders. Turn it off to return to direct contents only.
 
@@ -125,8 +127,10 @@ Selecting an item also populates the right-side preview and properties pane:
 
 - Audio and video files play in place with player controls, streaming from disk.
 - Formats the player cannot handle offer to open the file with its application.
-- In the desktop app, the Windows properties button opens the original Windows properties dialog for a supported filesystem item.
-- Folder tooltips and the Properties pane show direct child counts and a content-type summary.
+- In the desktop app, the Windows properties button (**Alt+Enter**) opens the original Windows properties dialog, while **Ctrl+Enter** opens the built-in **Timestamps & attributes** editor.
+- The Properties panel shows `R` (Read-only), `H` (Hidden), and `S` (System) attribute badges and full file or folder metadata.
+- Folder tooltips, Size-column calculations, Properties folder scans, and archive previews cancel immediately if you move the pointer away or change selection.
+- Focusing the filter bar opens persistent filter history with pinned queries, and context menus include Explorer's integrated **Show more options** flyout with native icons.
 
 When the selection is cleared, the right-side pane can show the folder currently being browsed. Clicking an unused area of the file pane clears the current selection. If the right-side pane is closed, use the preview or Properties action to open it.
 

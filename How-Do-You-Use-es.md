@@ -69,7 +69,9 @@ La barra lateral nunca cambia del árbol de ubicaciones cuando navegas o selecci
 
 ## Elige una vista
 
-Hay cuatro vistas disponibles: Detalles, Lista, Cuadrícula y Mosaicos. **Ctrl+1** a **Ctrl+4** alternan entre ellas, y los menús de vista del panel, el menú contextual y la cabecera ofrecen las mismas opciones. En la vista Detalles, las columnas muestran extensión, nombre, tamaño y fecha de modificación. Arrastra un divisor de columna para redimensionarla y usa las cabeceras para ordenar.
+Hay cuatro vistas disponibles: Detalles, Lista, Cuadrícula y Mosaicos. **Ctrl+1** a **Ctrl+4** alternan entre ellas, y los menús de vista del panel, el menú contextual y la cabecera ofrecen las mismas opciones.
+
+En la vista Detalles, las columnas muestran nombre, tipo, tamaño, fecha de creación y fecha de modificación. Haz clic derecho en cualquier cabecera para mostrar extensión o atributos de Windows (`R`, `H`, `S`), arrastra un divisor para redimensionar y pulsa las cabeceras para ordenar.
 
 La Cuadrícula y los Mosaicos dibujan las mismas previsualizaciones que el Explorador de archivos de Windows, a través de la propia canalización de miniaturas del Shell:
 
@@ -82,7 +84,7 @@ Los formatos sin proveedor de previsualización recurren al icono del archivo, y
 
 **Ctrl+rueda del ratón** o **Ctrl+=** / **Ctrl+-** recorre las celdas de previsualización de Cuadrícula y Mosaicos por cuatro tamaños, recordados por carpeta; los menús de vista ofrecen los mismos tamaños.
 
-El control de bloqueo mantiene el estilo de vista, el orden de ordenación y el ancho de las columnas Detalles al navegar a otra carpeta. El bloqueo está activado de forma predeterminada. Con el bloqueo desactivado, las carpetas usan su estilo predeterminado. Las carpetas de medios pueden elegir un valor predeterminado orientado a iconos o miniaturas.
+El control de bloqueo mantiene el estilo de vista, el orden de ordenación y el ancho de las columnas Detalles al navegar a otra carpeta. El bloqueo está desactivado de forma predeterminada, así que cada carpeta usa su estilo guardado o abre con una vista predeterminada automática (imágenes, música, vídeo o carpetas con vista de iconos en el Explorador usan Cuadrícula automáticamente).
 
 Usa la vista Plana en la aplicación de escritorio para enumerar elementos de todas las subcarpetas visibles en una sola lista recursiva. El control está disponible cuando la carpeta abierta tiene subcarpetas visibles. Desactívalo para volver solo a los contenidos directos.
 
@@ -125,8 +127,10 @@ Seleccionar un elemento también llena el panel derecho de previsualización y p
 
 - Los archivos de audio y vídeo se reproducen en su sitio con controles del reproductor, transmitidos desde el disco.
 - Los formatos que el reproductor no puede manejar ofrecen abrir el archivo con su aplicación.
-- En la aplicación de escritorio, el botón de propiedades de Windows abre el diálogo original de propiedades de Windows para un elemento del sistema de archivos compatible.
-- Las informaciones de carpeta y el panel Propiedades muestran recuentos de hijos directos y un resumen del tipo de contenido.
+- En la aplicación de escritorio, el botón de propiedades de Windows (**Alt+Enter**) abre el diálogo original de Windows, mientras que **Ctrl+Enter** abre el editor integrado de **Fechas y atributos**.
+- El panel de propiedades muestra insignias de atributos `R` (Solo lectura), `H` (Oculto) y `S` (Sistema) junto con el resto de metadatos.
+- Los escaneos de carpetas en tooltips, columna Tamaño, Propiedades y vista previa de archivos comprimidos se cancelan de inmediato al retirar el puntero o cambiar de selección.
+- Al enfocar la barra de filtrado se abre el historial persistente con filtros fijados, y los menús contextuales integran **Mostrar más opciones** del Explorador como flyout con sus iconos nativos.
 
 Cuando se borra la selección, el panel derecho puede mostrar la carpeta que se está explorando. Al hacer clic en un área sin usar del panel de archivos se borra la selección actual. Si el panel derecho está cerrado, usa la acción de previsualización o Propiedades para abrirlo.
 

@@ -13,6 +13,8 @@ Estos son los atajos que muestra actualmente CyberFiles. Las operaciones de arch
 | **F2** | Renombrar el elemento seleccionado |
 | **Ctrl+Shift+C** | Copiar la ruta de la selección, o de la carpeta actual si no hay nada seleccionado |
 | **Ctrl+R** | Abrir el renombrado en lote |
+| **Ctrl+Enter** | Editar fechas y atributos de la selección |
+| **Alt+Enter** | Abrir las propiedades de Windows del elemento seleccionado |
 | **F3** | Mostrar u ocultar la previsualización |
 | **Espacio** | Seleccionar o deseleccionar el elemento enfocado |
 | **Ctrl+L** | Mostrar u ocultar el panel de ubicaciones |
@@ -29,7 +31,7 @@ Estos son los atajos que muestra actualmente CyberFiles. Las operaciones de arch
 | **Retroceso** | Ir a la carpeta padre |
 | **Entrar** | Abrir una carpeta o archivo |
 | **Supr** | Eliminar la selección, pidiendo confirmación salvo que se haya desactivado; **Mayús+Supr** abre el diálogo con el borrado permanente premarcado |
-| **Ctrl+Z** | Deshacer el último renombrado, movimiento o borrado |
+| **Ctrl+Z** | Deshacer el último renombrado, movimiento, borrado o cambio de fechas y atributos |
 | **Ctrl+H** | Mostrar u ocultar archivos y carpetas ocultos |
 | **Ctrl+E** | Mostrar u ocultar las extensiones de archivo |
 | **Ctrl+B** | Alternar la vista plana de la carpeta actual |
@@ -53,6 +55,7 @@ Estos son los atajos que muestra actualmente CyberFiles. Las operaciones de arch
 
 - Mantén **Mayús** y haz clic para seleccionar un rango.
 - Con la lista de archivos enfocada, al escribir se rellena el filtro. Desactiva **Al escribir se activa el filtro** en [Configuración](Settings-es) para saltar a un nombre de archivo coincidente; repetir la letra recorre las coincidencias.
+- Al enfocar la barra de filtro se abre un desplegable con el historial persistente, los filtros fijados y una opción para limpiar el historial.
 
 ## Ordenación y menús
 

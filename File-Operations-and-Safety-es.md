@@ -13,6 +13,7 @@ La aplicación de escritorio de Windows realiza operaciones de archivos sobre el
 | Mover al panel opuesto o pegar elementos cortados | Mueve los archivos y carpetas seleccionados al directorio de destino. Cuando un movimiento directo no está disponible, CyberFiles copia el elemento y elimina el origen tras una copia correcta. |
 | Arrastrar y soltar (interno y con Windows) | Copia o mueve elementos dentro de CyberFiles, acepta elementos soltados desde el Escritorio o el Explorador de archivos de Windows en destinos válidos y cede los arrastres que cruzan el borde de la ventana al sistema nativo Windows OLE para soltarlos en el Escritorio, el Explorador o aplicaciones externas. |
 | Renombrar o renombrar en lote | Renombra elementos en disco. El renombrado en lote puede informar de finalización parcial si un renombrado individual falla. |
+| Fechas y atributos | Actualiza las fechas de Creación, Modificación y Último acceso, copia fechas, aplica desplazamientos relativos y edita los atributos Solo lectura, Oculto y Sistema en disco. |
 | Nueva carpeta | Crea un directorio en la ubicación actual. |
 | Previsualizar archivo | Enumera las entradas de los archivos ZIP y RAR compatibles. Los archivos protegidos por contraseña pueden requerir una contraseña. |
 | Extraer archivo | Extrae un archivo ZIP o RAR compatible aquí o en una carpeta con su nombre. |
@@ -80,6 +81,16 @@ Las acciones que requieren una ruta estándar del sistema de archivos de Windows
 - Excepciones del gestor de carpetas del Explorador.
 
 Las operaciones que crean o copian elementos en un dispositivo portátil no se añaden al historial de deshacer de la Papelera de reciclaje.
+
+## Fechas y atributos
+
+El diálogo **Fechas y atributos** (`Ctrl+Enter`, menú contextual, barra de acciones o paleta de comandos) modifica metadatos en lote sobre rutas locales o de red.
+
+- Permite fijar las fechas de Creación, Modificación y Último acceso, rellenar la hora actual, copiar una fecha en otras y aplicar desplazamientos relativos `+/−` en segundos, minutos, horas o días.
+- Cambia los atributos de Windows **Solo lectura**, **Oculto** y **Sistema** (`Sin cambio`, `Activar`, `Desactivar` o `Invertir`), quitando temporalmente Solo lectura al escribir fechas cuando hace falta.
+- El alcance opcional en subcarpetas (`1`–`9` o `Infinita`) filtra archivos y/o carpetas, omite enlaces simbólicos y puntos de reanálisis, y limita cada lote a 50,000 elementos.
+- No está disponible en ubicaciones virtuales (Este equipo, Recientes, Red), Papelera de reciclaje, raíces UNC ni dispositivos portátiles MTP.
+- Los cambios se registran en el centro de actividad de Operaciones de archivos y se revierten con `Ctrl+Z` (al deshacer se restauran las fechas y los atributos previos).
 
 ## Estado y vaciado de la Papelera de reciclaje
 
