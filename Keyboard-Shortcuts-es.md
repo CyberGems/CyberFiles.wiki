@@ -4,6 +4,8 @@
 
 Estos son los atajos que muestra actualmente CyberFiles. Las operaciones de archivos actúan sobre el sistema de archivos real en la aplicación de escritorio de Windows. Consulta [Operaciones de archivos y seguridad](File-Operations-and-Safety-es) para conocer las limitaciones y el comportamiento de la Papelera.
 
+**Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos que funcionan desde cualquier aplicación, salvo las que Windows usa desde siempre para esa acción. La que verás aquí es **Ctrl+Mayús+C**, la forma habitual de copiar una ruta.
+
 | Atajo | Acción |
 | --- | --- |
 | **Tab** | Alternar entre el panel izquierdo y el derecho |

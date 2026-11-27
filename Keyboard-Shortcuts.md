@@ -4,6 +4,8 @@
 
 These are the shortcuts currently shown by CyberFiles. File operations run against the real filesystem in the Windows desktop app. Check [File Operations and Safety](File-Operations-and-Safety) for limitations and Recycle Bin behavior.
 
+**Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for hotkeys that work from any app, apart from the ones Windows has always used for that action. The one you will see here is **Ctrl+Shift+C**, the familiar way to copy a path.
+
 | Shortcut | Action |
 | --- | --- |
 | **Tab** | Switch between the left and right pane |
