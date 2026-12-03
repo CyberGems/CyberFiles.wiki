@@ -12,7 +12,7 @@ Las opciones coincidentes permanecen visibles con su etiqueta de categoría y el
 
 | Opción | Predeterminado | Descripción |
 | --- | --- | --- |
-| Idioma | Español | La interfaz admite español e inglés. |
+| Idioma | Inglés | La interfaz está disponible en inglés, español y alemán, con francés, italiano y portugués en cola. |
 | Formato de fecha y hora | Sistema | Elige cómo mostrar las fechas de creación y modificación: **Aplicación** (usa el idioma de CyberFiles con etiquetas relativas en fechas recientes), **Sistema** (configuración regional del sistema) o **Universal (ISO)** (año, mes, día y hora local ordenables), con vista previa en vivo. |
 | Al cerrar el buscador de archivos (Ctrl+F) | Preguntar siempre | Elige si al cerrar el buscador con una búsqueda activa pide confirmación (**Preguntar siempre**), mantiene la consulta (**Conservar búsqueda**) o la limpia automáticamente (**Descartar búsqueda**). |
 | Al iniciar CyberFiles | Continuar donde lo dejé | Elige qué abrir al arrancar: **Continuar donde lo dejé** (restaura el último espacio de trabajo o la última sesión y diseño utilizados), **Abrir Equipo** o **Abrir una sesión de carpetas guardada**. Cambiarlo aquí no cambia la sesión abierta en ese momento. |
