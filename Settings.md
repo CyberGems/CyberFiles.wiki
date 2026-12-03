@@ -12,7 +12,7 @@ Matching entries stay visible with their category label and a live result count.
 
 | Option | Default | Description |
 | --- | --- | --- |
-| Language | English | The interface ships English, Spanish and German, with French, Italian and Portuguese queued. |
+| Language | English | The interface ships English, Spanish, German and French, with Italian and Portuguese queued. |
 | Date and time format | System | Choose how creation and modification dates are shown: **Application** (uses CyberFiles language with relative labels for recent dates), **System** (OS regional locale), or **Universal (ISO)** (sortable year-month-day and local time), with live date previews. |
 | When closing file search (Ctrl+F) | Always ask | Choose whether closing the search window with an active query prompts (**Always ask**), keeps the query (**Keep search**), or clears it automatically (**Discard search**). |
 | On startup | Continue where I left off | Choose what opens at launch: **Continue where I left off** (restores the last workspace or the last used session and layout), **Open This PC**, or **Open a saved folder session**. Changing it here does not switch the session currently open. |
