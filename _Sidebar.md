@@ -7,6 +7,7 @@
 
 **Primeros pasos**
 - [¿Cómo se usa CyberFiles?](How-Do-You-Use-es)
+- [Idiomas y localización](Languages-and-Localization-es)
 
 **Uso**
 - [Operaciones de archivos y seguridad](File-Operations-and-Safety-es)
@@ -25,6 +26,7 @@
 
 **Getting Started**
 - [How Do You Use CyberFiles](How-Do-You-Use)
+- [Languages and localization](Languages-and-Localization)
 
 **Usage**
 - [File Operations and Safety](File-Operations-and-Safety)
