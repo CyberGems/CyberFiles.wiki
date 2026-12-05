@@ -4,7 +4,7 @@
 
 CyberFiles can display its interface in several languages. This page explains the language target, how to switch, and what the translations cover.
 
-The suite target is English, Spanish, German, French, Italian and Portuguese (Brazil). English is the reference locale and the fallback. Some builds may ship a subset while a migration is in progress.
+The suite target is English, Spanish, German, French, Italian and Portuguese (Brazil). English is the reference locale and the fallback. Every app with a language catalog ships all six.
 
 ---
 
@@ -32,7 +32,6 @@ User content is not translated. Article titles, notes, file names and clipboard 
 
 - English is used when a translation is missing.
 - Dates and numbers follow the formatting rules of the selected language where the app supports them.
-- Some apps are still migrating to all six languages. The installed app shows the languages available in that build.
 - Screenshots in the README and wiki stay in English and Spanish. They are documentation assets, not a claim that the interface only supports two languages.
 
 ## Help translate
