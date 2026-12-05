@@ -42,6 +42,7 @@ Las correcciones van al catálogo de idioma del repositorio de la app, no a esta
 - Cambia solo el valor traducido. No toques claves ni marcadores de posición.
 - Deja tal cual los nombres de producto, las teclas de atajo y los identificadores de código.
 - Ejecuta `npm run i18n:check` antes de abrir el pull request.
+- Para revisarlas en paralelo, ejecuta `curl -O https://raw.githubusercontent.com/CyberGems/.github/main/scripts/phrasebook.py` y `python phrasebook.py --locale de`, y abre el HTML generado.
 - Envía un pull request por idioma y explica qué cadena cambió y por qué.
 
 Si el texto que quieres corregir no está en un catálogo, por ejemplo el texto del instalador, abre un issue en el repositorio de la app.

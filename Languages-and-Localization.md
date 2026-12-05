@@ -42,6 +42,7 @@ Corrections go to the language catalog in the app repository, not to this wiki. 
 - Change only the translated value. Keep every key and placeholder untouched.
 - Leave product names, shortcut chips and code identifiers as they are.
 - Run `npm run i18n:check` before opening the pull request.
+- For a side-by-side review, run `curl -O https://raw.githubusercontent.com/CyberGems/.github/main/scripts/phrasebook.py` then `python phrasebook.py --locale de`, and open the generated HTML.
 - Send one pull request per language and explain which string changed and why.
 
 If the text you want to fix is not in a catalog, for example installer text, open an issue in the app repository.
