@@ -35,6 +35,20 @@ El contenido del usuario no se traduce. Los títulos de artículos, notas, nombr
 - Algunas apps todavía están migrando a los seis idiomas. La app instalada muestra los idiomas disponibles en esa versión.
 - Las capturas del README y la wiki se mantienen en inglés y español. Son material de documentación, no una afirmación de que la interfaz solo admita dos idiomas.
 
+## Ayuda a traducir
+
+Las correcciones van al catálogo de idioma del repositorio de la app, no a esta wiki. Esta página explica la función; el catálogo alimenta la app y se verifica en CI.
+
+- Edita un catálogo: `src/locales/<language>.json`. Aquí el portugués de Brasil usa `pt.json`.
+- Cambia solo el valor traducido. No toques claves ni marcadores de posición.
+- Deja tal cual los nombres de producto, las teclas de atajo y los identificadores de código.
+- Ejecuta `npm run i18n:check` antes de abrir el pull request.
+- Envía un pull request por idioma y explica qué cadena cambió y por qué.
+
+Si el texto que quieres corregir no está en un catálogo, por ejemplo el texto del instalador, abre un issue en el repositorio de la app.
+
+Añadir un idioma nuevo requiere algo más que un catálogo: el registro de idiomas, todos los catálogos, el instalador y las guardias de localización. Abre un issue primero para planificarlo.
+
 ---
 
 Más información: [¿Cómo se usa CyberFiles?](How-Do-You-Use-es)

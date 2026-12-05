@@ -35,6 +35,20 @@ User content is not translated. Article titles, notes, file names and clipboard 
 - Some apps are still migrating to all six languages. The installed app shows the languages available in that build.
 - Screenshots in the README and wiki stay in English and Spanish. They are documentation assets, not a claim that the interface only supports two languages.
 
+## Help translate
+
+Corrections go to the language catalog in the app repository, not to this wiki. This page explains the feature; the catalog feeds the app and is checked in CI.
+
+- Edit one catalog: `src/locales/<language>.json`. Brazilian Portuguese uses `pt.json` here.
+- Change only the translated value. Keep every key and placeholder untouched.
+- Leave product names, shortcut chips and code identifiers as they are.
+- Run `npm run i18n:check` before opening the pull request.
+- Send one pull request per language and explain which string changed and why.
+
+If the text you want to fix is not in a catalog, for example installer text, open an issue in the app repository.
+
+A new language needs more than a catalog: the language registry, all catalogs, the installer and the localization guards. Open an issue first so the change can be planned.
+
 ---
 
 Learn more: [How Do You Use CyberFiles?](How-Do-You-Use)
