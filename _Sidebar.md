@@ -1,43 +1,43 @@
-## CyberFiles Wiki
+# CyberFiles Wiki
 
 <details>
 <summary>Español — índice</summary>
 
-### [Inicio](Home-es)
+## [Inicio](Home-es)
 
-**Primeros pasos**
+# Primeros pasos
 - [¿Cómo se usa CyberFiles?](How-Do-You-Use-es)
 - [Idiomas y localización](Languages-and-Localization-es)
 
-**Uso**
+# Uso
 - [Operaciones de archivos y seguridad](File-Operations-and-Safety-es)
 
-**Configuración**
+# Configuración
 - [Configuración](Settings-es)
 - [Bandeja del sistema](System-Tray-es)
 - [Atajos de teclado](Keyboard-Shortcuts-es)
 - [Instalación y configuración](Installation-and-Setup-es)
 
-**Referencia**
+# Referencia
 - [Solución de problemas](Troubleshooting-es)
 </details>
 
-### [Home](Home)
+## [Home](Home)
 
-**Getting Started**
+# Getting Started
 - [How Do You Use CyberFiles](How-Do-You-Use)
 - [Languages and localization](Languages-and-Localization)
 
-**Usage**
+# Usage
 - [File Operations and Safety](File-Operations-and-Safety)
 
-**Configuration**
+# Configuration
 - [Settings](Settings)
 - [System Tray](System-Tray)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [Installation and Setup](Installation-and-Setup)
 
-**Reference**
+# Reference
 - [Troubleshooting](Troubleshooting)
 
 ---
