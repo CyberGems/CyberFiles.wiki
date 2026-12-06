@@ -42,4 +42,6 @@
 
 ---
 
-[Changelog](https://github.com/CyberGems/CyberFiles/releases) · [GitHub](https://github.com/CyberGems/CyberFiles)
+<a href="https://cybergems.org/donate"><img src="https://img.shields.io/badge/Donate_%C2%B7_Donar-EA4AAA?style=for-the-badge" alt="Donate / Donar" /></a>
+
+[Changelog](https://github.com/CyberGems/CyberFiles/releases) · [Donate](https://cybergems.org/donate) · [GitHub](https://github.com/CyberGems/CyberFiles)
