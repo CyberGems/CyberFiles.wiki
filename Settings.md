@@ -97,7 +97,7 @@ Quick Access sorting (**Manual**, **A–Z**, or **Z–A**) is controlled directl
 
 | Option | Default | Description |
 | --- | --- | --- |
-| Keep style between folders (Lock) | On | Preserves view, sorting, and Details column widths while navigating. When off, each folder uses its defaults. Synced with the Lock toggle in the file-pane toolbar. |
+| Keep style between folders (Lock) | Off | Preserves view, sorting, and Details column widths while navigating when enabled. When off, each folder uses its defaults. Synced with the Lock toggle in the file-pane toolbar. |
 | Saved folder styles | None | Lists per-folder styles saved with **Save style for this folder** in the context menu. Edit each path's View, Sort by, Direction, and Group by settings, or remove saved styles here. |
 
 ## Shortcuts

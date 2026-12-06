@@ -125,4 +125,4 @@ The portable edition has no uninstaller. Delete the extracted folder, including 
 
 ## Future releases
 
-Pushing an annotated `v*` tag that matches the versions in `package.json` and `src-tauri/tauri.conf.json` automatically builds and publishes a release. Include a concise user-facing summary in the tag message; it becomes the release summary.
+Pushing a `v*` tag whose version matches `package.json`, `src-tauri/tauri.conf.json` and `src-tauri/Cargo.toml` builds and publishes a release. Before tagging, fill in `.github/release-template.md` with the release notes; CI validates that template and uses it as the release body. The tag message is not used as the release summary.

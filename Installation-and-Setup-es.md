@@ -125,4 +125,4 @@ La edición portátil no tiene desinstalador. Elimina la carpeta extraída, incl
 
 ## Versiones futuras
 
-Empujar una etiqueta anotada `v*` que coincida con las versiones en `package.json` y `src-tauri/tauri.conf.json` compila y publica automáticamente una versión. Incluye un resumen conciso orientado al usuario en el mensaje de la etiqueta; se convierte en el resumen de la versión.
+Publicar una etiqueta `v*` cuya versión coincida con `package.json`, `src-tauri/tauri.conf.json` y `src-tauri/Cargo.toml` compila y publica una versión. Antes de etiquetar, rellena `.github/release-template.md` con las notas; la CI valida esa plantilla y la usa como cuerpo del release. El mensaje de la etiqueta no se usa como resumen.

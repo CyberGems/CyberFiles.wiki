@@ -97,7 +97,7 @@ La ordenación del Acceso rápido (**Manual**, **A–Z** o **Z–A**) se control
 
 | Opción | Predeterminado | Descripción |
 | --- | --- | --- |
-| Mantener estilo entre carpetas (Lock) | Activado | Conserva vista, orden y ancho de las columnas Detalles al navegar. Desactivado, cada carpeta usa los valores predeterminados. Sincronizado con el conmutador Lock en la barra de herramientas del panel. |
+| Mantener estilo entre carpetas (Lock) | Desactivado | Conserva vista, orden y ancho de las columnas Detalles al navegar cuando está activado. Desactivado, cada carpeta usa los valores predeterminados. Sincronizado con el conmutador Lock en la barra de herramientas del panel. |
 | Estilos de carpeta guardados | Ninguno | Enumera estilos por carpeta guardados mediante **Guardar estilo para esta carpeta** en el menú contextual. Edita Vista, Ordenar por, Dirección y Agrupar por de cada ruta, o quita estilos guardados aquí. |
 
 ## Atajos
