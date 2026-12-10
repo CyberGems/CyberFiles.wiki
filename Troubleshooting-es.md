@@ -78,12 +78,15 @@ CyberFiles guarda el estado de su ventana para que el siguiente arranque se abra
 
 Solo una parte de ese archivo decide dónde aparece la ventana:
 
-- `monitorName` y el rectángulo del monitor eligen la pantalla, comparando primero por nombre.
+- `monitorName` elige la pantalla por nombre primero; el rectángulo guardado del monitor desempata o cubre una pantalla renombrada.
 - `width` y `height` se reutilizan solo si aún caben en esa pantalla.
+- `scaleFactor` es la escala de la pantalla (1.0 para 100%, 1.25 para 125%) con la que se midió el tamaño.
 - `maximized` reabre la ventana maximizada.
 - La ventana siempre se centra en el área de trabajo de la pantalla, así que una posición antigua no puede esconderla.
 
-Desconectar una pantalla, cambiar su resolución o moverla en la Configuración de Windows puede dejar un monitor guardado que ya no coincide. CyberFiles entonces recurre al monitor más cercano y, si hace falta, al principal.
+`width` y `height` están en píxeles físicos. En una pantalla al 125%, una ventana de 1200 unidades se guarda como 1500, así que divide por `scaleFactor` al comparar el archivo con lo que ves en pantalla.
+
+Desconectar una pantalla, cambiar su resolución o moverla en la Configuración de Windows puede dejar un monitor guardado que ya no coincide. CyberFiles entonces recurre al monitor más cercano por posición y tamaño y, si hace falta, al principal.
 
 Para restablecerlo, cierra la aplicación y elimina `cyberfiles-window.json`. El siguiente arranque crea un estado nuevo en la pantalla principal. No edites el archivo a mano con la aplicación abierta: se reescribe al cerrar.
 

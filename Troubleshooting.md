@@ -78,12 +78,15 @@ CyberFiles saves its window state so the next launch opens on the same display. 
 
 Only part of that file decides where the window appears:
 
-- `monitorName` and the monitor rectangle pick the display, matched by name first.
+- `monitorName` picks the display by name first; the saved monitor rectangle breaks a tie or covers a renamed display.
 - `width` and `height` are reused only when they still fit that display.
+- `scaleFactor` is the display scale (1.0 for 100%, 1.25 for 125%) the size was measured under.
 - `maximized` reopens the window maximized.
 - The window is always centered in the display's work area, so a stale position cannot hide it.
 
-Unplugging a display, changing its resolution or moving it in Windows Settings can leave a saved monitor that no longer matches. CyberFiles then falls back to the closest monitor, then to the primary one.
+`width` and `height` are physical pixels. On a 125% display a 1200-unit window is stored as 1500, so divide by `scaleFactor` when comparing the file with what you see on screen.
+
+Unplugging a display, changing its resolution or moving it in Windows Settings can leave a saved monitor that no longer matches. CyberFiles then falls back to the closest monitor by position and size, then to the primary one.
 
 To reset it, close the app and delete `cyberfiles-window.json`. The next launch creates a fresh state on the primary display. Do not hand-edit the file while the app is running: it is rewritten on close.
 
