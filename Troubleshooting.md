@@ -72,6 +72,21 @@ Check the password and try again. CyberFiles supports password prompts for ZIP a
 
 The shortcut is available only in the desktop app. Another application may already own the chosen key combination. Choose a different combination in Settings, or disable the shortcut.
 
+## The window opens on the wrong monitor or at an odd size
+
+CyberFiles saves its window state so the next launch opens on the same display. The file is `cyberfiles-window.json`, inside `%APPDATA%\com.cybergems.cyberfiles` for an installed copy, or inside `config` in the portable data folder for a portable one.
+
+Only part of that file decides where the window appears:
+
+- `monitorName` and the monitor rectangle pick the display, matched by name first.
+- `width` and `height` are reused only when they still fit that display.
+- `maximized` reopens the window maximized.
+- The window is always centered in the display's work area, so a stale position cannot hide it.
+
+Unplugging a display, changing its resolution or moving it in Windows Settings can leave a saved monitor that no longer matches. CyberFiles then falls back to the closest monitor, then to the primary one.
+
+To reset it, close the app and delete `cyberfiles-window.json`. The next launch creates a fresh state on the primary display. Do not hand-edit the file while the app is running: it is rewritten on close.
+
 ## The build command did not create an installer
 
 `npm run build:desktop` creates only a debug executable. Use `npm run build:installer` for the distributable NSIS package, and confirm the Tauri Windows prerequisites and NSIS are installed. Public builds are available on the [GitHub Releases page](https://github.com/CyberGems/CyberFiles/releases).

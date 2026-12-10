@@ -72,6 +72,21 @@ Comprueba la contraseña e inténtalo de nuevo. CyberFiles admite avisos de cont
 
 El atajo solo está disponible en la aplicación de escritorio. Otra aplicación puede ya ser dueña de la combinación de teclas elegida. Elige una combinación distinta en Configuración, o desactiva el atajo.
 
+## La ventana se abre en el monitor equivocado o con un tamaño raro
+
+CyberFiles guarda el estado de su ventana para que el siguiente arranque se abra en la misma pantalla. El archivo es `cyberfiles-window.json`, dentro de `%APPDATA%\com.cybergems.cyberfiles` en una copia instalada, o dentro de `config` en la carpeta de datos de la versión portátil.
+
+Solo una parte de ese archivo decide dónde aparece la ventana:
+
+- `monitorName` y el rectángulo del monitor eligen la pantalla, comparando primero por nombre.
+- `width` y `height` se reutilizan solo si aún caben en esa pantalla.
+- `maximized` reabre la ventana maximizada.
+- La ventana siempre se centra en el área de trabajo de la pantalla, así que una posición antigua no puede esconderla.
+
+Desconectar una pantalla, cambiar su resolución o moverla en la Configuración de Windows puede dejar un monitor guardado que ya no coincide. CyberFiles entonces recurre al monitor más cercano y, si hace falta, al principal.
+
+Para restablecerlo, cierra la aplicación y elimina `cyberfiles-window.json`. El siguiente arranque crea un estado nuevo en la pantalla principal. No edites el archivo a mano con la aplicación abierta: se reescribe al cerrar.
+
 ## El comando de compilación no creó un instalador
 
 `npm run build:desktop` crea solo un ejecutable de depuración. Usa `npm run build:installer` para el paquete NSIS distribuible, y confirma que los requisitos previos de Tauri para Windows y NSIS están instalados. Las compilaciones públicas están disponibles en la [página de versiones de GitHub](https://github.com/CyberGems/CyberFiles/releases).
