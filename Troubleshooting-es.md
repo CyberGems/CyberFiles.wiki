@@ -92,6 +92,8 @@ Desconectar una pantalla, cambiar su resolución o moverla en la Configuración 
 
 Para restablecerlo, cierra la aplicación y elimina `cyberfiles-window.json`. El siguiente arranque crea un estado nuevo en la pantalla principal. No edites el archivo a mano con la aplicación abierta: se reescribe al cerrar.
 
+Si tienes el código fuente, `npm run window:state` lee el archivo y muestra tanto el tamaño guardado como el que ves en pantalla, además de un aviso por cada valor que la aplicación reemplazaría en el siguiente arranque.
+
 ## El comando de compilación no creó un instalador
 
 `npm run build:desktop` crea solo un ejecutable de depuración. Usa `npm run build:installer` para el paquete NSIS distribuible, y confirma que los requisitos previos de Tauri para Windows y NSIS están instalados. Las compilaciones públicas están disponibles en la [página de versiones de GitHub](https://github.com/CyberGems/CyberFiles/releases).

@@ -92,6 +92,8 @@ Unplugging a display, changing its resolution or moving it in Windows Settings c
 
 To reset it, close the app and delete `cyberfiles-window.json`. The next launch creates a fresh state on the primary display. Do not hand-edit the file while the app is running: it is rewritten on close.
 
+If you have the source checkout, `npm run window:state` reads the file and prints both the stored and the on-screen size, plus a warning for any value the app would replace on the next launch.
+
 ## The build command did not create an installer
 
 `npm run build:desktop` creates only a debug executable. Use `npm run build:installer` for the distributable NSIS package, and confirm the Tauri Windows prerequisites and NSIS are installed. Public builds are available on the [GitHub Releases page](https://github.com/CyberGems/CyberFiles/releases).
