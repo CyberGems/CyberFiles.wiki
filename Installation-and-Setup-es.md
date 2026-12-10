@@ -84,9 +84,15 @@ Esto compila el ejecutable de escritorio y lo empaqueta como un ZIP portátil en
 npm run lint
 npm test
 npm run test:native
+npm run version:check
+npm run i18n:check
 ```
 
-`npm test` ejecuta las pruebas unitarias de TypeScript. `npm run test:native` ejecuta las pruebas de Rust y debe ejecutarse en el entorno de compilación de Windows compatible. `npm run check` ejecuta las comprobaciones de lint y de compilación del frontend.
+`npm test` ejecuta las pruebas unitarias de TypeScript y las comprobaciones de los scripts de mantenimiento. `npm run test:native` ejecuta las pruebas de Rust y debe ejecutarse en el entorno de compilación de Windows compatible. `npm run check` ejecuta las comprobaciones de lint y de compilación del frontend.
+
+Dos guardas cubren la integridad de la versión. `npm run version:check` falla cuando la versión difiere entre `package.json`, los dos campos de `package-lock.json`, `tauri.conf.json`, `Cargo.toml` y la entrada de `Cargo.lock`. `npm run i18n:check` falla cuando falta una clave de traducción en un catálogo, o cuando un componente lleva texto que los catálogos no conocen.
+
+`npm run window:state` es un diagnóstico, no una comprobación: muestra el estado guardado de la ventana con el tamaño convertido a lo que ves en pantalla. La página de [Solución de problemas](Troubleshooting-es#la-ventana-se-abre-en-el-monitor-equivocado-o-con-un-tamaño-raro) explica cuándo usarlo.
 
 ## Vista previa en el navegador solo para pruebas
 

@@ -84,9 +84,15 @@ This builds the desktop executable and packages it as a portable ZIP under `src-
 npm run lint
 npm test
 npm run test:native
+npm run version:check
+npm run i18n:check
 ```
 
-`npm test` runs the TypeScript unit tests. `npm run test:native` runs Rust tests and should be run in the supported Windows build environment. `npm run check` runs the lint and frontend build checks.
+`npm test` runs the TypeScript unit tests and the checks for the maintenance scripts. `npm run test:native` runs Rust tests and should be run in the supported Windows build environment. `npm run check` runs the lint and frontend build checks.
+
+Two guards cover release integrity. `npm run version:check` fails when the version differs between `package.json`, both fields of `package-lock.json`, `tauri.conf.json`, `Cargo.toml` and the `Cargo.lock` entry. `npm run i18n:check` fails when a translation key is missing from a catalog, or when a component carries text the catalogs do not know about.
+
+`npm run window:state` is a diagnostic, not a check: it prints the saved window state with the size converted to what you see on screen. The [Troubleshooting](Troubleshooting#the-window-opens-on-the-wrong-monitor-or-at-an-odd-size) page explains when to use it.
 
 ## Browser preview for testing only
 
