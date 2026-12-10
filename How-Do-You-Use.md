@@ -146,6 +146,10 @@ Hover over its storage or clock details to see larger breakdowns, including the 
 
 Inside CyberFiles, drag items between panes or onto folders, breadcrumbs, tabs, and sidebar locations to copy or move them, with a floating badge showing the target and action before you drop.
 
+- **Onto the address bar**: drop a folder on the empty part of the bar to open it, or drop a file to show the folder that holds it with the file selected. Dropping several items at once works only when they all live in the same folder; otherwise CyberFiles explains why nothing happened. Breadcrumb segments inside the bar keep their copy or move behaviour.
+
+  - The badge changes to **Go to** with an arrow, so it is clear the drop navigates instead of copying.
+  - This works for items dragged from a pane and for items dragged from Windows.
 - **From Windows into CyberFiles**: drag files or folders from the Desktop or Windows File Explorer onto any file pane, folder row or tile, breadcrumb segment, inactive tab (hovering activates the tab according to your tab-hover setting), This PC folder or drive card, or sidebar location (Quick Access, folder tree, or drives).
 
   - Moving near the edges of a scrollable file list scrolls it automatically.

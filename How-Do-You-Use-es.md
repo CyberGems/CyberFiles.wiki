@@ -146,6 +146,10 @@ Pasa el puntero sobre sus detalles de almacenamiento o reloj para ver desgloses 
 
 Dentro de CyberFiles, arrastra elementos entre paneles o sobre carpetas, migas de pan, pestañas y ubicaciones de la barra lateral para copiarlos o moverlos, con una insignia flotante que muestra el destino y la acción antes de soltar.
 
+- **Sobre la barra de direcciones**: suelta una carpeta en la parte vacía de la barra para abrirla, o suelta un archivo para mostrar la carpeta que lo contiene con el archivo seleccionado. Soltar varios elementos a la vez funciona solo cuando todos están en la misma carpeta; si no, CyberFiles explica por qué no se hizo nada. Los segmentos de las migas dentro de la barra conservan su comportamiento de copiar o mover.
+
+  - La insignia cambia a **Ir a** con una flecha, así queda claro que soltar navega en lugar de copiar.
+  - Funciona con elementos arrastrados desde un panel y con elementos arrastrados desde Windows.
 - **Desde Windows hacia CyberFiles**: arrastra archivos o carpetas desde el Escritorio o el Explorador de archivos de Windows hacia cualquier panel de archivos, fila o tarjeta de carpeta, segmento de la barra de direcciones, pestaña inactiva (mantener el puntero la activa según tu ajuste de pestañas al pasar el cursor), tarjeta de carpeta o unidad de Este equipo o ubicación de la barra lateral (Acceso rápido, árbol de carpetas o unidades).
 
   - Acercarse a los bordes de una lista desplazable la desplaza automáticamente.
