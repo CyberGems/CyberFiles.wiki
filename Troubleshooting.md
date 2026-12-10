@@ -86,6 +86,8 @@ Only part of that file decides where the window appears:
 
 `width` and `height` are physical pixels. On a 125% display a 1200-unit window is stored as 1500, so divide by `scaleFactor` when comparing the file with what you see on screen.
 
+Moving a window between displays at different scales keeps its apparent size: a size saved at 100% is converted to the new display, so it does not open twice as large on a 150% one.
+
 Unplugging a display, changing its resolution or moving it in Windows Settings can leave a saved monitor that no longer matches. CyberFiles then falls back to the closest monitor by position and size, then to the primary one.
 
 To reset it, close the app and delete `cyberfiles-window.json`. The next launch creates a fresh state on the primary display. Do not hand-edit the file while the app is running: it is rewritten on close.
