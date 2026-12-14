@@ -53,10 +53,10 @@ Paste, drop, create and compress actions are unavailable there, as in the Recycl
 ## Navigate folders
 
 - Double-click a folder or press **Enter** to open it.
-- Use the address bar to move around: each segment is clickable, a parent segment navigates back, and clicking the current segment refreshes the listing. The chevron at the right edge opens recent folders.
+- Use the address bar to move around: each segment is clickable, a parent segment navigates back, and clicking the current segment refreshes the listing. The chevron at the right edge opens recent folders. Typing or pasting a file path opens the file with its Windows default app.
 - Press **Backspace** to go to the parent folder.
 - When enabled, double-clicking an empty area of the file pane also goes to the parent folder. This behavior can be turned off in Settings.
-- Use the folder tabs to keep locations open. Each pane has its own tabs and navigation state. Right-click a tab for options to duplicate, rename, color, lock, reopen, or close tabs. Right-click the tab bar to move it above or below the list or to either side of the pane.
+- Use the folder tabs to keep locations open. Each pane has its own tabs and navigation state. Right-click a tab for options to duplicate, rename, color, lock, reopen, or close tabs. Right-click the tab bar to move it above or below the list or to either side of the pane. When the bar overflows, partially clipped tabs reveal on hover.
 - The **tabs list** button on the tab bar opens every open tab with a search by name or path.
 
   - Click an entry to jump to that tab, use its X to close it, or close everything except the active tab from the footer.

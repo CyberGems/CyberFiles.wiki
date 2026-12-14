@@ -53,10 +53,10 @@ Las acciones de pegar, soltar, crear y comprimir no están disponibles allí, co
 ## Navega por las carpetas
 
 - Haz doble clic en una carpeta o pulsa **Entrar** para abrirla.
-- Usa la barra de direcciones para moverte: cada segmento es clicable, un segmento padre retrocede y hacer clic en el segmento actual actualiza el listado. La cheurón del borde derecho abre las carpetas recientes.
+- Usa la barra de direcciones para moverte: cada segmento es clicable, un segmento padre retrocede y hacer clic en el segmento actual actualiza el listado. El chevrón del borde derecho abre las carpetas recientes. Escribir o pegar la ruta de un archivo lo abre con la app predeterminada de Windows.
 - Pulsa **Retroceso** para ir a la carpeta padre.
 - Cuando está activado, hacer doble clic en un área vacía del panel de archivos también va a la carpeta padre. Este comportamiento se puede desactivar en Configuración.
-- Usa las pestañas de carpeta para mantener ubicaciones abiertas. Cada panel tiene sus propias pestañas y su propio estado de navegación. Haz clic derecho en una pestaña para ver opciones para duplicar, renombrar, colorear, bloquear, reabrir o cerrar pestañas. Haz clic derecho en la barra de pestañas para moverla encima o debajo de la lista o a cualquiera de los lados del panel.
+- Usa las pestañas de carpeta para mantener ubicaciones abiertas. Cada panel tiene sus propias pestañas y su propio estado de navegación. Haz clic derecho en una pestaña para ver opciones para duplicar, renombrar, colorear, bloquear, reabrir o cerrar pestañas. Haz clic derecho en la barra de pestañas para moverla encima o debajo de la lista o a cualquiera de los lados del panel. Cuando la barra se llena, las pestañas parcialmente recortadas se muestran al pasar el cursor.
 - El botón de **lista de pestañas** de la barra de pestañas abre todas las pestañas abiertas con una búsqueda por nombre o ruta.
 
   - Haz clic en una entrada para saltar a esa pestaña, usa su X para cerrarla o cierra todo excepto la pestaña activa desde el pie.
