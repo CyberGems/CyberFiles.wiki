@@ -4,7 +4,7 @@
 
 Estos son los atajos que muestra actualmente CyberFiles. Las operaciones de archivos actúan sobre el sistema de archivos real en la aplicación de escritorio de Windows. Consulta [Operaciones de archivos y seguridad](File-Operations-and-Safety-es) para conocer las limitaciones y el comportamiento de la Papelera.
 
-**Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos que funcionan desde cualquier aplicación, salvo las que Windows usa desde siempre para esa acción. La que verás aquí es **Ctrl+Mayús+C**, la forma habitual de copiar una ruta.
+**Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos que funcionan desde cualquier aplicación, salvo las que Windows usa desde siempre para esa acción.
 
 | Atajo | Acción |
 | --- | --- |
@@ -13,7 +13,7 @@ Estos son los atajos que muestra actualmente CyberFiles. Las operaciones de arch
 | **F6** | Mover la selección al panel opuesto |
 | **Ctrl+C** / **Ctrl+X** / **Ctrl+V** | Copiar, cortar y pegar archivos mediante el portapapeles de Windows |
 | **F2** | Renombrar el elemento seleccionado |
-| **Ctrl+Shift+C** | Copiar la ruta de la selección, o de la carpeta actual si no hay nada seleccionado |
+| **Alt+C** | Copiar la ruta de la selección, o de la carpeta actual si no hay nada seleccionado |
 | **Ctrl+R** | Abrir el renombrado en lote |
 | **Ctrl+Enter** | Editar fechas y atributos de la selección |
 | **Alt+Enter** | Abrir las propiedades de Windows del elemento seleccionado |

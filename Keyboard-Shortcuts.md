@@ -4,7 +4,7 @@
 
 These are the shortcuts currently shown by CyberFiles. File operations run against the real filesystem in the Windows desktop app. Check [File Operations and Safety](File-Operations-and-Safety) for limitations and Recycle Bin behavior.
 
-**Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for hotkeys that work from any app, apart from the ones Windows has always used for that action. The one you will see here is **Ctrl+Shift+C**, the familiar way to copy a path.
+**Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for hotkeys that work from any app, apart from the ones Windows has always used for that action.
 
 | Shortcut | Action |
 | --- | --- |
@@ -13,7 +13,7 @@ These are the shortcuts currently shown by CyberFiles. File operations run again
 | **F6** | Move the selection to the opposite pane |
 | **Ctrl+C** / **Ctrl+X** / **Ctrl+V** | Copy, cut and paste files through the Windows clipboard |
 | **F2** | Rename the selected item |
-| **Ctrl+Shift+C** | Copy the path of the selection, or of the current folder when nothing is selected |
+| **Alt+C** | Copy the path of the selection, or of the current folder when nothing is selected |
 | **Ctrl+R** | Open batch rename |
 | **Ctrl+Enter** | Edit timestamps and attributes for the selection |
 | **Alt+Enter** | Open Windows Properties for the selected item |
