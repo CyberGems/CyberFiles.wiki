@@ -4,6 +4,18 @@
 
 CyberFiles is a Windows desktop application built with Tauri, Rust, and a web UI. Follow the official [Tauri Windows prerequisites](https://v2.tauri.app/start/prerequisites/) for the required Rust toolchain, Microsoft C++ build tools, and WebView2 environment.
 
+## System Requirements
+
+| Requirement | Minimum |
+|---|---|
+| **Operating system** | Windows 10 or Windows 11, 64-bit |
+| **Architecture** | x64 |
+| **Processor** | Dual-core 2 GHz or equivalent |
+| **Memory** | 4 GB |
+| **Disk space** | ~150 MB |
+| **Runtime** | WebView2 Evergreen Runtime |
+| **Privileges** | Standard user (system-wide install may require Administrator) |
+
 ## Download and install a release
 
 The Windows x64 prerelease is listed on [GitHub Releases](https://github.com/CyberGems/CyberFiles/releases/latest). Download the installer for the recommended setup or the portable ZIP from the latest release; the `SHA256SUMS.txt` asset contains checksums for both packages.
