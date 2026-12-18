@@ -53,6 +53,7 @@ El panel empieza con las ubicaciones fijas y luego añade las carpetas que has a
 | **Sitio web** | Abre cybergems.org. |
 | **Donar** | Abre la sección de donaciones del repositorio. |
 | **Reportar un problema** | Abre la página de incidencias de GitHub. |
+| **Atajos de teclado** | Restaura CyberFiles y abre la lista de atajos de teclado. |
 | **Acerca de** | Abre Acerca de CyberFiles. |
 
 ---

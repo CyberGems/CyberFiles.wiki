@@ -53,6 +53,7 @@ The flyout starts with the fixed locations, then adds the folders you pinned and
 | **Website** | Opens cybergems.org. |
 | **Donate** | Opens the donation section of the repository. |
 | **Report an issue** | Opens the GitHub issues page. |
+| **Keyboard shortcuts** | Restores CyberFiles and opens the keyboard shortcuts list. |
 | **About** | Opens About CyberFiles. |
 
 ---
