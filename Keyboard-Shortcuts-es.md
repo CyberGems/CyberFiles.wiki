@@ -6,6 +6,12 @@ Estos son los atajos que muestra actualmente CyberFiles. Las operaciones de arch
 
 **Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos que funcionan desde cualquier aplicación, salvo las que Windows usa desde siempre para esa acción.
 
+## Hoja de atajos
+
+Pulsa **?** o elige **Atajos de teclado** en el menú Más de la barra de título o en el menú Ayuda de la bandeja para abrir la guía buscable de atajos. Enumera todos los atajos por grupos para la ventana, los paneles, la selección, la vista, los archivos y los atajos globales.
+
+El campo de búsqueda filtra las filas mientras escribes, ignora mayúsculas y acentos y coincide con las etiquetas de acción, las teclas de atajo y los títulos de grupo. El botón de borrar o **Escape** limpia primero la consulta; un segundo **Escape** cierra la hoja y devuelve el foco a la ventana. El botón de cierre y un clic fuera también descartan la hoja.
+
 | Atajo | Acción |
 | --- | --- |
 | **Tab** | Alternar entre el panel izquierdo y el derecho |
@@ -41,8 +47,10 @@ Estos son los atajos que muestra actualmente CyberFiles. Las operaciones de arch
 | **Alt+1** / **Alt+2** / **Alt+3** | Cambiar a la disposición vertical doble, horizontal doble o de un solo panel |
 | **Alt+W** | Abrir el gestor de espacios de trabajo y sesiones de pestañas |
 | **Ctrl+,** | Abrir Configuración |
+| **Alt+M** | Abrir el menú Más |
+| **Mayús+F10** / **tecla Menú** | Abrir el menú contextual del elemento enfocado |
 | **F1** | Abrir Acerca de |
-| **?** | Abrir esta lista de atajos |
+| **?** | Abrir la guía de atajos de teclado |
 | **Esc** | Cerrar diálogos y salir del filtro |
 | **Win+↑** / **Win+↓** | Maximizar o restaurar, y minimizar, con el gesto de Windows |
 | **Alt+F4** | Salir de CyberFiles, incluso cuando la X está configurada para ocultarla en la bandeja |

@@ -6,6 +6,12 @@ These are the shortcuts currently shown by CyberFiles. File operations run again
 
 **Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for hotkeys that work from any app, apart from the ones Windows has always used for that action.
 
+## Shortcuts sheet
+
+Press **?** or choose **Keyboard shortcuts** from the title bar More menu or the tray Help menu to open the searchable shortcuts guide. It lists every shortcut in groups for the window, panes, selection, view, files and global hotkeys.
+
+The search field filters rows as you type, ignores case and accents, and matches action labels, shortcut keys and group headings. The clear button or **Escape** clears the query first; a second **Escape** closes the sheet and returns focus to the window. The close button and clicking outside also dismiss the sheet.
+
 | Shortcut | Action |
 | --- | --- |
 | **Tab** | Switch between the left and right pane |
@@ -41,8 +47,10 @@ These are the shortcuts currently shown by CyberFiles. File operations run again
 | **Alt+1** / **Alt+2** / **Alt+3** | Switch to the dual vertical, dual horizontal or single-pane layout |
 | **Alt+W** | Open the workspace and tab session manager |
 | **Ctrl+,** | Open Settings |
+| **Alt+M** | Open the More menu |
+| **Shift+F10** / **Menu key** | Open the context menu for the focused item |
 | **F1** | Open About |
-| **?** | Open this shortcut list |
+| **?** | Open the keyboard shortcuts guide |
 | **Esc** | Close dialogs and leave the filter |
 | **Win+↑** / **Win+↓** | Maximize or restore, and minimize, with the Windows gesture |
 | **Alt+F4** | Quit CyberFiles, even when the X is set to hide it in the tray |
