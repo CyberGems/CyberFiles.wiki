@@ -28,6 +28,16 @@ El instalador NSIS ofrece instalación para el usuario actual o para todo el sis
 
 Para una copia portátil, extrae el ZIP y ejecuta `CyberFiles.exe`. Almacena la configuración y los datos de usuario en la carpeta `CyberFiles_Data` junto al ejecutable; conserva esa carpeta al mover o hacer una copia de seguridad de la aplicación. El perfil portátil es independiente de la aplicación instalada y requiere el runtime WebView2 Evergreen.
 
+## Primer arranque
+
+En el primer inicio con un perfil nuevo, CyberFiles abre una guía de bienvenida de tres pasos:
+
+1. **Apariencia**: elige el idioma de la interfaz, el tema visual y el tinte de acento
+2. **Configuración**: decide si las carpetas mantienen la misma vista, orden y anchos de columna, elige el comportamiento al iniciar (continuar donde lo dejaste, abrir Este equipo o cargar una sesión de pestañas guardada) y activa **Añadir Abrir en CyberFiles al menú contextual del Explorador**
+3. **Listo**: revisa el resumen del estilo de carpetas, el comportamiento al iniciar y la integración con el Explorador
+
+Usa **Saltar**, `Esc` o el botón de cerrar para terminar. Tus elecciones se guardan y la guía no vuelve a aparecer automáticamente. Para volver a abrirla, usa **Configuración → General → Guía de bienvenida → Abrir guía de bienvenida**.
+
 ## Actualizaciones
 
 CyberFiles consulta el manifiesto de versiones al iniciar y cada seis horas cuando **Avisos de actualización** está activado en Configuración. **Acerca de** también permite buscar actualizaciones y muestra el resultado. Puedes volver al aviso desde la barra de título.

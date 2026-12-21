@@ -28,6 +28,16 @@ The NSIS installer offers current-user or system-wide installation. Choosing sys
 
 For a portable copy, extract the ZIP and run `CyberFiles.exe`. It stores settings and user data in the `CyberFiles_Data` folder beside the executable; keep that folder when moving or backing up the app. The portable profile is separate from the installed app and requires the WebView2 Evergreen Runtime.
 
+## First run
+
+On the first launch with a new profile, CyberFiles opens a three-step welcome guide:
+
+1. **Appearance**: choose the interface language, visual theme and accent tint
+2. **Setup**: decide whether folders keep the same view, sorting and column widths, choose the startup behavior (continue where you left off, open This PC or load a saved tab session) and enable **Add Open in CyberFiles to the Explorer context menu**
+3. **Ready**: review the summary of folder style, startup behavior and Explorer integration
+
+Use **Skip**, `Esc` or the close button to finish. Your choices are saved, and the guide does not appear automatically again. To reopen it, use **Settings → General → Welcome guide → Open welcome guide**.
+
 ## Updates
 
 CyberFiles checks the release manifest at startup and every six hours when **Update notifications** is on in Settings. **About** also checks on demand and reports the result. Reopen a pending update from the title bar.
