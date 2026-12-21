@@ -58,7 +58,7 @@ Settings › General has a **Windows integration** section with two optional int
 
 - Choosing it opens that folder in a new CyberFiles tab.
 - Turning the option off removes the entry, and uninstalling CyberFiles removes it as well.
-- If CyberFiles is already running, using the entry brings the open window to the front. Opening the folder inside the running window is planned for a future version.
+- If CyberFiles is already running, using the entry opens the folder in a new tab in the running window.
 
 **Start with Windows.** Launches CyberFiles automatically when you sign in, registered through the per-user Windows Run entry.
 

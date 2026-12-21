@@ -61,6 +61,7 @@ Tus archivos no se tocan, y la aplicación se recarga para aplicar los valores p
 | Opción | Predeterminado | Descripción |
 | --- | --- | --- |
 | Tema | CyberFiles | Elige entre **CyberFiles** (oscuro con acento cian), **Gris** (escala de grises) y **Claro** (superficie clara con contraste suave). |
+| Tinte de acento | Cian | Elige entre diez tintes de acento: **Cian**, **Azul**, **Violeta**, **Fucsia**, **Rosa**, **Rojo**, **Coral**, **Ámbar**, **Verde** y **Plata**. |
 | Tamaño de texto del lister | Normal | Escala a la vez el texto de las filas y de los encabezados de columnas de la lista de archivos: **Chico**, **Normal**, **Grande** o **Muy grande**. |
 | Mostrar banners de notificación | Activado | Muestra confirmaciones y avisos breves con cierre automático. |
 | Conteo de operaciones completadas | Activado | Muestra en el botón del centro de operaciones cuántas operaciones terminaron desde tu última revisión; el conteo se reinicia al abrir el panel. |

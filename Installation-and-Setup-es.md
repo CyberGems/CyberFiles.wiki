@@ -58,7 +58,7 @@ Configuración › General tiene una sección **Integración con Windows** con d
 
 - Elegirla abre esa carpeta en una pestaña nueva de CyberFiles.
 - Desactivar la opción elimina la entrada, y desinstalar CyberFiles también la elimina.
-- Si CyberFiles ya se está ejecutando, usar la entrada trae la ventana abierta al frente. Abrir la carpeta dentro de la ventana en ejecución está previsto para una versión futura.
+- Si CyberFiles ya se está ejecutando, usar la entrada abre la carpeta en una pestaña nueva de la ventana en ejecución.
 
 **Iniciar con Windows.** Lanza CyberFiles automáticamente al iniciar sesión, registrado mediante la entrada de ejecución de Windows por usuario.
 

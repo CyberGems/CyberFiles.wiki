@@ -61,6 +61,7 @@ Your files are not touched, and the app reloads to apply the defaults.
 | Option | Default | Description |
 | --- | --- | --- |
 | Theme | CyberFiles | Choose between **CyberFiles** (dark with a cyan accent), **Gray** (grayscale), and **Light** (soft-contrast light surface). |
+| Accent tint | Cyan | Choose from ten accent tints: **Cyan**, **Blue**, **Violet**, **Pink**, **Rose**, **Red**, **Coral**, **Amber**, **Green**, and **Silver**. |
 | Lister text size | Normal | Scales file-list rows and column headers together: **Small**, **Normal**, **Large**, or **Extra large**. |
 | Show notification banners | On | Shows brief confirmations and alerts that close automatically. |
 | Completed operations count | On | Shows on the status-bar operations center button how many operations finished since your last review; the count resets when you open the panel. |
