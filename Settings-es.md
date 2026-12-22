@@ -6,7 +6,7 @@ Abre Configuración desde la barra de herramientas de la aplicación, pulsando *
 
 El campo de búsqueda de la parte superior (**Ctrl+F** para enfocar, **Esc** para limpiar) filtra las cinco pestañas a la vez: **General**, **Apariencia**, **Navegación**, **Carpetas** y **Atajos**.
 
-Las opciones coincidentes permanecen visibles con su etiqueta de categoría y el conteo de resultados en vivo. El pie del panel también ofrece acceso rápido a **Acerca de** y **Mostrar bienvenida**.
+Las opciones coincidentes permanecen visibles con su etiqueta de categoría y el conteo de resultados en vivo. El botón **Cerrar** está al pie de la barra de pestañas. El pie del panel abre **Acerca de** y muestra la versión de la aplicación.
 
 ## General
 
