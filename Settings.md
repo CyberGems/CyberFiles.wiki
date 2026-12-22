@@ -6,7 +6,7 @@ Open Settings from the app toolbar, by pressing **Ctrl+,**, or from the command 
 
 The search field at the top (**Ctrl+F** to focus, **Esc** to clear) filters all five tabs at once: **General**, **Appearance**, **Navigation**, **Folders**, and **Shortcuts**.
 
-Matching entries stay visible with their category label and a live result count. The **Close** button sits at the bottom of the tab rail. The panel footer opens **About** and shows the app version.
+Matching entries stay visible with their category label and a live result count. The **Close** button sits at the bottom of the tab rail, under a brief **Saved** confirmation that flashes after each preference write. The panel footer opens **About** and shows the app version.
 
 ## General
 
