@@ -23,6 +23,7 @@ La versión preliminar para Windows x64 figura en [GitHub Releases](https://gith
 El instalador NSIS ofrece instalación para el usuario actual o para todo el sistema. Elegir la instalación para todo el sistema puede requerir aprobación de administrador.
 
 - La instalación usa el material gráfico de CyberFiles y ofrece los seis idiomas de la suite en un diálogo de selección que solo se aplica al instalador; la app conserva su propio ajuste de idioma y sigue Windows en el primer inicio.
+- Una página localizada de Opciones de inicio ofrece iniciar CyberFiles con Windows; refleja una entrada existente al reinstalar y se omite en las actualizaciones automáticas.
 - La página final de instalación ofrece ejecutar CyberFiles en cuanto termine.
 - Si falta el runtime de WebView2, la instalación descarga su cargador de arranque, por lo que se necesita conexión a internet durante la instalación.
 

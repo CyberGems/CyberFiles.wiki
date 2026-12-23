@@ -23,6 +23,7 @@ The Windows x64 prerelease is listed on [GitHub Releases](https://github.com/Cyb
 The NSIS installer offers current-user or system-wide installation. Choosing system-wide installation may require administrator approval.
 
 - Setup uses the CyberFiles artwork and offers the six suite languages in a selection dialog that applies to the installer only; the app keeps its own language setting and follows Windows on first run.
+- A localized Startup options page offers to start CyberFiles with Windows; it mirrors an existing entry on reinstall and is skipped by automatic updates.
 - The final setup page offers to run CyberFiles as soon as setup finishes.
 - If the WebView2 runtime is missing, setup downloads its bootstrapper, so an internet connection is needed during installation.
 

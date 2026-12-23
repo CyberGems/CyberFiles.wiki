@@ -60,7 +60,7 @@ Your files are not touched, and the app reloads to apply the defaults.
 
 | Option | Default | Description |
 | --- | --- | --- |
-| Theme | CyberFiles | Choose between **CyberFiles** (dark with a cyan accent), **Gray** (grayscale), and **Light** (soft-contrast light surface). |
+| Theme | CyberFiles | Choose between **CyberFiles** (dark), **Gray** (neutral gray) and **Light** (soft-contrast light surface). Each card previews the theme with the live accent tint, which you choose in the next row. |
 | Accent tint | Cyan | Choose from ten accent tints: **Cyan**, **Blue**, **Violet**, **Pink**, **Rose**, **Red**, **Coral**, **Amber**, **Green**, and **Silver**. |
 | Lister text size | Normal | Scales file-list rows and column headers together: **Small**, **Normal**, **Large**, or **Extra large**. |
 | Show notification banners | On | Shows brief confirmations and alerts that close automatically. |
