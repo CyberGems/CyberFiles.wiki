@@ -31,13 +31,13 @@ Para una copia portátil, extrae el ZIP y ejecuta `CyberFiles.exe`. Almacena la 
 
 ## Primer arranque
 
-En el primer inicio con un perfil nuevo, CyberFiles abre una guía de bienvenida de tres pasos:
+En el primer inicio con un perfil nuevo, CyberFiles abre la configuración rápida de tres pasos:
 
 1. **Apariencia**: elige el idioma de la interfaz, el tema visual y el tinte de acento
 2. **Configuración**: decide si las carpetas mantienen la misma vista, orden y anchos de columna, elige el comportamiento al iniciar (continuar donde lo dejaste, abrir Este equipo o cargar una sesión de pestañas guardada) y activa **Añadir Abrir en CyberFiles al menú contextual del Explorador**
 3. **Listo**: revisa el resumen del estilo de carpetas, el comportamiento al iniciar y la integración con el Explorador
 
-Usa **Saltar**, `Esc` o el botón de cerrar para terminar. Tus elecciones se guardan y la guía no vuelve a aparecer automáticamente. Para volver a abrirla, usa **Configuración → General → Guía de bienvenida → Abrir guía de bienvenida**.
+Usa **Saltar**, `Esc` o el botón de cerrar para terminar. Tus elecciones se guardan y la configuración rápida no vuelve a aparecer automáticamente. Para volver a abrirla, usa **Configuración → General → Configuración rápida → Abrir configuración rápida**.
 
 ## Actualizaciones
 

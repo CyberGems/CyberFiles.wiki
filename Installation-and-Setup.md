@@ -31,13 +31,13 @@ For a portable copy, extract the ZIP and run `CyberFiles.exe`. It stores setting
 
 ## First run
 
-On the first launch with a new profile, CyberFiles opens a three-step welcome guide:
+On the first launch with a new profile, CyberFiles opens the three-step quick setup:
 
 1. **Appearance**: choose the interface language, visual theme and accent tint
 2. **Setup**: decide whether folders keep the same view, sorting and column widths, choose the startup behavior (continue where you left off, open This PC or load a saved tab session) and enable **Add Open in CyberFiles to the Explorer context menu**
 3. **Ready**: review the summary of folder style, startup behavior and Explorer integration
 
-Use **Skip**, `Esc` or the close button to finish. Your choices are saved, and the guide does not appear automatically again. To reopen it, use **Settings → General → Welcome guide → Open welcome guide**.
+Use **Skip**, `Esc` or the close button to finish. Your choices are saved, and the quick setup does not appear automatically again. To reopen it, use **Settings → General → Quick setup → Open quick setup**.
 
 ## Updates
 
