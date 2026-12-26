@@ -17,6 +17,10 @@ La versión preliminar para Windows x64 está disponible en la [página de versi
 
 Este wiki explica cómo usar la aplicación de escritorio y documenta su comportamiento, limitaciones y estado actual. La vista previa en el navegador existe solo para desarrollo y pruebas, y no ofrece detección de unidades de Windows, integración con Shell, operaciones de archivos nativas ni la Papelera de reciclaje de Windows.
 
+![Gestor de archivos de CyberFiles con doble panel, árbol de carpetas, barra de herramientas y panel de propiedades](images/main-es.png)
+
+*Navegación en doble panel con árbol de carpetas, barra de herramientas y propiedades.*
+
 ## Empieza aquí
 
 | Página | Qué cubre |

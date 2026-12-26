@@ -17,6 +17,10 @@ The Windows x64 prerelease is available on the [GitHub Releases page](https://gi
 
 This wiki explains how to use the desktop app and documents its current behavior and limitations. The browser preview exists only for development and testing, and does not provide Windows drive discovery, Shell integration, native file operations, or the Windows Recycle Bin.
 
+![CyberFiles dual-pane file manager with folder tree, ribbon toolbar, file lists and properties panel](images/main-en.png)
+
+*Dual-pane browsing with the folder tree, toolbar and file properties panel.*
+
 ## Start here
 
 | Page | What it covers |
